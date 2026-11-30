@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雅博项目 · 文档脉络</title>
+<style>
+:root{--paper:#f7f8fa;--surface:#fff;--ink:#1f2933;--muted:#52606d;--line:#dfe5eb;--accent:#0b5ed7;--tint:#eef4ff;--success:#17663e;--warning:#885900}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}button,input,a{-webkit-tap-highlight-color:transparent}button,input{font:inherit}button{cursor:pointer}a{color:var(--accent);text-underline-offset:3px}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #7cacf0;outline-offset:3px}button:disabled{cursor:default;opacity:.45}
+.topbar{height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;background:#172b45;color:#fff;gap:12px}.brand{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:650}.brand svg{width:26px;height:26px}.topbar small{color:#c8d7e8;font-size:12px}.shell{display:grid;grid-template-columns:236px minmax(0,1fr);min-height:calc(100vh - 62px)}
+.sidebar{padding:25px 16px;background:var(--surface);border-right:1px solid var(--line)}.sidebar h2{font-size:12px;font-weight:600;color:var(--muted);margin:0 10px 12px}.mode{display:flex;gap:4px;padding:3px;background:#eef1f5;border-radius:7px;margin:0 5px 22px}.mode button{flex:1;border:0;background:transparent;color:var(--muted);padding:7px 4px;border-radius:5px;font-size:13px}.mode button[aria-selected=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px #172b4512}.journey-button,.doc-link{border:0;background:transparent;text-align:left;width:100%;color:var(--muted);border-radius:6px}.journey-button{padding:12px 13px;margin-bottom:6px;display:flex;gap:12px;align-items:center}.journey-button svg{width:19px;height:19px;flex-shrink:0}.journey-button.active,.doc-link.active{background:var(--tint);color:var(--accent);font-weight:600}.journey-button:hover,.doc-link:hover{background:#f0f4f9}.sidebar-note{border-top:1px solid var(--line);margin:27px 10px 0;padding-top:15px;color:var(--muted);font-size:12px}.group-label{font-size:12px;color:var(--muted);font-weight:600;margin:19px 10px 5px}.doc-link{padding:7px 11px;font-size:13px;line-height:1.6}.search{position:relative;margin:0 5px 17px}.search input{width:100%;border:1px solid var(--line);border-radius:6px;background:var(--paper);padding:9px 11px;font-size:13px}.search-results{font-size:12px;color:var(--muted);margin:8px 10px}.hidden{display:none!important}
+main{min-width:0;padding:30px 34px 42px;max-width:1600px;width:100%;margin:auto}.intro{display:flex;align-items:flex-start;justify-content:space-between;gap:18px}.intro h1{font-size:30px;letter-spacing:-.5px;font-weight:650;line-height:1.35;margin:0 0 9px}.intro p{margin:0;color:var(--muted);font-size:14px}.overview-button{white-space:nowrap;border:1px solid var(--line);border-radius:6px;background:#fff;padding:8px 13px;color:var(--ink);font-size:13px}.journey-description{margin:24px 0 12px;font-size:14px;font-weight:600}.steps{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden}.step{flex:1;position:relative;min-width:0;border:0;border-right:1px solid var(--line);background:#fff;text-align:left;padding:16px 17px;line-height:1.4;color:var(--muted)}.step:last-child{border-right:0}.step span{display:block;font-size:12px;margin-bottom:6px}.step strong{display:block;font-size:15px;font-weight:600;color:var(--ink)}.step.active{background:var(--tint);box-shadow:inset 0 -3px var(--accent)}.step.active strong,.step.active span{color:var(--accent)}.step:hover{background:#f4f7fb}
+.workspace{display:grid;grid-template-columns:252px minmax(0,1fr);gap:23px;margin-top:25px;align-items:start}.context{padding:1px 0}.context h2{font-size:17px;font-weight:650;margin:0 0 11px}.context p{font-size:13px;color:var(--muted);margin:0 0 15px}.context .label{font-size:11px;color:var(--muted);margin:19px 0 7px}.scenario{border-left:3px solid var(--accent);padding:1px 0 1px 14px;margin:22px 0}.scenario .label{margin-top:0}.scenario blockquote{margin:0;font-size:14px;line-height:1.8}.result{display:flex;align-items:flex-start;gap:7px;font-size:13px;color:var(--success);margin:14px 0}.result svg{width:16px;height:16px;flex-shrink:0;margin-top:3px}.related-link{display:block;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--accent);text-align:left;padding:10px 0;width:100%;font-size:13px}.next{margin-top:20px;display:flex;gap:8px}.next button{border:1px solid var(--line);border-radius:6px;padding:7px 10px;background:#fff;font-size:13px;color:var(--ink)}.next .primary{background:var(--accent);color:white;border-color:var(--accent)}
+.reader{background:var(--surface);border:1px solid var(--line);border-radius:9px;min-width:0;overflow:hidden}.reader-header{padding:18px 23px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}.reader-title{font-size:16px;font-weight:650;line-height:1.4}.badge{color:var(--muted);background:#eef1f5;font-size:11px;border-radius:4px;padding:3px 6px;white-space:nowrap}.badge.template{color:var(--warning);background:#fff5df}.source{border-bottom:1px solid var(--line);padding:9px 23px;font-size:11px;color:var(--muted);overflow-wrap:anywhere;background:#fbfcfe;display:flex;gap:8px;align-items:flex-start}.source span{flex:1}.source button{border:0;background:transparent;color:var(--accent);font-size:11px;white-space:nowrap;cursor:pointer;padding:0}.document{padding:8px 27px 27px;max-height:650px;overflow:auto;scroll-behavior:smooth;overflow-wrap:anywhere}.document h1{font-size:22px;line-height:1.45;margin:19px 0 18px}.document h2{font-size:18px;line-height:1.5;margin:28px 0 13px;scroll-margin-top:14px}.document h3{font-size:16px;margin:23px 0 12px}.document p,.document li{font-size:14px;line-height:1.85}.document ul,.document ol{padding-left:22px}.document li{margin:6px 0}.document blockquote{margin:15px 0;padding:4px 14px;border-left:3px solid #b8cce7;color:var(--muted);background:#f7faff}.document code{font:12px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace;background:#f0f3f7;padding:2px 4px;border-radius:3px}.document pre{overflow:auto;padding:14px;background:#f2f5f9;border-radius:5px;font:12px/1.8 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre}.document pre code{padding:0;background:transparent}.table-scroll{overflow:auto;max-width:100%}.document table{border-collapse:collapse;width:100%;font-size:12px;margin:15px 0}.document th,.document td{text-align:left;border-bottom:1px solid var(--line);padding:9px 10px;min-width:110px;vertical-align:top}.document th{font-weight:600;background:#f6f8fb}.document hr{border:0;border-top:1px solid var(--line)}.document a[data-unavailable]{color:var(--muted);text-decoration-style:dotted}.reader-footer{padding:11px 23px;background:#fbfcfe;border-top:1px solid var(--line);color:var(--muted);font-size:11px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#172b45;color:#fff;padding:10px 20px;border-radius:6px;font-size:13px;z-index:5}.directory-heading{margin:2px 0 0;font-size:14px;color:var(--muted)}.empty-search{padding:10px;color:var(--muted);font-size:13px}
+@media(min-width:1600px){.document{max-height:760px}}@media(max-width:1100px){.shell{grid-template-columns:205px minmax(0,1fr)}main{padding:25px 22px}.workspace{grid-template-columns:205px minmax(0,1fr);gap:18px}.step{padding:13px 11px}.document{padding:6px 20px 22px}}
+@media(max-width:850px){.workspace{grid-template-columns:1fr}.context{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.context>h2,.context>p,.next{grid-column:1/-1}.scenario{margin:0 0 10px}.next{margin:10px 0}.context>.label,.context>.related-link{grid-column:2}.document{max-height:620px}}
+@media(max-width:600px){.topbar{height:56px;padding:0 16px}.brand{font-size:15px}.topbar small{font-size:10px}.shell{display:block}.sidebar{padding:13px 12px;border-right:0;border-bottom:1px solid var(--line)}.mode{margin:0 0 10px;max-width:220px}.sidebar h2,.sidebar-note{display:none}.journey-list{display:flex;gap:5px}.journey-button{padding:8px 6px;margin:0;justify-content:center;font-size:12px;gap:5px;white-space:nowrap}.journey-button svg{width:15px;height:15px}.directory-list{max-height:230px;overflow:auto}.search{margin:0}.intro{display:block}.intro h1{font-size:25px}.intro p{font-size:13px}.overview-button{margin-top:14px}main{padding:22px 15px}.journey-description{margin-top:18px;font-size:13px}.steps{overflow-x:auto}.step{min-width:105px;padding:12px}.step strong{font-size:13px}.step span{font-size:10px}.workspace{margin-top:20px;gap:15px}.context{display:block}.context h2{font-size:16px}.scenario{margin:14px 0}.context>.label,.related-link{display:none}.reader-header{padding:15px}.reader-title{font-size:15px}.source{padding:9px 15px}.document{padding:4px 16px 20px;max-height:none;overflow:visible;scroll-behavior:auto}.document h1{font-size:21px}.document h2{font-size:17px}.reader-footer{padding:10px 15px}.badge{font-size:10px}.document th,.document td{min-width:110px}.directory-heading{margin-bottom:18px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media print{.topbar,.sidebar,.intro,.steps,.journey-description,.context,.reader-footer,.source button{display:none!important}.shell,main,.workspace{display:block;padding:0}.reader{border:0}.document{max-height:none;overflow:visible}.source{background:white}.reader-header{padding-left:0}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="brand"><svg viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M4 5h8v8H4zM16 5h8v8h-8zM4 17h8v6H4zM16 17h8v6h-8z" stroke="currentColor" stroke-width="1.5"/></svg>雅博项目 · 文档脉络</div><small>阅读体验 · 2026-11-30</small></header>
+<div class="shell">
+<aside class="sidebar" aria-label="文档导航">
+<div class="mode" role="tablist" aria-label="导航方式"><button role="tab" id="mode-flow" aria-selected="true">按工作找</button><button role="tab" id="mode-tree" aria-selected="false">按文档找</button></div>
+<div id="flow-nav"><h2>现在要做什么</h2><div class="journey-list" id="journey-list"></div><div class="sidebar-note">一份业务定义，关联多个系统。<br>原始记录、现行规则和实现证据各有位置。</div></div>
+<div id="tree-nav" class="hidden"><div class="search"><label class="hidden" for="search-input">搜索文档</label><input id="search-input" aria-label="搜索文档" type="search" placeholder="搜索标题或文档内容"></div><div id="directory-list" class="directory-list"></div><div id="search-results" class="search-results" role="status"></div></div>
+</aside>
+<main>
+<div class="intro"><div><h1 id="page-title">从一次调研，到一次交付</h1><p id="page-subtitle">用绩效管理这条真实需求，体验资料如何连成一条线。</p></div><button class="overview-button" id="overview-button">查看总导航</button></div>
+<div id="flow-area"><div class="journey-description" id="journey-description"></div><nav class="steps" id="steps" aria-label="工作步骤"></nav></div>
+<div id="directory-heading" class="directory-heading hidden">左侧选文档，也可以搜索“综合分”“核算方式”或需求编号。</div>
+<div class="workspace" id="workspace">
+<section class="context" id="context" aria-label="当前步骤说明"></section>
+<section class="reader" aria-label="文档阅读区">
+<div class="reader-header"><div class="reader-title" id="reader-title"></div><span class="badge" id="reader-badge">现有文档</span></div>
+<div class="source"><span id="source-path"></span><button id="copy-path">复制路径</button></div>
+<article class="document" id="document" tabindex="0"></article>
+<div class="reader-footer">内容来自现有 Markdown。文档名称和存放位置保持原样；本页为阅读快照。</div>
+</section>
+</div>
+</main>
+</div>
+<div class="toast hidden" id="toast" role="status"></div>
+<script id="documents-data" type="application/json">__DOCUMENTS__</script>
+<script>
+const documents=JSON.parse(document.getElementById('documents-data').textContent);
+const byId=Object.fromEntries(documents.map(doc=>[doc.id,doc]));
+const icons={research:'<path d="M4 4h12v16H4zM7 8h6M7 12h6M7 16h4M18 4h2v16h-2"/>',develop:'<path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18"/>',rules:'<path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/>'};
+const journeys={
+research:{title:'我刚做完调研',icon:'research',description:'一份录音可以涉及多个业务，确认后的规则各自归位。',steps:[
+{title:'保留来源',doc:'meeting',heading:'先留下整次调研',body:'你告诉 Codex 本次关注绩效、人资或战略，再提供录音、转写。先保留来源和范围。',example:'这次先整理绩效。录音里还提到的人事问题，先保留为线索。',output:'完整来源 + 本次范围',related:['standard','mapping']},
+{title:'逐项确认',doc:'confirmation',heading:'只问需要你判断的地方',body:'明确且一致的内容直接整理。缺少条件或与旧规则冲突的地方，一次问一个。',example:'两位领导共用一份综合分，还是每人各加一份？确认结果：同轮共用。',output:'确认记录，能追溯到来源',related:['terms','requirements']},
+{title:'形成规则',doc:'requirements',anchor:'req-002',heading:'确认后成为现行规则',body:'把结论写入唯一的业务需求。后续系统实现、测试和变更都引用这个编号。',example:'REQ-002：甲先填 2 分，乙改成 5 分，本轮只加 5 分。',output:'一份共用业务定义',related:['model','registry']},
+{title:'分到系统',doc:'implementation',heading:'让开发人员知道改哪里',body:'业务规则不按系统重复编写。每个工程说明自己承担的部分，并链接代码和测试入口。',example:'本轮评分由 Odoo 绩效模块实现；没有提出 Bridge 接口，就不添加 Bridge 开发任务。',output:'系统职责 + 代码入口',related:['handoff','model']},
+{title:'对照验收',doc:'acceptance',anchor:'req-002003评分与上限',heading:'把“做完了”变成可检查的结果',body:'开发人员按场景验证。测试通过、代码已实现和业务已验收分别记录。',example:'两位领导先后修改后，显示 5 分；修改记录完整，其他轮次不受影响。',output:'验收条件 + 实际验证证据',related:['implementation']}
+]},
+develop:{title:'我要交给开发',icon:'develop',description:'开发接手时，先读业务，再找到实现与完成条件。',steps:[
+{title:'看交接首页',doc:'handoff',heading:'先知道任务的边界',body:'首页集中给出业务范围、适用版本、接手顺序和仍缺的信息。',example:'需求已确认、代码已实现，也仍可能处于业务待验收状态。',output:'接手者知道从哪里读起',related:['registry']},
+{title:'读业务规则',doc:'requirements',anchor:'req-002',heading:'按需求编号理解行为',body:'以共同的业务定义作为开发依据，避免每位开发人员形成一套口径。',example:'REQ-002 的综合分属于评分轮次，不属于每一个领导。',output:'明确正常、边界与异常行为',related:['terms','model']},
+{title:'找实现位置',doc:'implementation',heading:'定位自己负责的工程',body:'职责页把需求映射到模块、源码、架构说明与直接相关测试。',example:'综合分和上限看 round_scoring.py；侧栏排序看通用主题。',output:'明确实现职责和技术入口',related:['mapping']},
+{title:'完成验证',doc:'acceptance',heading:'按相同标准交付',body:'先确定受影响的验收范围，再记录实际代码、环境、结果与剩余问题。',example:'覆盖 150 分边界、同轮共享、历史上限及越权操作。',output:'其他人能复核的交付记录',related:['implementation']}
+]},
+rules:{title:'我要查现行规则',icon:'rules',description:'先确定词义，再查当前规则和它对应的实现。',steps:[
+{title:'核对概念',doc:'terms',heading:'先确认大家说的是同一个概念',body:'术语表解决同词不同义。业务模型再说明对象之间的关系。',example:'“绩效核算方式”是业务文本，“评分汇总方式”是形成总分的规则。',output:'统一业务语言',related:['model']},
+{title:'查现行需求',doc:'requirements',anchor:'req-004',heading:'当前行为查这里',body:'会议纪要保留当时的信息；已经确认、目前生效的规则在业务域统一维护。',example:'改历史月份只影响该月；改当月则当月及后续同一分配关系沿用。',output:'现行规则及已知边界',related:['registry','confirmation']},
+{title:'核对实现',doc:'implementation',heading:'业务目标和代码实现分别核实',body:'通过职责页找到实际代码和验证记录。发现不一致时，记录差异后确认处理。',example:'旧版操作手册仍可作为历史资料；当前版本先按本页标明的代码基线核对。',output:'知道规则是否已有实现与证据',related:['acceptance','handoff']}
+]}
+};
+let state={mode:'flow',journey:'research',step:0,doc:'meeting',anchor:''};
+const $=id=>document.getElementById(id);
+const escapeHtml=value=>String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const slug=text=>text.toLowerCase().replace(/[^\p{L}\p{N}_\s-]/gu,'').replace(/\s/g,'-');
+function resolvePath(base,target){const pieces=(base.slice(0,base.lastIndexOf('/')+1)+target).split('/'),out=[];for(const part of pieces){if(part==='..')out.pop();else if(part&&part!=='.')out.push(part);}return out.join('/');}
+function inline(raw,doc){
+ let text=escapeHtml(raw);
+ text=text.replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');
+ return text.replace(/\[([^\]]+)\]\(([^)]+)\)/g,(_,label,href)=>{
+  href=href.replace(/&amp;/g,'&');const [path,anchor='']=href.split('#');
+  const target=path?documents.find(item=>item.path===resolvePath(doc.path,path)):doc;
+  if(target)return `<a href="#${escapeHtml(target.id)}${anchor?':'+escapeHtml(anchor):''}" data-doc="${target.id}" data-anchor="${escapeHtml(anchor)}">${label}</a>`;
+  if(/^https?:\/\//.test(href))return `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+  return `<a href="${escapeHtml(href)}" data-unavailable="true" data-file="${escapeHtml(href)}" title="该链接指向快照之外的源文件">${label}</a>`;
+ });
+}
+function markdown(doc){
+ const lines=doc.markdown.split('\n');let out='',list='',fence=false,code=[];
+ const closeList=()=>{if(list){out+=`</${list}>`;list='';}};
+ for(let i=0;i<lines.length;i++){
+  let line=lines[i];if(line.startsWith('```')){closeList();if(fence){out+=`<pre><code>${escapeHtml(code.join('\n'))}</code></pre>`;code=[];}fence=!fence;continue;}
+  if(fence){code.push(line);continue;}if(!line.trim()){closeList();continue;}
+  if(/^\|/.test(line)&&/^\|[\s:|-]+\|/.test(lines[i+1]||'')){
+   closeList();const cells=row=>row.trim().replace(/^\||\|$/g,'').split('|').map(cell=>cell.trim());out+='<div class="table-scroll"><table><thead><tr>'+cells(line).map(cell=>`<th>${inline(cell,doc)}</th>`).join('')+'</tr></thead><tbody>';i+=2;
+   while(i<lines.length&&lines[i].startsWith('|')){out+='<tr>'+cells(lines[i]).map(cell=>`<td>${inline(cell,doc)}</td>`).join('')+'</tr>';i++;}i--;out+='</tbody></table></div>';continue;
+  }
+  const heading=line.match(/^(#{1,6}) (.*)$/);if(heading){closeList();const n=heading[1].length;out+=`<h${n} id="${escapeHtml(slug(heading[2]))}">${inline(heading[2],doc)}</h${n}>`;continue;}
+  const item=line.match(/^\s*(-|\d+\.) (.*)$/);if(item){const next=/\d/.test(item[1])?'ol':'ul';if(list!==next){closeList();list=next;out+=`<${list}>`;}out+=`<li>${inline(item[2],doc)}</li>`;continue;}
+  closeList();if(line.startsWith('> '))out+=`<blockquote>${inline(line.slice(2),doc)}</blockquote>`;else if(/^---+$/.test(line))out+='<hr>';else out+=`<p>${inline(line,doc)}</p>`;
+ }closeList();return out;
+}
+function showDoc(id,anchor=''){
+ if(!byId[id])return;state.doc=id;state.anchor=anchor;const doc=byId[id];
+ $('reader-title').textContent=doc.title;$('source-path').textContent=doc.path;
+ $('reader-badge').textContent=doc.template?'起草模板':'现有文档';$('reader-badge').classList.toggle('template',doc.template);
+ $('document').innerHTML=markdown(doc);$('document').scrollTop=0;renderDirectory();
+ if(anchor)requestAnimationFrame(()=>{const target=$('document').querySelector(`[id="${CSS.escape(anchor)}"]`);if(target){if(window.innerWidth<=600)target.scrollIntoView({block:'start'});else $('document').scrollTop=target.offsetTop-$('document').offsetTop-12;}});
+}
+function setMode(mode){state.mode=mode;const flow=mode==='flow';$('mode-flow').setAttribute('aria-selected',String(flow));$('mode-tree').setAttribute('aria-selected',String(!flow));$('flow-nav').classList.toggle('hidden',!flow);$('tree-nav').classList.toggle('hidden',flow);$('flow-area').classList.toggle('hidden',!flow);$('context').classList.toggle('hidden',!flow);$('directory-heading').classList.toggle('hidden',flow);$('workspace').style.gridTemplateColumns=flow?'':'minmax(0,1fr)';if(!flow)renderDirectory();}
+function renderDirectory(){
+ const query=$('search-input').value.trim().toLowerCase(),matches=documents.filter(doc=>(doc.title+' '+doc.path+' '+doc.markdown).toLowerCase().includes(query));let html='',group='';
+ for(const doc of matches){if(group!==doc.group){group=doc.group;html+=`<div class="group-label">${group}</div>`;}html+=`<button class="doc-link ${state.doc===doc.id?'active':''}" data-open="${doc.id}" ${state.doc===doc.id?'aria-current="page"':''}>${doc.title}</button>`;}
+ $('directory-list').innerHTML=html||'<div class="empty-search">没有找到相关文档</div>';$('search-results').textContent=query?`找到 ${matches.length} 份文档`:'';
+}
+function chooseStep(index){
+ state.step=index;const journey=journeys[state.journey],step=journey.steps[index];$('journey-description').textContent=journey.description;
+ $('steps').innerHTML=journey.steps.map((item,i)=>`<button class="step ${i===index?'active':''}" data-step="${i}" ${i===index?'aria-current="step"':''}><span>${String(i+1).padStart(2,'0')}</span><strong>${item.title}</strong></button>`).join('');
+ $('context').innerHTML=`<h2>${step.heading}</h2><p>${step.body}</p><div class="scenario"><div class="label">绩效管理示例</div><blockquote>${step.example}</blockquote></div><div class="result"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" stroke-width="2"/></svg><span>${step.output}</span></div><div class="label">也可以接着看</div>${step.related.map(id=>`<button class="related-link" data-open="${id}">${byId[id].title}</button>`).join('')}<div class="next"><button data-direction="-1" ${index===0?'disabled':''}>上一步</button><button class="primary" data-direction="1" ${index===journey.steps.length-1?'disabled':''}>下一步</button></div>`;
+ showDoc(step.doc,step.anchor||'');const current=$('steps').querySelector('[aria-current=step]');if(current&&$('steps').scrollWidth>$('steps').clientWidth)current.scrollIntoView({block:'nearest',inline:'nearest'});
+}
+function chooseJourney(id){state.journey=id;setMode('flow');$('journey-list').querySelectorAll('button').forEach(button=>{const active=button.dataset.journey===id;button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));});chooseStep(0);}
+function toast(text){$('toast').textContent=text;$('toast').classList.remove('hidden');clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('toast').classList.add('hidden'),2400);}
+$('journey-list').innerHTML=Object.entries(journeys).map(([id,item])=>`<button class="journey-button" data-journey="${id}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[item.icon]}</svg>${item.title}</button>`).join('');
+document.addEventListener('click',event=>{
+ const journey=event.target.closest('[data-journey]');if(journey){chooseJourney(journey.dataset.journey);return;}
+ const step=event.target.closest('[data-step]');if(step){chooseStep(Number(step.dataset.step));return;}
+ const next=event.target.closest('[data-direction]');if(next){chooseStep(state.step+Number(next.dataset.direction));return;}
+ const open=event.target.closest('[data-open],[data-doc]');if(open){event.preventDefault();showDoc(open.dataset.open||open.dataset.doc,open.dataset.anchor||'');return;}
+ const external=event.target.closest('[data-unavailable]');if(external){event.preventDefault();toast('源文件位置：'+resolvePath(byId[state.doc].path,external.dataset.file.split('#')[0]));}
+});
+$('mode-flow').onclick=()=>{setMode('flow');chooseStep(state.step);};$('mode-tree').onclick=()=>setMode('tree');$('search-input').oninput=renderDirectory;
+$('overview-button').onclick=()=>{setMode('tree');showDoc('guide');};
+$('copy-path').onclick=async()=>{try{await navigator.clipboard.writeText(byId[state.doc].path);toast('已复制文档路径');}catch{toast('源文件：'+byId[state.doc].path);}};
+chooseJourney('research');
+</script>
+</body>
+</html>
