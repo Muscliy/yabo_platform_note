@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE 调研归档"
+  short_description: "按功能范围整理访谈录音与转写，逐项确认疑问并归档到客户文档仓库"
+  default_prompt: "使用 $fde-research-intake，按我指定的业务范围整理附件，逐项确认疑问并写入当前客户的 Note 仓库。"
