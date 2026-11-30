@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>员工看板 · 布局优化设计稿</title>
+<style>
+:root{
+  --brand:#1677ff;
+  --selected:#1867d4;
+  --link:#0958d9;
+  --page:#f6f8fb;
+  --surface:#ffffff;
+  --line:#dce3ec;
+  --ink:#1f2f3d;
+  --muted:#5e6e80;
+  --ok:#28a745;
+  --warn:#ffac00;
+  --danger:#dc3545;
+  --exceed:#5F4B8B;
+  --warn-ink:#6f541b;
+  --danger-ink:#9a2f3b;
+  --radius:10px;
+  --gap:16px;
+  --font:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#eef2f7;color:var(--ink);font-family:var(--font);font-size:14px;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit}
+img,svg{display:block}
+.wrap{max-width:1280px;margin:0 auto;padding:0 40px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;letter-spacing:.01em;flex:none}
+.brand .logo{width:28px;height:28px;border-radius:7px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:800;line-height:1}
+.brand small{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:.02em;margin-top:1px}
+.topnav{display:flex;gap:20px;margin-left:14px;font-size:12.5px}
+.topnav a{color:var(--muted)}
+.topnav a:hover{color:var(--selected);text-decoration:none}
+.topmeta{margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--muted);letter-spacing:.04em;white-space:nowrap}
+
+/* hero */
+.hero{position:relative;padding:68px 0 52px;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(320px,.88fr);gap:56px;align-items:end;border-bottom:1px solid #cfd8e3}
+.hero::before{content:"";position:absolute;inset:0 -40px 0 -40px;background-image:radial-gradient(#ccd7e4 1px,transparent 1px);background-size:22px 22px;opacity:.5;mask-image:linear-gradient(180deg,#000 0%,transparent 82%);pointer-events:none}
+.hero-copy,.hero-stats{position:relative}
+.kicker{margin:0;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.14em;color:var(--selected);text-transform:uppercase}
+.hero h1{margin:18px 0 0;font-size:clamp(38px,4.6vw,58px);font-weight:700;line-height:1.12;letter-spacing:-.035em}
+.lede{max-width:610px;margin:20px 0 0;color:var(--muted);font-size:15px;line-height:1.85}
+.hero-actions{display:flex;align-items:center;gap:10px;margin-top:28px;flex-wrap:wrap}
+.btn-primary,.btn-ghost{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 15px;border-radius:7px;font-size:12.5px;font-weight:600;text-decoration:none}
+.btn-primary{background:var(--selected);color:#fff;border:1px solid var(--selected)}
+.btn-primary:hover{background:#1459bc;text-decoration:none}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--selected);color:var(--selected);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);border-top:2px solid var(--ink);background:rgba(255,255,255,.62)}
+.stat{padding:15px 17px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat:nth-child(2n){border-right:0}
+.stat:nth-last-child(-n+2){border-bottom:0}
+.stat-k{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:var(--muted)}
+.stat strong{display:block;margin-top:6px;font-size:21px;line-height:1.2;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.stat small{display:block;margin-top:3px;font-size:11px;color:var(--muted);line-height:1.5}
+.source{grid-column:1/-1;margin:10px 0 0;font-size:11px;color:var(--muted)}
+
+/* chapters */
+.chapter{padding:64px 0 0}
+.chapter-head{display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding-top:22px;border-top:1px solid #c7d1dd}
+.chapter-no{padding-top:8px;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;color:var(--selected)}
+.chapter-no span{display:block;margin-top:2px;font-size:9px;letter-spacing:.12em;color:var(--muted)}
+.chapter-head h2{margin:0;font-size:30px;line-height:1.25;letter-spacing:-.025em;font-weight:700}
+.chapter-head p{max-width:790px;margin:10px 0 0;color:var(--muted);font-size:14px;line-height:1.8}
+
+/* issues */
+.issues{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.issue{display:flex;flex-direction:column;min-width:0;padding:18px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.issue-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.issue-no{font-family:var(--mono);font-size:10.5px;color:var(--muted);letter-spacing:.06em}
+.tag{display:inline-flex;align-items:center;height:20px;padding:0 7px;border-radius:4px;font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.04em}
+.tag.p0{background:#fdecec;color:#9a2f3b}
+.tag.p1{background:#fff6e5;color:#6f541b}
+.tag.p2{background:#eef3fb;color:var(--selected)}
+.issue h3{margin:0 0 8px;font-size:16px;line-height:1.4;font-weight:700;letter-spacing:-.01em}
+.issue p{margin:0 0 7px;font-size:12.5px;line-height:1.72;color:var(--muted)}
+.issue p:last-child{margin-bottom:0}
+.issue p b{color:var(--ink);font-weight:600}
+.issue p .rec{color:var(--selected);font-weight:600}
+.mini{display:flex;align-items:center;justify-content:center;min-height:114px;margin-bottom:14px;padding:13px;background:var(--page);border:1px solid #e7edf4;border-radius:8px;overflow:hidden}
+.mini-caption{display:block;margin-top:4px;font-family:var(--mono);font-size:9px;letter-spacing:.03em;color:var(--muted);text-align:center}
+
+.mini-split{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%}
+.mini-group{display:grid;justify-items:center;gap:5px}
+.mini-grid{display:grid;gap:3px}
+.mini-grid.five{grid-template-columns:repeat(5,14px)}
+.mini-grid.three{grid-template-columns:repeat(3,19px)}
+.mini-grid i{display:block;height:13px;border-radius:2px;background:#dbe7f7;border:1px solid #b9cdf1}
+.mini-grid i.empty{background:transparent;border:1px dashed #b6c1cf}
+.mini-arrow{color:#98a2b3;font-size:13px;line-height:1;padding-bottom:16px}
+
+.mini-zeros{display:flex;flex-direction:column;gap:7px;width:100%}
+.mini-zero-row{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap}
+.zero-card{display:flex;align-items:flex-end;width:38px;height:44px;padding:5px 6px;background:#fff;border:1px solid #e3e9f1;border-left:3px solid var(--brand);border-radius:5px;font-size:15px;font-weight:700;color:var(--brand);line-height:1}
+.zero-card.muted{border-left-color:var(--line);color:var(--ink)}
+.zero-card.on{border-left-color:var(--danger);color:var(--danger-ink)}
+.mini-zeros .arrow{color:#98a2b3;font-size:11px;text-align:center}
+
+.mini-empty{display:flex;align-items:center;justify-content:center;gap:22px;width:100%}
+.ghost{position:relative;display:grid;gap:5px;width:132px;padding:10px;border:1px dashed #b9c4d2;border-radius:6px;background:#fff}
+.ghost .ghost-row{display:flex;align-items:center;justify-content:space-between;font-size:9px;color:#7b8898}
+.ghost .ghost-track{height:4px;border-radius:2px;background:#e7edf5}
+.ghost em,.ghost-ring em{position:absolute;left:50%;bottom:-16px;transform:translateX(-50%);font-style:normal;font-family:var(--mono);font-size:8.5px;color:#98a2b3;white-space:nowrap}
+.ghost-ring{position:relative;width:56px;height:56px;border:6px dashed #d5dee9;border-radius:50%}
+
+.mini-layouts{display:flex;align-items:flex-end;justify-content:center;gap:22px;width:100%}
+.lay{display:grid;gap:5px;width:98px}
+.lay-cards{display:grid;gap:3px}
+.lay-cards.v i{height:9px;border-radius:2px;background:#e8f0fb;border:1px solid #b9cdf1}
+.lay-cards.h{grid-template-columns:repeat(3,1fr)}
+.lay-cards.h i{height:16px;border-radius:2px;background:#e8f0fb;border:1px solid #b9cdf1}
+.lay-chart{height:26px;border-radius:3px;background:#f1f5fa;border:1px solid #dce3ec}
+.lay-cap{font-family:var(--mono);font-size:8.5px;color:var(--muted);text-align:center}
+
+.mini-nine{display:flex;align-items:center;justify-content:center;gap:18px;width:100%}
+.mini-cell-wrap{display:grid;gap:5px;justify-items:center}
+.mini-cell-cap{font-family:var(--mono);font-size:8px;color:var(--muted);letter-spacing:.04em}
+.mini-axis-vert{display:grid;gap:2px;font-size:8px;line-height:1.35;color:var(--muted)}
+.nb{position:relative;width:74px;height:42px;padding:5px 6px;border:1px solid #b9cdf1;border-left:3px solid var(--selected);border-radius:5px;background:#e8f0fb;color:var(--selected);font-size:8.5px;line-height:1.2}
+.nb b{position:absolute;right:6px;bottom:4px;font-size:13px;line-height:1;font-weight:700}
+.nb.selected{box-shadow:inset 0 0 0 2px var(--selected)}
+.nb.hover{background:#f3f8ff;border-color:#9fbff0}
+.nb .check{position:absolute;top:-6px;right:-6px;display:grid;place-items:center;width:14px;height:14px;border-radius:50%;background:var(--selected);color:#fff;font-size:8px;font-weight:700}
+.mini-axis{display:grid;gap:2px;font-size:8px;line-height:1.3;color:var(--muted)}
+.mini-axis b{color:var(--selected);font-weight:600}
+
+.mini-head{display:grid;gap:8px;width:100%}
+.mini-head .hline{display:flex;align-items:center;gap:6px}
+.mini-head .hline i{height:6px;border-radius:2px;background:#e3e9f1;display:block}
+.mini-head .hline.long i:first-child{width:76%}
+.mini-head .hline.short i:first-child{width:54%}
+.mini-head .hline em{display:grid;place-items:center;width:11px;height:11px;border-radius:50%;background:#e8eef6;color:#7b8898;font-style:normal;font-size:7px;font-weight:700;flex:none}
+.mini-head .hmeta{display:flex;align-items:center;gap:6px;font-size:8px;color:var(--muted)}
+.mini-head .hmeta span{display:inline-flex;align-items:center;height:16px;padding:0 6px;border:1px solid var(--line);border-radius:3px;background:#fff;font-size:8px}
+
+/* mock toolbar */
+.mock-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:24px 0 12px}
+.devices{display:inline-flex;gap:2px;padding:3px;background:#fff;border:1px solid var(--line);border-radius:8px}
+.devices button{height:34px;padding:0 12px;border:0;border-radius:6px;background:none;color:var(--muted);font-size:12.5px;font-weight:500;cursor:pointer}
+.devices button:hover{color:var(--selected)}
+.devices button[aria-pressed="true"]{background:var(--selected);color:#fff;font-weight:600}
+.mock-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hint{font-size:11.5px;color:var(--muted)}
+.expand{height:34px;padding:0 12px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--ink);font-size:12px;font-weight:600;cursor:pointer}
+.expand:hover{border-color:var(--selected);color:var(--selected)}
+.mock-frame{border:1px solid #cfd8e3;border-radius:14px;background:#fff;box-shadow:0 18px 50px rgba(31,47,61,.08);overflow:hidden}
+.mock-frame.is-phone{background:#e9eef5;padding:0 0 24px}
+.mock-bar{display:flex;align-items:center;gap:10px;height:38px;padding:0 14px;background:#f8fafc;border-bottom:1px solid var(--line);color:var(--muted);font-size:11.5px}
+.mock-frame.is-phone .mock-bar{background:#fff}
+.dots{display:flex;gap:5px}
+.dots i{width:8px;height:8px;border-radius:50%;background:#d5dde7}
+.url{font-family:var(--mono);font-size:10.5px;color:#5e6e80;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.badge{margin-left:auto;padding:2px 8px;border:1px solid var(--line);border-radius:999px;background:#fff;font-family:var(--mono);font-size:10px;color:var(--muted);white-space:nowrap}
+.dash-viewport{position:relative;height:960px;overflow:auto;background:var(--page);container-type:inline-size;container-name:dash;scrollbar-width:thin}
+.dash-viewport.is-phone{width:min(390px,100%);height:780px;margin:24px auto;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 30px rgba(31,47,61,.14);overflow:auto}
+.dash-viewport.is-expanded{height:auto;overflow:visible}
+.dash-viewport.is-expanded.is-phone{height:auto;overflow:visible}
+
+/* dashboard */
+.dash{
+  --brand:#1677ff;--selected:#1867d4;--accent-text:#1867d4;
+  --page:#f6f8fb;--surface:#fff;--line:#dce3ec;--ink:#1f2f3d;--muted:#5e6e80;
+  --ok:#28a745;--warn:#ffac00;--danger:#dc3545;--exceed:#5F4B8B;
+  --warn-ink:#6f541b;--danger-ink:#9a2f3b;
+  min-height:100%;background:var(--page);color:var(--ink);
+  font-family:var(--font);font-size:13px;line-height:1.6;font-variant-numeric:tabular-nums;
+}
+.dash *{box-sizing:border-box}
+.dash h1,.dash h2,.dash h3,.dash p{margin:0}
+.dash button{font:inherit;color:inherit;cursor:pointer}
+.dash button:focus-visible,.dash .select:focus-visible,.dash .date-chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.dash .icon{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+.dash-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:18px 24px;background:var(--surface);border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.01em}
+.dash-title{margin-top:2px;font-size:24px;font-weight:700;line-height:1.25;letter-spacing:-.01em}
+.scope{max-width:690px;margin-top:5px;color:var(--muted);font-size:13px;line-height:1.6}
+.info{display:inline-grid;place-items:center;width:14px;height:14px;margin-left:3px;border:1px solid #b8c3d1;border-radius:50%;font-family:var(--mono);font-size:8px;font-weight:700;color:var(--muted);vertical-align:1px;cursor:help}
+.head-controls{display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap}
+.field{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);white-space:nowrap}
+.select-wrap{position:relative;display:inline-flex}
+.select-wrap::after{content:"";position:absolute;right:11px;top:50%;width:6px;height:6px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.select{height:36px;padding:0 30px 0 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);font-size:13px;appearance:none;cursor:pointer}
+.select:hover{border-color:#b9c4d2}
+.head-controls .field .select{width:200px}
+.head-controls .field:last-of-type .select{width:170px}
+.updated{font-size:12px;color:var(--muted);white-space:nowrap;align-self:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);font-size:13px;font-weight:600;white-space:nowrap}
+.btn:hover{border-color:var(--selected);color:var(--selected)}
+.btn .icon{width:14px;height:14px}
+
+.dash-body{display:flex;flex-direction:column;gap:16px;padding:18px 24px 40px}
+.panel{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.panel-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.panel-title{display:flex;align-items:center;gap:8px;min-width:0}
+.mark{width:3px;height:18px;flex:none;border-radius:2px;background:var(--brand)}
+.panel-title h2{font-size:18px;font-weight:700;line-height:1.35;white-space:nowrap}
+.panel-sub{margin-left:2px;color:var(--muted);font-size:12px;white-space:nowrap}
+.panel-body{padding:14px}
+.panel-meta{display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:1px solid var(--line);color:var(--muted);font-size:12px}
+.panel-meta .icon{width:14px;height:14px}
+
+/* focus */
+.focus{display:grid;grid-template-columns:150px repeat(3,minmax(0,1fr));min-height:92px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.focus-intro{display:flex;flex-direction:column;justify-content:center;padding:14px 18px;border-right:1px solid var(--line)}
+.focus-intro h2{font-size:15px;font-weight:700}
+.focus-intro p{margin-top:3px;font-size:12px;color:var(--muted)}
+.focus-item{display:grid;grid-template-columns:32px minmax(0,1fr) auto;align-items:center;gap:10px;padding:12px 14px;border:0;border-right:1px solid var(--line);background:transparent;text-align:left;min-width:0;transition:background-color 140ms ease}
+.focus-item:last-child{border-right:0}
+.focus-item:hover{background:rgba(22,119,255,.04)}
+.focus-item .ico{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--page);color:var(--muted);flex:none}
+.focus-item .label{display:block;font-size:13px;font-weight:600;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.focus-item .num{display:flex;align-items:baseline;gap:3px;margin-top:2px;font-size:24px;font-weight:650;line-height:1.1;color:var(--brand);letter-spacing:-.01em}
+.focus-item .num small{font-size:12px;font-weight:400;color:var(--muted)}
+.focus-item .chev{color:#98a2b3}
+.focus-item .chev .icon{width:14px;height:14px}
+.focus-item.is-todo .ico{background:rgba(22,119,255,.08);color:var(--accent-text)}
+.focus-item.is-warn{background:rgba(255,172,0,.055)}
+.focus-item.is-warn:hover{background:rgba(255,172,0,.1)}
+.focus-item.is-warn .ico{background:rgba(255,172,0,.15);color:var(--warn-ink)}
+.focus-item.is-warn .num{color:var(--warn-ink)}
+
+/* KPI */
+.kpi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.kpi-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.kpi-stack{display:grid;grid-template-columns:1fr;gap:12px}
+.kpi{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-width:0;min-height:92px;padding:12px 14px 12px 16px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);text-align:left;overflow:hidden;transition:border-color 150ms,box-shadow 150ms,transform 150ms}
+.kpi::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--rail,var(--brand))}
+.kpi:hover{border-color:rgba(22,119,255,.32);box-shadow:0 4px 12px rgba(16,24,40,.08);transform:translateY(-1px)}
+.kpi-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.kpi-label{font-size:15px;font-weight:700;line-height:1.35;letter-spacing:-.005em;color:var(--ink)}
+.kpi-top .icon{width:16px;height:16px;margin-top:2px;color:#8b99aa;flex:none}
+.kpi-value{display:flex;align-items:baseline;gap:5px;margin-top:8px}
+.kpi-value strong{font-size:28px;font-weight:650;line-height:1.05;color:var(--num,var(--brand));letter-spacing:-.02em}
+.kpi-value small{font-size:12px;color:var(--muted);font-weight:400}
+.kpi[data-tone="brand"]{--rail:var(--brand);--num:var(--brand)}
+.kpi[data-tone="warn"]{--rail:var(--warn);--num:var(--warn-ink)}
+.kpi[data-tone="danger"]{--rail:var(--danger);--num:var(--danger-ink)}
+.kpi.is-zero{--rail:var(--line);--num:var(--ink)}
+.kpi.is-zero .kpi-top .icon{color:#aeb9c6}
+
+/* section progress chip */
+.chip-progress{display:grid;grid-template-columns:1fr auto;gap:2px 10px;width:190px;flex:none}
+.chip-progress span{font-size:12px;color:var(--muted)}
+.chip-progress strong{font-size:13px;font-weight:600;color:var(--ink);text-align:right;line-height:1.4;font-variant-numeric:tabular-nums}
+.chip-progress .track{grid-column:1/-1;height:5px;border-radius:3px;background:var(--page);overflow:hidden}
+.chip-progress .track i{display:block;height:100%;border-radius:inherit;background:var(--brand)}
+.chip-empty{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:11.5px;white-space:nowrap}
+
+/* charts */
+.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.chart{min-width:0;padding-right:24px}
+.chart+.chart{padding-right:0;padding-left:24px;border-left:1px solid var(--line)}
+.chart h3{font-size:15px;font-weight:600;line-height:1.4}
+.chart .note{display:block;margin-top:2px;font-size:12px;color:var(--muted);line-height:1.55}
+.chart-body{display:grid;grid-template-columns:132px minmax(0,1fr);align-items:center;gap:20px;margin-top:10px}
+.ring{position:relative;width:122px;height:122px;flex:none}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
+.ring .center strong{font-size:28px;font-weight:650;line-height:1;color:var(--ink)}
+.ring .center small{margin-top:3px;font-size:11.5px;color:var(--muted)}
+.ring circle[role="button"]{cursor:pointer;transition:stroke-width 140ms ease}
+.ring circle[role="button"]:hover{stroke-width:17}
+.legend{display:flex;flex-direction:column;min-width:0}
+.legend button{display:flex;align-items:center;gap:8px;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;font-size:12px;min-width:0}
+.legend button:last-child{border-bottom:0}
+.legend button:hover{color:var(--selected)}
+.legend .dot{width:8px;height:8px;flex:none;border-radius:2px}
+.legend .label{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.legend strong{margin-left:auto;font-size:14px;font-weight:600;white-space:nowrap;color:var(--ink)}
+.legend strong small{margin-left:3px;font-size:12px;font-weight:400;color:var(--muted)}
+
+/* history */
+.history{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.history-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.history-head h3{font-size:15px;font-weight:600;white-space:nowrap}
+.history-head .hint{font-size:12px;color:var(--muted)}
+.seg{display:inline-flex;gap:2px;padding:2px;margin-left:auto;border:1px solid var(--line);border-radius:7px;background:#f2f5f8}
+.seg button{height:32px;padding:0 10px;border:0;border-radius:5px;background:none;color:var(--muted);font-size:12px;white-space:nowrap}
+.seg button:hover{color:var(--ink)}
+.seg button.active{background:var(--selected);color:#fff;font-weight:600}
+.date-range{display:flex;align-items:center;gap:6px}
+.date-chip{display:inline-flex;align-items:center;gap:5px;height:36px;padding:0 9px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);font-size:12px;white-space:nowrap}
+.date-chip .icon{width:13px;height:13px;color:var(--muted)}
+.date-chip:hover{border-color:#b9c4d2}
+.history-body{display:grid;grid-template-columns:190px minmax(0,1fr);align-items:end;gap:28px;margin-top:14px}
+.history-stat span{font-size:12px;color:var(--muted)}
+.history-stat strong{display:flex;align-items:baseline;gap:4px;margin-top:2px;font-size:28px;font-weight:650;line-height:1.1;color:var(--ink)}
+.history-stat strong small{font-size:12px;font-weight:400;color:var(--muted)}
+.history-stat p{margin-top:4px;font-size:12px;color:var(--muted);line-height:1.5}
+.trend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;align-items:end;min-width:0}
+.trend-col{display:grid;grid-template-rows:18px 64px 18px;gap:4px;justify-items:center;min-width:0}
+.trend-col .count{font-size:13px;font-weight:600;color:var(--ink);line-height:1}
+.trend-col .bar-wrap{display:flex;align-items:flex-end;justify-content:center;width:100%;height:64px;border-bottom:1px solid var(--line)}
+.trend-col .bar{width:52px;max-width:70%;border-radius:3px 3px 0 0;background:var(--brand);opacity:.9}
+.trend-col .mon{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* contract columns */
+.chart-block{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.chart-block-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.chart-block-head h3{font-size:15px;font-weight:600}
+.chart-block-head .note{display:block;margin-top:2px;font-size:12px;color:var(--muted)}
+.link{font-size:12px;color:var(--link);white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;height:150px;align-items:end;margin:12px 0 0}
+.col{display:grid;grid-template-rows:20px 94px 20px;gap:4px;justify-items:center;min-width:0}
+.col .count{font-size:14px;font-weight:600;color:var(--ink);line-height:1}
+.col .bar-wrap{display:flex;align-items:flex-end;justify-content:center;width:100%;height:94px;border-bottom:1px solid var(--line)}
+.col .bar{width:56px;max-width:68%;border-radius:4px 4px 0 0}
+.col .lbl{font-size:12px;color:var(--muted);line-height:1.3;text-align:center}
+.col.is-zero .count{color:var(--muted);font-weight:500}
+.col.is-zero .bar{height:2px!important;background:var(--line)!important}
+
+/* training */
+.training-body{display:grid;grid-template-columns:minmax(250px,.78fr) minmax(0,1.22fr);gap:24px;padding-top:14px}
+.training-chart{min-width:0;padding-left:24px;border-left:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}
+.training-chart h3{font-size:15px;font-weight:600}
+.training-chart .note{margin-top:2px;font-size:12px;color:var(--muted)}
+.bars{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.bar-row{display:grid;grid-template-columns:96px minmax(0,1fr) 64px;align-items:center;gap:10px;min-height:28px}
+.bar-row .bl{font-size:12px;color:var(--ink);white-space:nowrap}
+.bar-track{height:12px;border-radius:3px;background:var(--page);overflow:hidden}
+.bar-track i{display:block;height:100%;border-radius:inherit;background:var(--brand)}
+.bar-row .bv{font-size:12.5px;font-weight:600;text-align:right;color:var(--ink);white-space:nowrap}
+.bar-row .bv small{margin-left:3px;font-size:12px;font-weight:400;color:var(--muted)}
+
+/* talent */
+.talent-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.talent-cycle .select{width:220px}
+.distribution{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(240px,.7fr);gap:20px;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+.talent-matrix{display:grid;grid-template-columns:44px minmax(0,1fr);grid-template-rows:auto 24px;gap:5px 10px;min-width:0}
+.axis-y{display:grid;grid-template-rows:repeat(3,minmax(0,1fr));gap:10px;color:var(--muted);font-size:12px;text-align:center}
+.axis-y span{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.axis-x{grid-column:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:10px;color:var(--muted);font-size:12px;text-align:center}
+.nine-box{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;min-width:0}
+.nine-box .cell{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-width:0;min-height:118px;padding:12px;border:1px solid var(--cell-line);border-left:4px solid var(--cell-ink);border-radius:10px;background:var(--cell-bg);text-align:left;transition:box-shadow 150ms,border-color 150ms,transform 150ms}
+.nine-box .cell:hover{border-color:var(--selected);transform:translateY(-1px);box-shadow:0 4px 12px rgba(22,119,255,.1)}
+.nine-box .cell.selected{box-shadow:inset 0 0 0 2px var(--selected),0 4px 12px rgba(22,119,255,.12)}
+.cell-top{display:flex;align-items:flex-start;justify-content:space-between;gap:6px;width:100%}
+.cell-name{font-size:14px;font-weight:700;line-height:1.3;color:var(--ink)}
+.cell-check{display:none;place-items:center;width:15px;height:15px;border-radius:50%;background:var(--selected);color:#fff;font-size:9px;line-height:1;flex:none;margin-top:1px}
+.cell.selected .cell-check{display:grid}
+.cell strong{font-size:28px;font-weight:650;line-height:1;color:var(--cell-ink);letter-spacing:-.02em}
+.cell-track{display:block;width:100%;height:4px;border-radius:999px;background:rgba(255,255,255,.75);overflow:hidden}
+.cell-track i{display:block;height:100%;border-radius:inherit;background:var(--cell-ink)}
+.cell[data-tone="brand"]{--cell-bg:#e8f0fb;--cell-line:#b9cdf1;--cell-ink:#1867d4}
+.cell[data-tone="warn"]{--cell-bg:#fff7e7;--cell-line:#f0d9a8;--cell-ink:#6f541b}
+.cell[data-tone="ok"]{--cell-bg:#e9f4ec;--cell-line:#c0e0c7;--cell-ink:#26793b}
+.cell[data-tone="danger"]{--cell-bg:#fbeaec;--cell-line:#efc2c7;--cell-ink:#9a2f3b}
+.cell[data-tone="muted"]{--cell-bg:#f3f4f5;--cell-line:#d9dde2;--cell-ink:#5e6e80}
+.cell[data-tone="exceed"]{--cell-bg:#efedf3;--cell-line:#d2ccdf;--cell-ink:#5F4B8B}
+.talent-detail{display:flex;flex-direction:column;min-width:0;padding:0 0 0 20px;border:0;border-left:1px solid var(--line);background:transparent}
+.detail-label{font-size:12px;color:var(--muted)}
+.detail-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:10px}
+.detail-head h3{font-size:22px;font-weight:700;line-height:1.2}
+.detail-head strong{display:flex;align-items:baseline;gap:3px;font-size:30px;font-weight:650;line-height:1;color:var(--brand)}
+.detail-head strong small{font-size:12px;font-weight:400;color:var(--muted)}
+.talent-detail p{margin-top:5px;font-size:12px;color:var(--muted)}
+.detail-share{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;font-size:12px;color:var(--muted)}
+.detail-share strong{font-size:16px;font-weight:600;color:var(--ink)}
+.detail-track{height:6px;margin:8px 0 0;border-radius:999px;background:var(--line);overflow:hidden}
+.detail-base{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:12px;color:var(--muted)}
+.detail-track i{display:block;height:100%;border-radius:inherit;background:var(--brand)}
+.talent-detail .detail-tip{margin-top:auto;padding-top:16px;font-size:12px;line-height:1.6;color:var(--muted)}
+.detail-action{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:36px;margin-top:10px;padding:0 11px;border:1px solid var(--selected);border-radius:6px;background:var(--selected);color:#fff;font-size:12.5px;font-weight:600}
+.detail-action:hover{background:#1459bc}
+.detail-action .icon{width:14px;height:14px}
+
+/* container: dashboard breakpoints */
+@container dash (max-width:1000px){
+  .dash-head{align-items:flex-start}
+  .dash-head .head-controls{width:100%;justify-content:flex-start}
+  .dash-head .head-controls .field{flex:1 1 200px}
+  .dash-head .head-controls .field .select,.dash-head .head-controls .field:last-of-type .select{width:100%}
+  .dash-head .updated{margin-left:auto}
+  .panel-head{flex-wrap:wrap}
+  .chip-progress{width:170px}
+  .training-body{grid-template-columns:1fr;gap:18px}
+  .training-body .kpi-stack{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .training-chart{padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:16px}
+  .distribution{grid-template-columns:1fr}
+  .talent-detail{padding:16px 0 0;border-left:0;border-top:1px solid var(--line)}
+  .history-head .seg{margin-left:0}
+  .history-head .date-range{width:100%}
+}
+@container dash (max-width:760px){
+  .focus{grid-template-columns:126px repeat(3,minmax(0,1fr))}
+  .focus-item{padding:12px 10px;grid-template-columns:28px minmax(0,1fr) auto;gap:8px}
+  .focus-item .ico{width:28px;height:28px}
+  .focus-item .label{font-size:12px}
+  .focus-item .num{font-size:21px}
+  .chart-body{grid-template-columns:116px minmax(0,1fr);gap:14px}
+  .ring{width:110px;height:110px}
+}
+@container dash (max-width:650px){
+  .dash-head{padding:16px}
+  .dash-title{font-size:22px}
+  .dash-body{padding:12px 12px 32px;gap:12px}
+  .focus{grid-template-columns:1fr;min-height:0}
+  .focus-intro{border-right:0;border-bottom:1px solid var(--line);padding:12px 14px}
+  .focus-item{border-right:0;border-bottom:1px solid var(--line);min-height:62px}
+  .focus-item:last-child{border-bottom:0}
+  .kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpi-grid .kpi:last-child:nth-child(odd){grid-column:1/-1}
+  .kpi-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpi-row .kpi:last-child:nth-child(odd){grid-column:1/-1}
+  .kpi-stack,.training-body .kpi-stack{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpi-stack .kpi:last-child:nth-child(odd){grid-column:1/-1}
+  .kpi{min-height:92px;padding:11px 12px 11px 14px}
+  .kpi-label{font-size:14px}
+  .kpi-value strong{font-size:26px}
+  .panel-head{flex-direction:column;align-items:stretch;gap:10px}
+  .panel-title h2{white-space:normal}
+  .panel-sub{display:none}
+  .panel-head > .select-wrap{width:100%}
+  .panel-head > .select-wrap .select,.talent-cycle .select{width:100%}
+  .chip-progress{width:100%}
+  .charts{grid-template-columns:1fr;gap:0}
+  .chart{padding-right:0}
+  .chart+.chart{margin-top:16px;padding:16px 0 0;border-left:0;border-top:1px solid var(--line)}
+  .chart-body{grid-template-columns:120px minmax(0,1fr)}
+  .history-body{grid-template-columns:1fr;gap:14px}
+  .trend{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .history-stat{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .history-stat strong{margin-top:0}
+  .history-stat p{width:100%;margin-top:0}
+  .history-head .seg{width:100%;justify-content:space-between}
+  .history-head .seg button{flex:1;padding:0 6px}
+  .date-range{flex-wrap:wrap}
+  .cols{height:136px;gap:8px}
+  .col{grid-template-rows:20px 80px 20px}
+  .col .bar-wrap{height:80px}
+  .col .bar{width:34px}
+  .training-body{padding-top:12px}
+  .talent-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .talent-kpis .kpi:last-child:nth-child(odd){grid-column:1/-1}
+  .distribution{gap:16px}
+  .talent-matrix{grid-template-columns:40px minmax(0,1fr);gap:4px 6px}
+  .axis-y,.axis-x{gap:5px;font-size:12px}
+  .nine-box{gap:5px}
+  .nine-box .cell{min-height:94px;padding:8px;border-left-width:3px;border-radius:8px}
+  .cell-name{font-size:12px}
+  .cell strong{font-size:22px}
+  .cell-check{width:13px;height:13px;font-size:8px}
+  .talent-detail{padding:14px}
+  .detail-head h3{font-size:20px}
+  .detail-head strong{font-size:26px}
+  .detail-share{padding-top:16px}
+  .dash-head .head-controls{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end}
+  .dash-head .head-controls .field{display:grid;gap:4px;flex:none}
+  .dash-head .head-controls .field .select,.dash-head .head-controls .field:last-of-type .select{width:100%}
+  .dash-head .updated{grid-column:1;order:3;margin-left:0;align-self:center}
+  .dash-head .head-controls .btn{grid-column:2;justify-self:end;order:3}
+  .panel-head .head-controls{width:100%;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .panel-head .head-controls .seg{width:100%;justify-content:space-between}
+  .panel-head .head-controls .seg button{flex:1;padding:0 6px}
+  .panel-head .head-controls .date-range{width:100%;flex-wrap:wrap;gap:6px}
+  .panel-head .head-controls .field{display:flex;align-items:center;gap:8px;white-space:nowrap}
+  .panel-head .head-controls .field .select{width:auto;min-width:84px}
+  .scope{font-size:12px}
+  .panel-meta{font-size:11px}
+  .bar-row{grid-template-columns:84px minmax(0,1fr) 58px;gap:8px}
+}
+@container dash (max-width:400px){
+  .axis-y,.axis-x{font-size:12px}
+  .cell-name{font-size:11.5px}
+  .cell strong{font-size:20px}
+}
+
+/* spec */
+.spec-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:14px;margin-top:28px}
+.spec-card{padding:20px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.spec-card h3{margin:0 0 4px;font-size:15px;font-weight:700}
+.spec-card .spec-note{margin:0 0 12px;font-size:11.5px;color:var(--muted)}
+.swatches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.sw{display:flex;align-items:center;gap:9px;min-width:0;padding:7px 8px;border:1px solid #eef1f5;border-radius:7px}
+.sw i{width:24px;height:24px;flex:none;border-radius:6px;border:1px solid rgba(0,0,0,.06)}
+.sw b{display:block;font-size:11px;font-weight:600;line-height:1.4}
+.sw span{display:block;font-family:var(--mono);font-size:9.5px;line-height:1.4;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.type-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #eef1f5}
+.type-row:last-child{border-bottom:0}
+.type-row b{font-size:12px;font-weight:600}
+.type-row span{font-family:var(--mono);font-size:10.5px;color:var(--muted);white-space:nowrap}
+.rules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
+.rule{padding:16px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.rule b{display:block;margin-bottom:6px;font-size:12.5px;font-weight:700}
+.rule p{margin:0;font-size:11.5px;line-height:1.7;color:var(--muted)}
+.callout{margin-top:14px;padding:15px 17px;border:1px solid #f0d9a8;border-radius:10px;background:#fffaf0;color:#6f541b;font-size:12px;line-height:1.8}
+.callout b{color:#5b4514}
+.callout.blue{border-color:#c8d9f4;background:#f5f9ff;color:#2c4f80}
+
+/* plan */
+.table-wrap{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.table-hint{display:none;margin:14px 2px -6px;font-size:11.5px;color:var(--muted);text-align:right}
+table{width:100%;min-width:780px;border-collapse:collapse;font-size:12px}
+th{padding:11px 13px;background:#f8fafc;border-bottom:1px solid var(--line);color:var(--muted);font-size:10px;font-weight:600;letter-spacing:.07em;text-align:left;white-space:nowrap}
+td{padding:12px 13px;border-bottom:1px solid #eef1f5;vertical-align:top;line-height:1.65}
+tr:last-child td{border-bottom:0}
+td:first-child{font-family:var(--mono);font-size:10.5px;color:var(--selected);white-space:nowrap}
+td strong{font-weight:600}
+td code{font-family:var(--mono);font-size:10.5px;background:#f4f7fa;border:1px solid #e7edf4;border-radius:4px;padding:1px 4px;white-space:nowrap}
+.dont{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
+.dont div{padding:12px 14px;border:1px solid #e6ebf2;border-radius:8px;background:rgba(255,255,255,.6);font-size:11.5px;color:var(--muted)}
+.dont b{display:block;margin-bottom:3px;color:var(--ink);font-weight:600}
+
+/* footer */
+.footer{margin-top:64px;padding:22px 0 40px;border-top:1px solid #c7d1dd;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:11px;line-height:1.7}
+@media (max-width:650px){.table-hint{display:block}}
+.footer .mono{font-family:var(--mono);font-size:10px;letter-spacing:.03em}
+
+/* document responsive */
+@media (max-width:1040px){
+  .wrap{padding:0 26px}
+  .hero::before{inset:0 -26px}
+  .hero{grid-template-columns:1fr;gap:32px;padding:52px 0 42px}
+  .hero-stats{max-width:640px}
+  .issues{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rules,.dont{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spec-grid{grid-template-columns:1fr}
+}
+@media (max-width:820px){
+  .topnav{display:none}
+  .chapter{padding-top:52px}
+  .chapter-head{grid-template-columns:1fr;gap:6px}
+  .chapter-no{padding-top:0}
+  .chapter-head h2{font-size:26px}
+  .dash-viewport{height:820px}
+  .mock-actions .hint{display:none}
+}
+@media (max-width:650px){
+  .wrap{padding:0 16px}
+  .hero::before{inset:0 -16px}
+  .topbar-in{height:56px}
+  .topmeta{display:none}
+  .hero{padding:38px 0 34px}
+  .hero h1{font-size:clamp(29px,8.2vw,34px)}
+  .lede{font-size:13.5px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .stat{padding:12px}
+  .stat strong{font-size:18px}
+  .chapter{padding-top:44px}
+  .chapter-head h2{font-size:23px}
+  .issues{grid-template-columns:1fr}
+  .rules,.dont{grid-template-columns:1fr}
+  .swatches{grid-template-columns:1fr}
+  .spec-card{padding:16px}
+  .mock-toolbar{align-items:flex-start}
+  .devices button{height:32px;padding:0 9px;font-size:11.5px}
+  .dash-viewport{height:760px}
+  .dash-viewport.is-phone{height:720px;margin:14px auto}
+  .footer{margin-top:44px}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand"><span class="logo">Y</span><span>员工看板<span class="sr-only">布局设计稿</span><small>YABO · HCM DESIGN</small></span></div>
+    <nav class="topnav" aria-label="文档章节">
+      <a href="#review">01 评审</a>
+      <a href="#proposal">02 建议稿</a>
+      <a href="#spec">03 规范</a>
+      <a href="#plan">04 落地</a>
+    </nav>
+    <div class="topmeta">LAYOUT REVIEW / V1 / 2026-10-31</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="kicker">Design review · 员工看板</p>
+      <h1 id="hero-title">九个数字，<br>排成一眼能看完的三行。</h1>
+      <p class="lede">员工看板的问题不在信息多少，而在栅格断行、卡片空高和状态权重。本稿只重排布局与密度：统计口径、权限、独立期间和下钻路径全部不动。</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#proposal">看建议稿 <span aria-hidden="true">→</span></a>
+        <a class="btn-ghost" href="#review">先看六个问题</a>
+      </div>
+    </div>
+    <div class="hero-stats" aria-label="关键变化">
+      <div class="stat"><span class="stat-k">指标栅格</span><strong>9 → 3 × 3</strong><small>生命周期区不再 5 + 4</small></div>
+      <div class="stat"><span class="stat-k">卡片高度</span><strong>140 → 92</strong><small>px，保留 28px 数字与点击面积</small></div>
+      <div class="stat"><span class="stat-k">空列 / 空占位</span><strong>5 + 4 → 0</strong><small>断点前后都不留洞</small></div>
+      <div class="stat"><span class="stat-k">窄屏验收</span><strong>390px</strong><small>无横向溢出，控件 ≥ 36px</small></div>
+      <p class="source">依据 <b>DESIGN.md</b>、<code>custom_hr_workbench</code> 源码与 1440 / 390 截图。图中数值为布局演示，不代表真实统计。实施状态：2026-10-31 已落地 P0/P1 与 P2-07；九宫格色彩例外待拍板。</p>
+    </div>
+  </section>
+
+  <section class="chapter" id="review" aria-labelledby="review-title">
+    <header class="chapter-head">
+      <div class="chapter-no">01<span>REVIEW</span></div>
+      <div>
+        <h2 id="review-title">六个问题，都是布局问题</h2>
+        <p>从现有 1440px 首屏能直接看到：指标墙占了最多空间，真正需要处理的数字反而不突出。下面六条按影响排序，每条都给可落地的替代方案。</p>
+      </div>
+    </header>
+
+    <div class="issues">
+
+      <article class="issue">
+        <div class="issue-top"><span class="issue-no">01</span><span class="tag p0">P0</span></div>
+        <div class="mini" aria-hidden="true">
+          <div class="mini-split">
+            <div class="mini-group">
+              <div class="mini-grid five">
+                <i></i><i></i><i></i><i></i><i></i>
+                <i></i><i></i><i></i><i></i><i class="empty"></i>
+              </div>
+              <span class="mini-caption">现状 · 5 + 4</span>
+            </div>
+            <span class="mini-arrow">→</span>
+            <div class="mini-group">
+              <div class="mini-grid three">
+                <i></i><i></i><i></i>
+                <i></i><i></i><i></i>
+                <i></i><i></i><i></i>
+              </div>
+              <span class="mini-caption">建议 · 3 × 3</span>
+            </div>
+          </div>
+        </div>
+        <h3>九张卡挤进五列，右下永远空一格</h3>
+        <p><b>现状：</b>桌面 5 列排成 5 + 4，1000px 以下又跳成 3 列；断点前后节奏不一致，卡片宽度也被反复拉扯。</p>
+        <p><span class="rec">建议：</span>生命周期区固定 3 列 × 3 行；650px 以下 2 列，末项跨 2 列。空列消失，每张卡仍有 350px 左右的宽度。</p>
+      </article>
+
+      <article class="issue">
+        <div class="issue-top"><span class="issue-no">02</span><span class="tag p0">P0</span></div>
+        <div class="mini" aria-hidden="true">
+          <div class="mini-zeros">
+            <div class="mini-zero-row">
+              <span class="zero-card">0</span><span class="zero-card">0</span><span class="zero-card">0</span><span class="zero-card on">5</span>
+            </div>
+            <span class="arrow">↓ 零值转中性</span>
+            <div class="mini-zero-row">
+              <span class="zero-card muted">0</span><span class="zero-card muted">0</span><span class="zero-card muted">0</span><span class="zero-card on">5</span>
+            </div>
+          </div>
+        </div>
+        <h3>零值全是品牌蓝，真实异常被稀释</h3>
+        <p><b>现状：</b>九张卡里多数是 0，却和真实值用同一个蓝色 28px 数字；用户第一眼看到的是“满屏蓝”，不是“哪里有事”。</p>
+        <p><span class="rec">建议：</span>0 值数字回到正文色，左侧强调线改中性灰；非零才用品牌色或语义色。零值仍可点击、可下钻，不降低透明度伪装成禁用。</p>
+      </article>
+
+      <article class="issue">
+        <div class="issue-top"><span class="issue-no">03</span><span class="tag p0">P0</span></div>
+        <div class="mini" aria-hidden="true">
+          <div class="mini-empty">
+            <div class="ghost">
+              <div class="ghost-row"><span>交接确认</span><span>—</span></div>
+              <div class="ghost-track"></div>
+              <em>仍占 230px</em>
+            </div>
+            <div class="ghost-ring"><em>174px 空环</em></div>
+          </div>
+        </div>
+        <h3>空进度、空环、重复图例都在占地方</h3>
+        <p><b>现状：</b>交接总量为 0 时仍显示“—”和空轨道；离职 / 交接没有数据时保留 174px 空环与三行 0 图例；柱图下面还有一份与柱顶数字相同的图例。</p>
+        <p><span class="rec">建议：</span>无数据收成一行“暂无交接事项”；空态高度压到 64px 以内并保留零值入口；柱图隐藏重复图例。</p>
+      </article>
+
+      <article class="issue">
+        <div class="issue-top"><span class="issue-no">04</span><span class="tag p1">P1</span></div>
+        <div class="mini" aria-hidden="true">
+          <div class="mini-layouts">
+            <div class="lay">
+              <div class="lay-cards v"><i></i><i></i><i></i></div>
+              <div class="lay-chart"></div>
+              <span class="lay-cap">现状 · 纵排</span>
+            </div>
+            <span class="mini-arrow" style="padding-bottom:20px">→</span>
+            <div class="lay">
+              <div class="lay-cards h"><i></i><i></i><i></i></div>
+              <div class="lay-chart"></div>
+              <span class="lay-cap">建议 · 横排</span>
+            </div>
+          </div>
+        </div>
+        <h3>合同和培训的纵向堆叠，把页面拉长</h3>
+        <p><b>现状：</b>合同 3 张卡纵排约 420px，与右侧图表不等高；培训 3 张卡加 4 条进度条再叠一轮，区高超过 380px。</p>
+        <p><span class="rec">建议：</span>合同 3 卡横排、图放在下方；培训左卡右图。卡片列压到 300px 左右，整区不超过 440px；宽屏用横向空间换纵向高度。</p>
+      </article>
+
+      <article class="issue">
+        <div class="issue-top"><span class="issue-no">05</span><span class="tag p1">P1</span></div>
+        <div class="mini" aria-hidden="true">
+          <div class="mini-nine">
+            <div class="mini-cell-wrap"><div class="nb hover">明星<b>38</b></div><span class="mini-cell-cap">hover</span></div>
+            <div class="mini-cell-wrap"><div class="nb selected">明星<b>38</b><span class="check">✓</span></div><span class="mini-cell-cap">selected</span></div>
+            <div class="mini-axis-vert"><span>高潜</span><span>中潜</span><span>低潜</span></div>
+          </div>
+        </div>
+        <h3>九宫格的“选中”和“悬停”长得一样</h3>
+        <p><b>现状：</b>两者都是蓝边 + 阴影；截图里高亮“明星”时，右侧速览却显示“潜力股”，用户无法判断哪个是当前选中。390px 下 32px 的纵轴还把“高潜力”拆成两行。</p>
+        <p><span class="rec">建议：</span>选中用 2px 品牌环 + 名称旁勾选；hover 只提亮边框。窄屏轴宽 40–44px，标签改为“高潜 / 中潜 / 低潜”；点击格子仍保持原下钻。</p>
+      </article>
+
+      <article class="issue">
+        <div class="issue-top"><span class="issue-no">06</span><span class="tag p2">P2</span></div>
+        <div class="mini" aria-hidden="true">
+          <div class="mini-head">
+            <div class="hline long"><i></i><i></i><i></i></div>
+            <div class="hline short"><i></i><em>i</em></div>
+            <div class="hmeta"><span>更新于 10:31</span><span>刷新数据</span></div>
+          </div>
+        </div>
+        <h3>页头说明两行，刷新后不知道数据时点</h3>
+        <p><b>现状：</b>1440px 已把范围说明折成两行，挤压右侧筛选；后端已返回 <code>refreshed_at</code>，但页面没有显示。</p>
+        <p><span class="rec">建议：</span>说明收成一行，完整口径放进 tooltip；刷新旁显示“更新于 10:31”。另：九宫格语义色与 DESIGN §2“品牌浅色”冲突，需要二选一并写回规范。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="chapter" id="proposal" aria-labelledby="proposal-title">
+    <header class="chapter-head">
+      <div class="chapter-no">02<span>PROPOSAL</span></div>
+      <div>
+        <h2 id="proposal-title">建议稿：先看事，再看量</h2>
+        <p>按 1440px 内容区绘制，内容宽 1180px；窄屏按 390px 验收。右上角可切换设备，下面所有交互只做视觉演示，数字为演示值。</p>
+      </div>
+    </header>
+
+    <div class="mock-toolbar">
+      <div class="devices" role="group" aria-label="预览设备">
+        <button type="button" data-view="desktop" aria-pressed="true">桌面 1440</button>
+        <button type="button" data-view="phone" aria-pressed="false">窄屏 390</button>
+      </div>
+      <div class="mock-actions">
+        <span class="hint">视口内可滚动 · 可展开为全高</span>
+        <button type="button" class="expand" id="expandBtn">展开全部</button>
+      </div>
+    </div>
+
+    <div class="mock-frame" id="mockFrame">
+      <div class="mock-bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="url">yabo.local / 员工 → 员工看板</span>
+        <span class="badge" id="viewLabel">1440 × 960</span>
+      </div>
+
+      <div class="dash-viewport" id="dashViewport">
+        <div class="dash">
+          <header class="dash-head">
+            <div>
+              <p class="eyebrow">员工事务</p>
+              <h1 class="dash-title">员工看板</h1>
+              <p class="scope">公司 / 主职部门作用于全部区域；调动、培训与人才周期各自独立。<span class="info" title="公司与主职部门作用于各区域；调动与培训期间各自选择，当前事项、到期提醒与人才周期保持独立。">i</span></p>
+            </div>
+            <div class="head-controls">
+              <label class="field">公司
+                <span class="select-wrap"><select class="select" aria-label="公司"><option>当前允许公司</option><option>嘉兴雅博电器</option></select></span>
+              </label>
+              <label class="field">主职部门
+                <span class="select-wrap"><select class="select" aria-label="主职部门"><option>全部部门</option><option>塑件成型部</option><option>模具制造部</option></select></span>
+              </label>
+              <span class="updated">更新于 10:31</span>
+              <button type="button" class="btn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4"/></svg>刷新数据</button>
+            </div>
+          </header>
+
+          <div class="dash-body">
+
+            <section class="focus" aria-label="今日关注">
+              <div class="focus-intro"><h2>今日关注</h2><p>3 项需处理</p></div>
+              <button type="button" class="focus-item is-todo">
+                <span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 12l2.5 2.5L16 9"/></svg></span>
+                <span><span class="label">轮到我审批</span><span class="num">2<small>单</small></span></span>
+                <span class="chev"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
+              </button>
+              <button type="button" class="focus-item is-warn">
+                <span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+                <span><span class="label">合同即将到期</span><span class="num">5<small>人</small></span></span>
+                <span class="chev"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
+              </button>
+              <button type="button" class="focus-item is-warn">
+                <span class="ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h7l5 5v13H6z"/><path d="M13 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span>
+                <span><span class="label">合同明细待核实</span><span class="num">3<small>人</small></span></span>
+                <span class="chev"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
+              </button>
+            </section>
+
+            <section class="panel" aria-labelledby="lifecycle-title">
+              <header class="panel-head">
+                <div class="panel-title"><span class="mark" aria-hidden="true"></span><h2 id="lifecycle-title">人事流程与交接</h2><span class="panel-sub">当前存量 · 不含历史</span></div>
+                <div class="chip-progress" aria-label="交接确认 3 / 8，38%">
+                  <span>交接确认</span><strong>3 / 8</strong>
+                  <div class="track"><i style="width:38%"></i></div>
+                </div>
+              </header>
+              <div class="panel-body">
+                <div class="kpi-grid">
+                  <button type="button" class="kpi" data-tone="brand">
+                    <span class="kpi-top"><span class="kpi-label">尚未转正</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.5 3.5-5.5 7-5.5s6.2 2 7 5.5"/></svg></span>
+                    <span class="kpi-value"><strong>4</strong><small>人</small></span>
+                  </button>
+                  <button type="button" class="kpi" data-tone="warn">
+                    <span class="kpi-top"><span class="kpi-label">即将转正</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17M9 15l2 2 4-4"/></svg></span>
+                    <span class="kpi-value"><strong>2</strong><small>人</small></span>
+                  </button>
+                  <button type="button" class="kpi" data-tone="brand">
+                    <span class="kpi-top"><span class="kpi-label">轮到我审批</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 12l2.5 2.5L16 9"/></svg></span>
+                    <span class="kpi-value"><strong>2</strong><small>单</small></span>
+                  </button>
+                  <button type="button" class="kpi" data-tone="brand">
+                    <span class="kpi-top"><span class="kpi-label">离职待审批</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10M7 21h10M8 3c0 4 8 5 8 9s-8 5-8 9M16 3c0 4-8 5-8 9s8 5 8 9"/></svg></span>
+                    <span class="kpi-value"><strong>2</strong><small>人</small></span>
+                  </button>
+                  <button type="button" class="kpi" data-tone="danger">
+                    <span class="kpi-top"><span class="kpi-label">离职待执行</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h5v16h-5M10 8l-4 4 4 4M6 12h9"/></svg></span>
+                    <span class="kpi-value"><strong>1</strong><small>人</small></span>
+                  </button>
+                  <button type="button" class="kpi" data-tone="danger">
+                    <span class="kpi-top"><span class="kpi-label">待交接</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg></span>
+                    <span class="kpi-value"><strong>3</strong><small>人</small></span>
+                  </button>
+                  <button type="button" class="kpi" data-tone="danger">
+                    <span class="kpi-top"><span class="kpi-label">待接收确认</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12l2.3 2.3 4.7-5"/></svg></span>
+                    <span class="kpi-value"><strong>2</strong><small>人</small></span>
+                  </button>
+                  <button type="button" class="kpi" data-tone="brand">
+                    <span class="kpi-top"><span class="kpi-label">交接事项总量</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></span>
+                    <span class="kpi-value"><strong>8</strong><small>项</small></span>
+                  </button>
+                  <button type="button" class="kpi" data-tone="brand">
+                    <span class="kpi-top"><span class="kpi-label">已确认交接</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4 4L19 7"/></svg></span>
+                    <span class="kpi-value"><strong>3</strong><small>项</small></span>
+                  </button>
+                </div>
+
+                <div class="charts">
+                  <article class="chart">
+                    <h3>离职申请办理状态</h3>
+                    <span class="note">当前审批中与通过未执行，不是历史离职人数</span>
+                    <div class="chart-body">
+                      <div class="ring">
+                        <svg viewBox="0 0 120 120" role="img" aria-label="离职申请办理状态，共 3 单">
+                          <circle cx="60" cy="60" r="45" fill="none" stroke="#dce3ec" stroke-width="13"/>
+                          <circle cx="60" cy="60" r="45" fill="none" stroke="#1677ff" stroke-width="13" stroke-dasharray="188.5 94.25" transform="rotate(-90 60 60)"/>
+                          <circle cx="60" cy="60" r="45" fill="none" stroke="#ffac00" stroke-width="13" stroke-dasharray="94.25 188.5" stroke-dashoffset="-188.5" transform="rotate(-90 60 60)"/>
+                        </svg>
+                        <div class="center"><strong>3</strong><small>单</small></div>
+                      </div>
+                      <div class="legend">
+                        <button type="button"><span class="dot" style="background:#1677ff"></span><span class="label">审批中</span><strong>2<small>单</small></strong></button>
+                        <button type="button"><span class="dot" style="background:#ffac00"></span><span class="label">通过待执行</span><strong>1<small>单</small></strong></button>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="chart">
+                    <h3>工作交接办理状态</h3>
+                    <span class="note">当前离职申请的交接事项，按事项数统计</span>
+                    <div class="chart-body">
+                      <div class="ring">
+                        <svg viewBox="0 0 120 120" role="img" aria-label="工作交接办理状态，共 8 项">
+                          <circle cx="60" cy="60" r="45" fill="none" stroke="#dce3ec" stroke-width="13"/>
+                          <circle cx="60" cy="60" r="45" fill="none" stroke="#dc3545" stroke-width="13" stroke-dasharray="106.03 176.71" transform="rotate(-90 60 60)"/>
+                          <circle cx="60" cy="60" r="45" fill="none" stroke="#ffac00" stroke-width="13" stroke-dasharray="70.69 212.05" stroke-dashoffset="-106.03" transform="rotate(-90 60 60)"/>
+                          <circle cx="60" cy="60" r="45" fill="none" stroke="#28a745" stroke-width="13" stroke-dasharray="106.03 176.71" stroke-dashoffset="-176.72" transform="rotate(-90 60 60)"/>
+                        </svg>
+                        <div class="center"><strong>8</strong><small>项</small></div>
+                      </div>
+                      <div class="legend">
+                        <button type="button"><span class="dot" style="background:#dc3545"></span><span class="label">待交接</span><strong>3<small>项</small></strong></button>
+                        <button type="button"><span class="dot" style="background:#ffac00"></span><span class="label">待接收确认</span><strong>2<small>项</small></strong></button>
+                        <button type="button"><span class="dot" style="background:#28a745"></span><span class="label">已确认交接</span><strong>3<small>项</small></strong></button>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="history">
+                  <div class="history-head">
+                    <h3>人员调动</h3>
+                    <span class="hint">近 90 天 · UTC 操作时间</span>
+                    <div class="seg" role="group" aria-label="调动统计期间">
+                      <button type="button">本月</button>
+                      <button type="button">近 30 天</button>
+                      <button type="button" class="active">近 90 天</button>
+                      <button type="button">自定义</button>
+                    </div>
+                    <div class="date-range" aria-label="调动统计日期 2026-08-03 至 2026-10-31">
+                      <span class="date-chip"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>2026-08-03</span>
+                      <span aria-hidden="true" style="color:#98a2b3">→</span>
+                      <span class="date-chip"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>2026-10-31</span>
+                    </div>
+                  </div>
+                  <div class="history-body">
+                    <div class="history-stat">
+                      <span>期间调动人数</span>
+                      <strong>9<small>人</small></strong>
+                      <p>按调入部门统计，按员工去重；月份人数不可相加</p>
+                    </div>
+                    <div class="trend" aria-label="人员调动月度趋势，8 月 3 人，9 月 4 人，10 月 2 人">
+                      <div class="trend-col"><span class="count">3</span><div class="bar-wrap"><span class="bar" style="height:75%"></span></div><span class="mon">2026/08</span></div>
+                      <div class="trend-col"><span class="count">4</span><div class="bar-wrap"><span class="bar" style="height:100%"></span></div><span class="mon">2026/09</span></div>
+                      <div class="trend-col"><span class="count">2</span><div class="bar-wrap"><span class="bar" style="height:50%"></span></div><span class="mon">2026/10</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel" aria-labelledby="contract-title">
+              <header class="panel-head">
+                <div class="panel-title"><span class="mark" aria-hidden="true"></span><h2 id="contract-title">员工合同</h2></div>
+                <div class="head-controls">
+                  <div class="seg" role="group" aria-label="到期窗口快捷选择">
+                    <button type="button">7 天</button>
+                    <button type="button" class="active">30 天</button>
+                    <button type="button">90 天</button>
+                  </div>
+                  <label class="field">到期天数
+                    <span class="select-wrap"><select class="select" aria-label="自定义到期天数" style="width:84px"><option>30</option><option>7</option><option>90</option></select></span>
+                  </label>
+                </div>
+              </header>
+              <div class="panel-body">
+                <div class="kpi-row">
+                  <button type="button" class="kpi" data-tone="warn">
+                    <span class="kpi-top"><span class="kpi-label">合同即将到期</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+                    <span class="kpi-value"><strong>5</strong><small>人</small></span>
+                  </button>
+                  <button type="button" class="kpi is-zero">
+                    <span class="kpi-top"><span class="kpi-label">合同已到期</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v4M12 16h.01"/></svg></span>
+                    <span class="kpi-value"><strong>0</strong><small>人</small></span>
+                  </button>
+                  <button type="button" class="kpi" data-tone="warn">
+                    <span class="kpi-top"><span class="kpi-label">合同明细待核实</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h7l5 5v13H6z"/><path d="M13 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span>
+                    <span class="kpi-value"><strong>3</strong><small>人</small></span>
+                  </button>
+                </div>
+
+                <div class="chart-block">
+                  <div class="chart-block-head">
+                    <div>
+                      <h3>合同到期时间分布</h3>
+                      <span class="note">在职员工 · 连续续签覆盖结束日 · 不含缺少明细人员</span>
+                    </div>
+                    <span class="link">查看合同台账 →</span>
+                  </div>
+                  <div class="cols" aria-label="合同到期时间分布：7 天内 2 人，8 天至窗口末日 3 人，已到期 0 人">
+                    <div class="col"><span class="count">2</span><div class="bar-wrap"><span class="bar" style="height:66%;background:#ffac00"></span></div><span class="lbl">7 天内</span></div>
+                    <div class="col"><span class="count">3</span><div class="bar-wrap"><span class="bar" style="height:100%;background:#1677ff"></span></div><span class="lbl">8 天至窗口末日</span></div>
+                    <div class="col is-zero"><span class="count">0</span><div class="bar-wrap"><span class="bar"></span></div><span class="lbl">已到期</span></div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel" aria-labelledby="training-title">
+              <header class="panel-head">
+                <div class="panel-title"><span class="mark" aria-hidden="true"></span><h2 id="training-title">培训</h2></div>
+                <div class="head-controls">
+                  <div class="seg" role="group" aria-label="培训统计期间">
+                    <button type="button" class="active">本月</button>
+                    <button type="button">近 30 天</button>
+                    <button type="button">近 90 天</button>
+                    <button type="button">自定义</button>
+                  </div>
+                  <div class="date-range">
+                    <span class="date-chip"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>2026-10-01</span>
+                    <span aria-hidden="true" style="color:#98a2b3">→</span>
+                    <span class="date-chip"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>2026-10-31</span>
+                  </div>
+                </div>
+              </header>
+              <div class="panel-body">
+                <div class="training-body">
+                  <div class="kpi-stack">
+                    <button type="button" class="kpi" data-tone="warn">
+                      <span class="kpi-top"><span class="kpi-label">即将开始培训</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg></span>
+                      <span class="kpi-value"><strong>4</strong><small>场</small></span>
+                    </button>
+                    <button type="button" class="kpi" data-tone="danger">
+                      <span class="kpi-top"><span class="kpi-label">到期尚未结束</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+                      <span class="kpi-value"><strong>1</strong><small>场</small></span>
+                    </button>
+                    <button type="button" class="kpi" data-tone="brand">
+                      <span class="kpi-top"><span class="kpi-label">培训需求待审批</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M14 6l4 4"/></svg></span>
+                      <span class="kpi-value"><strong>2</strong><small>单</small></span>
+                    </button>
+                  </div>
+                  <div class="training-chart">
+                    <h3>培训期间统计</h3>
+                    <span class="note">按开始日期，UTC 日期，不含取消；报名与结业按人次</span>
+                    <div class="bars">
+                      <div class="bar-row"><span class="bl">期间培训计划</span><span class="bar-track"><i style="width:100%"></i></span><span class="bv">12<small>场</small></span></div>
+                      <div class="bar-row"><span class="bl">已结束培训</span><span class="bar-track"><i style="width:75%"></i></span><span class="bv">9<small>场</small></span></div>
+                      <div class="bar-row"><span class="bl">期间报名</span><span class="bar-track"><i style="width:100%"></i></span><span class="bv">86<small>人次</small></span></div>
+                      <div class="bar-row"><span class="bl">结业通过</span><span class="bar-track"><i style="width:91%"></i></span><span class="bv">78<small>人次</small></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel" aria-labelledby="talent-title">
+              <header class="panel-head">
+                <div class="panel-title"><span class="mark" aria-hidden="true"></span><h2 id="talent-title">人才盘点</h2></div>
+                <span class="select-wrap talent-cycle"><select class="select" aria-label="盘点周期"><option>2026 年度盘点</option><option>2026 上半年盘点</option></select></span>
+              </header>
+              <div class="panel-meta">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>
+                盘点日期 2026-10-01 至 2026-10-31
+              </div>
+              <div class="panel-body">
+                <div class="talent-kpis">
+                  <button type="button" class="kpi" data-tone="brand">
+                    <span class="kpi-top"><span class="kpi-label">盘点人员</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6"/><path d="M16 6.5a3 3 0 0 1 0 5.8M17 14.7c2 .5 3.3 2 3.7 4.3"/></svg></span>
+                    <span class="kpi-value"><strong>407</strong><small>人</small></span>
+                  </button>
+                  <button type="button" class="kpi" data-tone="warn">
+                    <span class="kpi-top"><span class="kpi-label">未完成评估</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+                    <span class="kpi-value"><strong>12</strong><small>人</small></span>
+                  </button>
+                  <button type="button" class="kpi" data-tone="brand">
+                    <span class="kpi-top"><span class="kpi-label">高潜人才</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span>
+                    <span class="kpi-value"><strong>90</strong><small>人</small></span>
+                  </button>
+                </div>
+
+                <div class="distribution">
+                  <div class="talent-matrix">
+                    <div class="axis-y" aria-hidden="true"><span>高潜</span><span>中潜</span><span>低潜</span></div>
+                    <div class="nine-box" role="group" aria-label="人才九宫格，点击格子查看人员">
+                      <button type="button" class="cell" data-tone="brand" aria-pressed="false">
+                        <span class="cell-top"><span class="cell-name">待观察</span><span class="cell-check">✓</span></span>
+                        <strong>20</strong><span class="cell-track"><i style="width:53%"></i></span>
+                      </button>
+                      <button type="button" class="cell" data-tone="brand" aria-pressed="false">
+                        <span class="cell-top"><span class="cell-name">潜力股</span><span class="cell-check">✓</span></span>
+                        <strong>32</strong><span class="cell-track"><i style="width:84%"></i></span>
+                      </button>
+                      <button type="button" class="cell selected" data-tone="brand" aria-pressed="true">
+                        <span class="cell-top"><span class="cell-name">明星</span><span class="cell-check">✓</span></span>
+                        <strong>38</strong><span class="cell-track"><i style="width:100%"></i></span>
+                      </button>
+                      <button type="button" class="cell" data-tone="warn" aria-pressed="false">
+                        <span class="cell-top"><span class="cell-name">待改善</span><span class="cell-check">✓</span></span>
+                        <strong>24</strong><span class="cell-track"><i style="width:63%"></i></span>
+                      </button>
+                      <button type="button" class="cell" data-tone="ok" aria-pressed="false">
+                        <span class="cell-top"><span class="cell-name">中坚</span><span class="cell-check">✓</span></span>
+                        <strong>108</strong><span class="cell-track"><i style="width:100%"></i></span>
+                      </button>
+                      <button type="button" class="cell" data-tone="ok" aria-pressed="false">
+                        <span class="cell-top"><span class="cell-name">骨干</span><span class="cell-check">✓</span></span>
+                        <strong>72</strong><span class="cell-track"><i style="width:67%"></i></span>
+                      </button>
+                      <button type="button" class="cell" data-tone="danger" aria-pressed="false">
+                        <span class="cell-top"><span class="cell-name">调整</span><span class="cell-check">✓</span></span>
+                        <strong>12</strong><span class="cell-track"><i style="width:32%"></i></span>
+                      </button>
+                      <button type="button" class="cell" data-tone="muted" aria-pressed="false">
+                        <span class="cell-top"><span class="cell-name">稳定</span><span class="cell-check">✓</span></span>
+                        <strong>66</strong><span class="cell-track"><i style="width:61%"></i></span>
+                      </button>
+                      <button type="button" class="cell" data-tone="exceed" aria-pressed="false">
+                        <span class="cell-top"><span class="cell-name">专家</span><span class="cell-check">✓</span></span>
+                        <strong>23</strong><span class="cell-track"><i style="width:21%"></i></span>
+                      </button>
+                    </div>
+                    <div class="axis-x" aria-hidden="true"><span>低绩效</span><span>中绩效</span><span>高绩效</span></div>
+                  </div>
+
+                  <aside class="talent-detail">
+                    <span class="detail-label">分类速览</span>
+                    <div class="detail-head"><h3>明星</h3><strong>38<small>人</small></strong></div>
+                    <p>高绩效 · 高潜力</p>
+                    <div class="detail-share"><span>已评估人员占比</span><strong>10%</strong></div>
+                    <div class="detail-track"><i style="width:10%"></i></div>
+                    <div class="detail-base"><span>38 / 395 人</span><span>本周期</span></div>
+                    <p class="detail-tip">悬停或聚焦格子查看分类；点击格子或“查看人员”进入本次盘点名单。</p>
+                    <button type="button" class="detail-action">查看人员<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+                  </aside>
+                </div>
+              </div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rules" style="margin-top:16px">
+      <div class="rule"><b>统计口径不变</b><p>卡片、图表、速览仍读同一批后端指标；本稿不改 ORM、权限或下钻。</p></div>
+      <div class="rule"><b>三个期间仍独立</b><p>调动、培训与人才周期各自选择，视觉统一不等于合并筛选含义。</p></div>
+      <div class="rule"><b>零值仍然可点</b><p>0 只降低视觉权重，不降透明度、不设 disabled；下钻入口保留。</p></div>
+      <div class="rule"><b>390px 验收</b><p>两列指标、折叠图表、40px 轴宽，页面不横向溢出。</p></div>
+    </div>
+  </section>
+
+  <section class="chapter" id="spec" aria-labelledby="spec-title">
+    <header class="chapter-head">
+      <div class="chapter-no">03<span>SPEC</span></div>
+      <div>
+        <h2 id="spec-title">只读现有规范，不另起一套</h2>
+        <p>颜色、字阶、间距和控件全部取自 <code>DESIGN.md</code> 与共享 <code>dashboard.scss</code>。下面是本稿实际使用的令牌，落地时继续引用变量，不写死新色号。</p>
+      </div>
+    </header>
+
+    <div class="spec-grid">
+      <div class="spec-card">
+        <h3>颜色令牌</h3>
+        <p class="spec-note">品牌、选中、语义与中性表面；白字选中态使用 --dashboard-selected。</p>
+        <div class="swatches">
+          <div class="sw"><i style="background:#1677ff"></i><div><b>品牌 / 主操作</b><span>$o-brand-primary · #1677ff</span></div></div>
+          <div class="sw"><i style="background:#1867d4"></i><div><b>选中 / 白字底</b><span>--dashboard-selected · #1867d4</span></div></div>
+          <div class="sw"><i style="background:#f6f8fb"></i><div><b>看板底色</b><span>--dashboard-page · #f6f8fb</span></div></div>
+          <div class="sw"><i style="background:#ffffff"></i><div><b>内容面</b><span>--dashboard-surface · #ffffff</span></div></div>
+          <div class="sw"><i style="background:#dce3ec"></i><div><b>边框</b><span>--dashboard-line · #dce3ec</span></div></div>
+          <div class="sw"><i style="background:#1f2f3d"></i><div><b>正文 / 标题</b><span>--dashboard-ink · #1f2f3d</span></div></div>
+          <div class="sw"><i style="background:#5e6e80"></i><div><b>辅助文字</b><span>--dashboard-muted · #5e6e80</span></div></div>
+          <div class="sw"><i style="background:#28a745"></i><div><b>成功 / 已完成</b><span>$o-success · #28a745</span></div></div>
+          <div class="sw"><i style="background:#ffac00"></i><div><b>提醒 / 即将到期</b><span>$o-warning · #ffac00</span></div></div>
+          <div class="sw"><i style="background:#dc3545"></i><div><b>异常 / 逾期</b><span>$o-danger · #dc3545</span></div></div>
+          <div class="sw"><i style="background:#5F4B8B"></i><div><b>超越目标</b><span>$o-exceed · #5F4B8B</span></div></div>
+          <div class="sw"><i style="background:#e8f0fb"></i><div><b>人才格浅底</b><span>品牌派生 · #e8f0fb</span></div></div>
+        </div>
+      </div>
+
+      <div class="spec-card">
+        <h3>字阶与尺寸</h3>
+        <p class="spec-note">沿用系统字体，不引入新字体；数字使用 tabular-nums。</p>
+        <div class="type-row"><b>页面标题</b><span>24px / 700 / 1.25</span></div>
+        <div class="type-row"><b>主分区标题</b><span>18px / 700</span></div>
+        <div class="type-row"><b>子区 / 图表标题</b><span>15px / 600</span></div>
+        <div class="type-row"><b>指标名称</b><span>15px / 700</span></div>
+        <div class="type-row"><b>核心数字</b><span>28px / 650 / tabular</span></div>
+        <div class="type-row"><b>正文 / 控件</b><span>13px / 1.6</span></div>
+        <div class="type-row"><b>说明 / 单位 / 图例</b><span>12px / 1.6</span></div>
+        <div class="type-row"><b>间距基数</b><span>4px · 8 / 12 / 16 / 24 / 32</span></div>
+        <div class="type-row"><b>圆角 / 控件</b><span>10px 分区 · 6px 控件 · 36px 高</span></div>
+        <div class="type-row"><b>内容边距</b><span>18px 24px 40px · 窄屏 12px</span></div>
+      </div>
+    </div>
+
+    <div class="rules">
+      <div class="rule"><b>一层主容器</b><p>每个业务区只有一层 10px 圆角白框；内部图表用留白和细分隔线，不再加卡。</p></div>
+      <div class="rule"><b>36px 控件</b><p>筛选、快捷期间和日期输入不压缩；选中态白字用 --dashboard-selected，保留 aria 状态。</p></div>
+      <div class="rule"><b>零值与空态</b><p>0 值保持真实、可点；空态不画假环、不编比例，比例无法计算时显示“—”。</p></div>
+      <div class="rule"><b>不只靠颜色</b><p>每个状态同时有标题、数值、单位或图例；焦点环 2px 品牌色，键盘可完成操作。</p></div>
+    </div>
+
+    <div class="callout">
+      <b>需要拍板的一处规范冲突：</b>DESIGN §2 要求“人才九宫格使用品牌浅色，不能仅凭人数推断成功或异常”，但现有 <code>talent.scss</code> 用了成功 / 提醒 / 异常语义色。本稿保留现有语义色，避免改动业务识别；落地时二选一——在 <code>DESIGN.md</code> 登记九宫格例外，或统一改为品牌浅色。不要让两套说法并存。
+    </div>
+    <div class="callout blue">
+      <b>演示数据说明：</b>407 位盘点人员、395 位已评估人员取自本项目的调研口径；其余卡片数值仅用于展示布局与状态，不代表真实统计。合同、培训、调动等计算规则仍以 <code>custom_hr_workbench</code> 现有实现为准。
+    </div>
+  </section>
+
+  <section class="chapter" id="plan" aria-labelledby="plan-title">
+    <header class="chapter-head">
+      <div class="chapter-no">04<span>PLAN</span></div>
+      <div>
+        <h2 id="plan-title">按这个顺序改，先骨架后细节</h2>
+        <p>不新增依赖、不改后端。前四项是 P0，做完页面骨架就成立；交互与文案可以第二批跟进。每项都带可验证的验收点。实施状态：P0/P1 与 P2 的页头更新时间已落地，九宫格色彩例外仍待拍板。</p>
+      </div>
+    </header>
+
+    <p class="table-hint">左右滑动查看完整清单 <span aria-hidden="true">→</span></p>
+    <div class="table-wrap">
+      <table>
+        <caption class="sr-only">员工看板布局优化落地清单</caption>
+        <thead><tr><th>优先级</th><th>改动</th><th>落点</th><th>验收</th></tr></thead>
+        <tbody>
+          <tr><td>01 · P0</td><td><strong>生命周期 3 × 3，卡片 92px</strong></td><td><code>workbench.scss</code><br>workbench.xml</td><td>1440 下 9 张卡无空列；650px 以下 2 列、末项跨列；28px 数字与点击面积保留。</td></tr>
+          <tr><td>02 · P0</td><td><strong>零值去蓝、强调线转中性</strong></td><td><code>.hrw_zero</code><br>workbench.scss</td><td>0 值对白底 ≥ 4.5:1；仍可点击、可下钻；非零才用品牌或语义色。</td></tr>
+          <tr><td>03 · P0</td><td><strong>交接进度无数据时不占位</strong></td><td>workbench.xml<br>workbench_controls.scss</td><td>总量 0 时 390px 不出现空轨道和“—”；有数据才显示“3 / 8 · 38%”。</td></tr>
+          <tr><td>04 · P0</td><td><strong>合同 3 卡横排、培训左卡右图</strong></td><td>workbench.xml<br>workbench.scss</td><td>两区高度 ≤ 440px（卡片列约 300px）；日期与窗口控件仍靠近各自区域。</td></tr>
+          <tr><td>05 · P1</td><td><strong>空态折叠、柱图去重图例</strong></td><td>workbench_charts.scss<br>workbench.xml</td><td>空态 ≤ 64px；柱顶数字与图例不重复；零值入口保留。</td></tr>
+          <tr><td>06 · P1</td><td><strong>九宫格选中标记与窄屏轴宽</strong></td><td>workbench_talent.scss<br>workbench.xml</td><td>hover 与 selected 可区分；390px 纵轴不换行、无横向溢出。</td></tr>
+          <tr><td>07 · P2</td><td><strong>页头一行说明 + 更新时间</strong></td><td>workbench.xml<br>workbench_controls.scss</td><td>1440 页头不超过 2 行；刷新后显示 refreshed_at 的时:分。</td></tr>
+          <tr><td>08 · P2</td><td><strong>登记九宫格色彩例外</strong></td><td><code>DESIGN.md</code></td><td>规范与实现只有一套说法；代码注释指回规范章节。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="dont">
+      <div><b>不改主题主色</b>品牌蓝仍来自 $o-brand-primary，不为工作台另设第二主色。</div>
+      <div><b>不合并独立期间</b>调动、培训、人才周期各自选择，视觉统一不等于筛选合并。</div>
+      <div><b>不新增图表库</b>继续用原生 CSS / SVG；不为饼图或趋势引入第三方依赖。</div>
+      <div><b>不改统计与权限</b>卡片数值、下钻集合、审批顺序和人才发布锁定保持原逻辑。</div>
+    </div>
+
+    <div class="callout blue" style="margin-top:16px">
+      <b>测试与验收：</b>在 <code>test_workbench_styles.py</code> 增加 3 列栅格、92px 卡高、零值对比度和图例去重的断言；浏览器同时截 1440px 与 390px，检查空态、点击下钻、独立期间和键盘焦点。后端测试不需要改，因为本稿没有触碰 ORM。
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div>员工看板 · 布局优化设计稿<br><span class="mono">YABO PLATFORM / HCM WORKBENCH / V1</span></div>
+    <div style="text-align:right">依据 DESIGN.md · custom_hr_workbench · 1440 / 390 截图<br><span class="mono">2026-10-31 · 已落地至 custom_hr_workbench（色彩例外待定）</span></div>
+  </footer>
+
+</main>
+
+<script>
+(function () {
+  var viewport = document.getElementById('dashViewport');
+  var frame = document.getElementById('mockFrame');
+  var label = document.getElementById('viewLabel');
+  var expand = document.getElementById('expandBtn');
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('[data-view]'));
+  function sizeLabel() {
+    var phone = viewport.classList.contains('is-phone');
+    var full = viewport.classList.contains('is-expanded');
+    var width = phone ? '390' : (viewport.clientWidth < 1100 ? '自适应 ' + Math.round(viewport.clientWidth) : '1440');
+    label.textContent = width + ' × ' + (full ? '全高' : (phone ? '780' : '960'));
+  }
+  function setView(view) {
+    var phone = view === 'phone';
+    viewport.classList.toggle('is-phone', phone);
+    viewport.classList.remove('is-expanded');
+    frame.classList.toggle('is-phone', phone);
+    expand.textContent = '展开全部';
+    buttons.forEach(function (button) {
+      button.setAttribute('aria-pressed', String(button.getAttribute('data-view') === view));
+    });
+    viewport.scrollTop = 0;
+    sizeLabel();
+  }
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () { setView(button.getAttribute('data-view')); });
+  });
+  expand.addEventListener('click', function () {
+    var full = viewport.classList.toggle('is-expanded');
+    expand.textContent = full ? '收起视口' : '展开全部';
+    sizeLabel();
+  });
+  var narrow = window.matchMedia('(max-width: 760px)');
+  var wasNarrow = narrow.matches;
+  setView(wasNarrow ? 'phone' : 'desktop');
+  if (window.ResizeObserver) {
+    new ResizeObserver(sizeLabel).observe(viewport);
+  }
+  narrow.addEventListener('change', function (event) {
+    if (event.matches === wasNarrow) return;
+    wasNarrow = event.matches;
+    setView(event.matches ? 'phone' : 'desktop');
+  });
+})();
+</script>
+</body>
+</html>

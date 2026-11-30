@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HCM 人力资源全生命周期系统 · 功能与闭环图</title>
+  <meta name="description" content="HCM 人力资源全生命周期管理系统功能架构图：25 个功能节点、7 个阶段、2 条业务闭环。">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --paper: #F7F7F2;
+      --ink: #1F2433;
+      --muted: #565E71;
+      --soft: #667085;
+      --accent: #9A5B00;
+      --accent-tint: rgba(154, 91, 0, 0.08);
+      --rule: rgba(31, 36, 51, 0.14);
+      --font-sans: 'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      --font-serif: 'Instrument Serif', 'Noto Serif SC', 'Songti SC', serif;
+      --font-mono: 'Geist Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+    }
+    html { background: var(--paper); }
+    body {
+      font-family: var(--font-sans);
+      background: var(--paper);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    .page { max-width: 1664px; margin: 0 auto; padding: 56px 32px 64px; }
+    .header { display: flex; align-items: flex-end; justify-content: space-between; gap: 48px; }
+    .title-block { max-width: 980px; }
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 3.2vw, 3.15rem);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin-bottom: 18px;
+    }
+    .lede {
+      font-size: 14px;
+      line-height: 1.8;
+      color: var(--muted);
+      max-width: 880px;
+    }
+    .specs { display: flex; gap: 38px; align-items: flex-end; padding-bottom: 4px; }
+    .spec { text-align: right; }
+    .spec .num {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 28px;
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      margin-bottom: 7px;
+    }
+    .spec .lbl {
+      font-family: var(--font-mono);
+      font-size: 7px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--soft);
+    }
+    .rule-top { height: 1px; background: var(--rule); margin: 34px 0 4px; }
+    .diagram-container { width: 100%; overflow-x: auto; overflow-y: hidden; }
+    .diagram-container svg { width: 100%; min-width: 1600px; height: auto; display: block; }
+    .svg-caption {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      padding-top: 12px;
+      border-top: 1px solid var(--rule);
+      margin-top: 10px;
+      font-family: var(--font-mono);
+      font-size: 8px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--soft);
+    }
+    .summary {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr 0.9fr;
+      gap: 20px;
+      margin-top: 44px;
+    }
+    .summary article {
+      display: flex;
+      flex-direction: column;
+      background: #FFFFFF;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      padding: 24px 24px 22px;
+    }
+    .summary .idx,
+    .stage-notes .idx {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 7px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--soft);
+      margin-bottom: 14px;
+    }
+    .summary .idx::before,
+    .stage-notes .idx::before {
+      content: "";
+      width: 6px; height: 6px;
+      background: var(--accent);
+      border-radius: 1px;
+      flex: none;
+    }
+    .summary h2 {
+      font-family: var(--font-serif);
+      font-size: 19px;
+      font-weight: 400;
+      line-height: 1.35;
+      letter-spacing: -0.005em;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+    .summary p { font-size: 13px; line-height: 1.75; color: var(--muted); }
+    .summary .note {
+      display: block;
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--rule);
+      font-family: var(--font-mono);
+      font-size: 8px;
+      letter-spacing: 0.06em;
+      color: var(--soft);
+    }
+    .stage-notes {
+      margin-top: 48px;
+      padding-top: 30px;
+      border-top: 1px solid var(--rule);
+    }
+    .notes-head {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: end;
+      margin-bottom: 24px;
+    }
+    .notes-head h2 {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 1.25;
+      letter-spacing: -0.005em;
+      color: var(--ink);
+      margin: 0;
+    }
+    .notes-head .lede-note {
+      font-size: 13px;
+      line-height: 1.8;
+      color: var(--muted);
+      max-width: 58ch;
+      margin: 0;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      background: #FFFFFF;
+    }
+    .stage-table {
+      width: 100%;
+      min-width: 980px;
+      border-collapse: collapse;
+      table-layout: fixed;
+      text-align: left;
+    }
+    .stage-table thead th {
+      background: rgba(31, 36, 51, 0.035);
+      color: var(--soft);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      text-align: left;
+      padding: 11px 16px;
+      border-bottom: 1px solid var(--rule);
+      white-space: nowrap;
+    }
+    .stage-table tbody th {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--rule);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+      text-align: left;
+      white-space: nowrap;
+      vertical-align: top;
+    }
+    .stage-table tbody td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--rule);
+      font-size: 12.5px;
+      line-height: 1.7;
+      color: var(--muted);
+      vertical-align: top;
+    }
+    .stage-table tbody tr:last-child th,
+    .stage-table tbody tr:last-child td { border-bottom: none; }
+    .stage-table .mono {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .stage-table tbody td:last-child { color: var(--soft); font-size: 12px; }
+    .stage-key {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      margin-right: 8px;
+      border: 1px solid rgba(31, 36, 51, 0.28);
+      border-radius: 2px;
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 600;
+      color: var(--ink);
+      vertical-align: middle;
+    }
+    .table-note {
+      margin-top: 12px;
+      font-size: 12px;
+      line-height: 1.7;
+      color: var(--soft);
+    }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      border-top: 1px solid var(--rule);
+      margin-top: 34px;
+      padding-top: 16px;
+      font-family: var(--font-mono);
+      font-size: 8px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--soft);
+    }
+    .node-mask { fill: var(--paper); }
+    .card { fill: #FFFFFF; stroke: rgba(31, 36, 51, 0.28); stroke-width: 1; }
+    .card.store { fill: rgba(31, 36, 51, 0.045); }
+    .card.focal { fill: var(--accent-tint); stroke: var(--accent); stroke-width: 1.2; }
+    .node-num {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      fill: var(--muted);
+    }
+    .node-num.focal { fill: var(--accent); }
+    .node-tag {
+      font-family: var(--font-mono);
+      font-size: 7px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      fill: var(--soft);
+    }
+    .node-tag.focal { fill: var(--accent); }
+    .node-name {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 600;
+      fill: var(--ink);
+    }
+    .node-sub {
+      font-family: var(--font-mono);
+      font-size: 9px;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      fill: var(--soft);
+    }
+    .stage-name {
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      fill: var(--ink);
+    }
+    .stage-en {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      fill: var(--muted);
+    }
+    .station-letter {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      fill: var(--accent);
+    }
+    .loop-label {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      fill: var(--accent);
+    }
+    .meta-en {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      fill: var(--muted);
+    }
+    .meta-accent {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      fill: var(--accent);
+    }
+    .meta-cn {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      fill: var(--ink);
+    }
+    .legend-en {
+      font-family: var(--font-mono);
+      font-size: 8px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      fill: var(--muted);
+    }
+    .legend-cn {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      fill: var(--muted);
+    }
+    @media (max-width: 1100px) {
+      .header { flex-direction: column; align-items: flex-start; gap: 28px; }
+      .specs { align-self: flex-start; }
+      .spec { text-align: left; }
+      .summary { grid-template-columns: 1fr; }
+      .notes-head { grid-template-columns: 1fr; gap: 16px; }
+      .footer { flex-direction: column; gap: 8px; }
+    }
+    @media print {
+      .page { max-width: none; padding: 16mm; }
+      .diagram-container { overflow: visible; }
+      .diagram-container svg { min-width: 0; }
+      .summary article { break-inside: avoid; }
+      .table-wrap { overflow: visible; }
+      .stage-table { min-width: 0; }
+      .stage-table tr { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="title-block">
+        <p class="eyebrow">HCM System Map · HR Platform</p>
+        <h1>HCM 人力资源全生命周期系统</h1>
+        <p class="lede">从组织编制到招聘入职、在职发展、绩效培训与人才盘点，再回到离职补招的完整闭环。以 HCM 平台为底座，25 个功能节点沿 7 个阶段递进展开，并由两条回流路径重新接入组织与招聘。</p>
+      </div>
+      <div class="specs" aria-label="图表概览">
+        <div class="spec"><span class="num">25</span><span class="lbl">Functions</span></div>
+        <div class="spec"><span class="num">07</span><span class="lbl">Stages</span></div>
+        <div class="spec"><span class="num">02</span><span class="lbl">Closed Loops</span></div>
+      </div>
+    </header>
+
+    <div class="rule-top"></div>
+
+    <figure style="margin:0">
+      <div class="diagram-container">
+<svg viewBox="0 0 1600 1332" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hcm-lifecycle-title hcm-lifecycle-desc">
+  <title id="hcm-lifecycle-title">HCM 人力资源全生命周期系统与业务闭环</title>
+  <desc id="hcm-lifecycle-desc">HCM 功能架构图，按组织编制、招聘入职、在职异动、绩效、培训、人才盘点和离职七个阶段排布 25 个功能节点，并标出编制回流与人才复用两条闭环。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0 0, 8 3, 0 6" fill="#565E71"/></marker>
+    <marker id="arrow-sm" markerWidth="6" markerHeight="5" refX="5" refY="2.5" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0 0, 6 2.5, 0 5" fill="#565E71"/></marker>
+    <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0 0, 8 3, 0 6" fill="#9A5B00"/></marker>
+  </defs>
+  <rect width="1600" height="1332" fill="#F7F7F2"/>
+
+  <g class="loops" fill="none" stroke="#9A5B00" stroke-width="1.2" stroke-dasharray="5 4">
+    <path d="M850 1200 V1216 Q850 1224 858 1224 H1274 Q1282 1224 1282 1216 V1200" marker-end="url(#arrow-accent)"/>
+    <path d="M1380 1148 H1540 Q1548 1148 1548 1140 V96 Q1548 88 1540 88 H442 Q434 88 434 96 V160" marker-end="url(#arrow-accent)"/>
+    <path d="M1066 1096 V1068 Q1066 1060 1058 1060 H308 Q300 1060 300 1068 V360 Q300 368 308 368 H320" marker-end="url(#arrow-accent)"/>
+  </g>
+
+  <g class="stage-flow">
+    <line x1="548" y1="212" x2="572" y2="212" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="476" y1="368" x2="492" y2="368" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="648" y1="368" x2="664" y2="368" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="820" y1="368" x2="836" y2="368" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="992" y1="368" x2="1008" y2="368" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="1164" y1="368" x2="1180" y2="368" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="1336" y1="368" x2="1352" y2="368" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="548" y1="524" x2="572" y2="524" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="524" y1="680" x2="544" y2="680" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="748" y1="680" x2="768" y2="680" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="508" y1="836" x2="528" y2="836" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="716" y1="836" x2="736" y2="836" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="924" y1="836" x2="944" y2="836" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="548" y1="992" x2="572" y2="992" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="516" y1="1148" x2="536" y2="1148" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="732" y1="1148" x2="752" y2="1148" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <line x1="948" y1="1148" x2="968" y2="1148" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+  </g>
+
+  <g class="core-path">
+    <path d="M260 228 V 352" stroke="#9A5B00" stroke-width="1.6" fill="none" marker-end="url(#arrow-accent)"/>
+    <path d="M260 384 V 508" stroke="#9A5B00" stroke-width="1.6" fill="none" marker-end="url(#arrow-accent)"/>
+    <path d="M260 540 V 664" stroke="#9A5B00" stroke-width="1.6" fill="none" marker-end="url(#arrow-accent)"/>
+    <path d="M260 696 V 820" stroke="#9A5B00" stroke-width="1.6" fill="none" marker-end="url(#arrow-accent)"/>
+    <path d="M260 852 V 976" stroke="#9A5B00" stroke-width="1.6" fill="none" marker-end="url(#arrow-accent)"/>
+    <path d="M260 1008 V 1132" stroke="#9A5B00" stroke-width="1.6" fill="none" marker-end="url(#arrow-accent)"/>
+  </g>
+
+  <g class="loop-labels">
+    <rect x="850" y="96" width="300" height="16" rx="2" fill="#F7F7F2"/>
+    <text x="1000" y="108" text-anchor="middle" class="loop-label">A · 22 离职释放编制 → 24 补招 / 01 回写</text>
+    <rect x="580" y="1068" width="240" height="16" rx="2" fill="#F7F7F2"/>
+    <text x="700" y="1080" text-anchor="middle" class="loop-label">B · 23 人才库复用 → 02 招聘申请</text>
+  </g>
+
+  <g class="figure-meta">
+    <text x="64" y="40" class="meta-en">FIG. 01 — HCM SYSTEM MAP</text>
+    <text x="64" y="64" class="meta-accent">CORE PATH</text>
+    <text x="128" y="64" class="meta-cn">生命周期主线</text>
+    <text x="1516" y="40" text-anchor="end" class="meta-en">25 FUNCTIONS / 7 STAGES / 2 CLOSED LOOPS</text>
+    <text x="1516" y="64" text-anchor="end" class="meta-en">HCM PLATFORM · 2026</text>
+  </g>
+
+  <g class="stage">
+    <text x="232" y="210" text-anchor="end" class="stage-name">组织与编制</text>
+    <text x="232" y="228" text-anchor="end" class="stage-en">ORG &amp; HEADCOUNT</text>
+  </g>
+  <g class="station">
+    <rect x="248" y="200" width="24" height="24" rx="2" fill="#F7F7F2" stroke="#9A5B00" stroke-width="1.2"/>
+    <text x="260" y="215.5" text-anchor="middle" class="station-letter">A</text>
+  </g>
+  <g class="stage">
+    <text x="232" y="366" text-anchor="end" class="stage-name">招聘与入职协同</text>
+    <text x="232" y="384" text-anchor="end" class="stage-en">RECRUIT → ONBOARD</text>
+  </g>
+  <g class="station">
+    <rect x="248" y="356" width="24" height="24" rx="2" fill="#F7F7F2" stroke="#9A5B00" stroke-width="1.2"/>
+    <text x="260" y="371.5" text-anchor="middle" class="station-letter">B</text>
+  </g>
+  <g class="stage">
+    <text x="232" y="522" text-anchor="end" class="stage-name">在职异动与续签</text>
+    <text x="232" y="540" text-anchor="end" class="stage-en">MOBILITY &amp; RENEWAL</text>
+  </g>
+  <g class="station">
+    <rect x="248" y="512" width="24" height="24" rx="2" fill="#F7F7F2" stroke="#9A5B00" stroke-width="1.2"/>
+    <text x="260" y="527.5" text-anchor="middle" class="station-letter">C</text>
+  </g>
+  <g class="stage">
+    <text x="232" y="678" text-anchor="end" class="stage-name">绩效考核与评估</text>
+    <text x="232" y="696" text-anchor="end" class="stage-en">PERFORMANCE</text>
+  </g>
+  <g class="station">
+    <rect x="248" y="668" width="24" height="24" rx="2" fill="#F7F7F2" stroke="#9A5B00" stroke-width="1.2"/>
+    <text x="260" y="683.5" text-anchor="middle" class="station-letter">D</text>
+  </g>
+  <g class="stage">
+    <text x="232" y="834" text-anchor="end" class="stage-name">培训与技能发展</text>
+    <text x="232" y="852" text-anchor="end" class="stage-en">LEARNING &amp; SKILLS</text>
+  </g>
+  <g class="station">
+    <rect x="248" y="824" width="24" height="24" rx="2" fill="#F7F7F2" stroke="#9A5B00" stroke-width="1.2"/>
+    <text x="260" y="839.5" text-anchor="middle" class="station-letter">E</text>
+  </g>
+  <g class="stage">
+    <text x="232" y="990" text-anchor="end" class="stage-name">人才盘点与梯队</text>
+    <text x="232" y="1008" text-anchor="end" class="stage-en">TALENT REVIEW</text>
+  </g>
+  <g class="station">
+    <rect x="248" y="980" width="24" height="24" rx="2" fill="#F7F7F2" stroke="#9A5B00" stroke-width="1.2"/>
+    <text x="260" y="995.5" text-anchor="middle" class="station-letter">F</text>
+  </g>
+  <g class="stage">
+    <text x="232" y="1146" text-anchor="end" class="stage-name">离职协同与闭环</text>
+    <text x="232" y="1164" text-anchor="end" class="stage-en">OFFBOARD &amp; REUSE</text>
+  </g>
+  <g class="station">
+    <rect x="248" y="1136" width="24" height="24" rx="2" fill="#F7F7F2" stroke="#9A5B00" stroke-width="1.2"/>
+    <text x="260" y="1151.5" text-anchor="middle" class="station-letter">G</text>
+  </g>
+
+  <g class="node">
+    <rect x="320" y="160" width="228" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="320" y="160" width="228" height="104" rx="6" class="card store"/>
+    <text x="332" y="181" class="node-num">01</text>
+    <text x="536" y="181" text-anchor="end" class="node-tag">BASE</text>
+    <text x="332" y="212" class="node-name">组织、岗位与编制</text>
+    <text x="332" y="244" class="node-sub">org · job · headcount</text>
+  </g>
+  <g class="node">
+    <rect x="572" y="160" width="228" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="572" y="160" width="228" height="104" rx="6" class="card store"/>
+    <text x="584" y="181" class="node-num">25</text>
+    <text x="788" y="181" text-anchor="end" class="node-tag">BASE</text>
+    <text x="584" y="212" class="node-name">花名册基础资料配置</text>
+    <text x="584" y="244" class="node-sub">roster master data</text>
+  </g>
+  <g class="node">
+    <rect x="320" y="316" width="156" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="320" y="316" width="156" height="104" rx="6" class="card"/>
+    <text x="332" y="337" class="node-num">02</text>
+    <text x="332" y="368" class="node-name">招聘需求申请与审批</text>
+    <text x="332" y="400" class="node-sub">requisition · approval</text>
+  </g>
+  <g class="node">
+    <rect x="492" y="316" width="156" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="492" y="316" width="156" height="104" rx="6" class="card"/>
+    <text x="504" y="337" class="node-num">03</text>
+    <text x="504" y="368" class="node-name">应聘档案、简历与面试</text>
+    <text x="504" y="400" class="node-sub">candidate · interview</text>
+  </g>
+  <g class="node">
+    <rect x="664" y="316" width="156" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="664" y="316" width="156" height="104" rx="6" class="card"/>
+    <text x="676" y="337" class="node-num">04</text>
+    <text x="676" y="368" class="node-name">录用通知审批</text>
+    <text x="676" y="400" class="node-sub">offer approval</text>
+  </g>
+  <g class="node">
+    <rect x="836" y="316" width="156" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="836" y="316" width="156" height="104" rx="6" class="card focal"/>
+    <text x="848" y="337" class="node-num focal">05</text>
+    <text x="980" y="337" text-anchor="end" class="node-tag focal">KEY</text>
+    <text x="848" y="368" class="node-name">接受录用与创建员工</text>
+    <text x="848" y="400" class="node-sub">employee master · hire</text>
+  </g>
+  <g class="node">
+    <rect x="1008" y="316" width="156" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="1008" y="316" width="156" height="104" rx="6" class="card"/>
+    <text x="1020" y="337" class="node-num">06</text>
+    <text x="1020" y="368" class="node-name">员工档案、合同与兼任</text>
+    <text x="1020" y="400" class="node-sub">contract · concurrent</text>
+  </g>
+  <g class="node">
+    <rect x="1180" y="316" width="156" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="1180" y="316" width="156" height="104" rx="6" class="card"/>
+    <text x="1192" y="337" class="node-num">07</text>
+    <text x="1192" y="368" class="node-name">入职任务协同办理</text>
+    <text x="1192" y="400" class="node-sub">onboarding tasks</text>
+  </g>
+  <g class="node">
+    <rect x="1352" y="316" width="156" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="1352" y="316" width="156" height="104" rx="6" class="card"/>
+    <text x="1364" y="337" class="node-num">08</text>
+    <text x="1364" y="368" class="node-name">完成入职与办理转正</text>
+    <text x="1364" y="400" class="node-sub">confirm · regularize</text>
+  </g>
+  <g class="node">
+    <rect x="320" y="472" width="228" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="320" y="472" width="228" height="104" rx="6" class="card"/>
+    <text x="332" y="493" class="node-num">09</text>
+    <text x="332" y="524" class="node-name">人员调动与编制核对</text>
+    <text x="332" y="556" class="node-sub">transfer · headcount</text>
+  </g>
+  <g class="node">
+    <rect x="572" y="472" width="228" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="572" y="472" width="228" height="104" rx="6" class="card"/>
+    <text x="584" y="493" class="node-num">19</text>
+    <text x="788" y="493" text-anchor="end" class="node-tag">AUTO</text>
+    <text x="584" y="524" class="node-name">工作台提醒与合同续签</text>
+    <text x="584" y="556" class="node-sub">alerts · renewal</text>
+  </g>
+  <g class="node">
+    <rect x="320" y="628" width="204" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="320" y="628" width="204" height="104" rx="6" class="card"/>
+    <text x="332" y="649" class="node-num">10</text>
+    <text x="332" y="680" class="node-name">指标模板、生成与分配</text>
+    <text x="332" y="712" class="node-sub">KPI template · assign</text>
+  </g>
+  <g class="node">
+    <rect x="544" y="628" width="204" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="544" y="628" width="204" height="104" rx="6" class="card"/>
+    <text x="556" y="649" class="node-num">11</text>
+    <text x="556" y="680" class="node-name">实际填报与员工自评</text>
+    <text x="556" y="712" class="node-sub">actuals · self-review</text>
+  </g>
+  <g class="node">
+    <rect x="768" y="628" width="204" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="768" y="628" width="204" height="104" rx="6" class="card"/>
+    <text x="780" y="649" class="node-num">12</text>
+    <text x="780" y="680" class="node-name">上级评分、终评与看板</text>
+    <text x="780" y="712" class="node-sub">rating · dashboard</text>
+  </g>
+  <g class="node">
+    <rect x="320" y="784" width="188" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="320" y="784" width="188" height="104" rx="6" class="card"/>
+    <text x="332" y="805" class="node-num">13</text>
+    <text x="332" y="836" class="node-name">讲师与培训课程</text>
+    <text x="332" y="868" class="node-sub">trainer · course</text>
+  </g>
+  <g class="node">
+    <rect x="528" y="784" width="188" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="528" y="784" width="188" height="104" rx="6" class="card"/>
+    <text x="540" y="805" class="node-num">14</text>
+    <text x="540" y="836" class="node-name">培训需求、开班与培养计划</text>
+    <text x="540" y="868" class="node-sub">demand · program</text>
+  </g>
+  <g class="node">
+    <rect x="736" y="784" width="188" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="736" y="784" width="188" height="104" rx="6" class="card"/>
+    <text x="748" y="805" class="node-num">15</text>
+    <text x="748" y="836" class="node-name">培训报名、开课与签到</text>
+    <text x="748" y="868" class="node-sub">enroll · attendance</text>
+  </g>
+  <g class="node">
+    <rect x="944" y="784" width="188" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="944" y="784" width="188" height="104" rx="6" class="card"/>
+    <text x="956" y="805" class="node-num">16</text>
+    <text x="956" y="836" class="node-name">培训成绩、费用与技能回写</text>
+    <text x="956" y="868" class="node-sub">score · skill matrix</text>
+  </g>
+  <g class="node">
+    <rect x="320" y="940" width="228" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="320" y="940" width="228" height="104" rx="6" class="card"/>
+    <text x="332" y="961" class="node-num">17</text>
+    <text x="332" y="992" class="node-name">人才盘点与九宫格</text>
+    <text x="332" y="1024" class="node-sub">9-box review</text>
+  </g>
+  <g class="node">
+    <rect x="572" y="940" width="228" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="572" y="940" width="228" height="104" rx="6" class="card"/>
+    <text x="584" y="961" class="node-num">18</text>
+    <text x="584" y="992" class="node-name">关键岗位、人才梯队与继任</text>
+    <text x="584" y="1024" class="node-sub">key roles · succession</text>
+  </g>
+  <g class="node">
+    <rect x="320" y="1096" width="196" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="320" y="1096" width="196" height="104" rx="6" class="card"/>
+    <text x="332" y="1117" class="node-num">20</text>
+    <text x="332" y="1148" class="node-name">离职申请、交接分工与审批</text>
+    <text x="332" y="1180" class="node-sub">exit request · approval</text>
+  </g>
+  <g class="node">
+    <rect x="536" y="1096" width="196" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="536" y="1096" width="196" height="104" rx="6" class="card"/>
+    <text x="548" y="1117" class="node-num">21</text>
+    <text x="548" y="1148" class="node-name">工作交接与离职手续办理</text>
+    <text x="548" y="1180" class="node-sub">handover · clearance</text>
+  </g>
+  <g class="node">
+    <rect x="752" y="1096" width="196" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="752" y="1096" width="196" height="104" rx="6" class="card focal"/>
+    <text x="764" y="1117" class="node-num focal">22</text>
+    <text x="936" y="1117" text-anchor="end" class="node-tag focal">KEY</text>
+    <text x="764" y="1148" class="node-name">执行离职与释放编制</text>
+    <text x="764" y="1180" class="node-sub">release headcount</text>
+  </g>
+  <g class="node">
+    <rect x="968" y="1096" width="196" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="968" y="1096" width="196" height="104" rx="6" class="card store"/>
+    <text x="980" y="1117" class="node-num">23</text>
+    <text x="1152" y="1117" text-anchor="end" class="node-tag">POOL</text>
+    <text x="980" y="1148" class="node-name">招聘人才库与候选人复用</text>
+    <text x="980" y="1180" class="node-sub">talent pool · exit / no-hire</text>
+  </g>
+  <g class="node">
+    <rect x="1184" y="1096" width="196" height="104" rx="6" fill="#F7F7F2"/>
+    <rect x="1184" y="1096" width="196" height="104" rx="6" class="card"/>
+    <text x="1196" y="1117" class="node-num">24</text>
+    <text x="1196" y="1148" class="node-name">离职后的岗位补招</text>
+    <text x="1196" y="1180" class="node-sub">backfill requisition</text>
+  </g>
+
+  <g class="legend">
+    <line x1="64" y1="1256" x2="1516" y2="1256" stroke="rgba(31,36,51,0.12)" stroke-width="0.8"/>
+    <text x="64" y="1288" class="legend-en">LEGEND</text>
+    <line x1="150" y1="1282" x2="174" y2="1282" stroke="#9A5B00" stroke-width="1.6" marker-end="url(#arrow-accent)"/>
+    <text x="184" y="1288" class="legend-en">CORE PATH</text>
+    <text x="258" y="1288" class="legend-cn">生命周期主线</text>
+    <line x1="370" y1="1282" x2="394" y2="1282" stroke="#9A5B00" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#arrow-accent)"/>
+    <text x="404" y="1288" class="legend-en">LOOP A</text>
+    <text x="470" y="1288" class="legend-cn">编制回流 → 24 / 01</text>
+    <line x1="660" y1="1282" x2="684" y2="1282" stroke="#9A5B00" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#arrow-accent)"/>
+    <text x="694" y="1288" class="legend-en">LOOP B</text>
+    <text x="760" y="1288" class="legend-cn">人才复用 → 招聘 02</text>
+    <line x1="940" y1="1282" x2="964" y2="1282" stroke="#565E71" stroke-width="1" marker-end="url(#arrow-sm)"/>
+    <text x="974" y="1288" class="legend-en">STAGE FLOW</text>
+    <text x="1055" y="1288" class="legend-cn">阶段内流转</text>
+    <rect x="1150" y="1276" width="12" height="12" rx="2" fill="rgba(31,36,51,0.045)" stroke="rgba(31,36,51,0.28)"/>
+    <text x="1170" y="1288" class="legend-en">STORE</text>
+    <text x="1225" y="1288" class="legend-cn">基线 / 人才池</text>
+    <rect x="1340" y="1276" width="12" height="12" rx="2" fill="rgba(154,91,0,0.08)" stroke="#9A5B00" stroke-width="1.2"/>
+    <text x="1360" y="1288" class="legend-en">FOCAL</text>
+    <text x="1415" y="1288" class="legend-cn">关键节点</text>
+  </g>
+</svg>
+      </div>
+      <figcaption class="svg-caption">
+        <span>Fig. 01 — Functional architecture &amp; closed-loop business flow</span>
+        <span>Functional IDs 01–25 · HCM Platform</span>
+      </figcaption>
+    </figure>
+
+    <section class="summary" aria-label="阅读要点">
+      <article>
+        <p class="idx">01 / Core Path</p>
+        <h2>一条主线，贯穿员工全生命周期</h2>
+        <p>组织与编制 → 招聘入职 → 在职异动 → 绩效与培训 → 人才盘点 → 离职补招。阶段沿主轴顺序递进，阶段内功能按编号流转，员工主数据在 05 节点建立。</p>
+        <span class="note">7 stages · 25 functional nodes</span>
+      </article>
+      <article>
+        <p class="idx">02 / Loop A</p>
+        <h2>离职释放编制，回到组织与补招</h2>
+        <p>22 执行离职并释放编制，24 触发岗位补招，同时回写 01 组织、岗位与编制，形成编制侧的闭环。</p>
+        <span class="note">22 → 24 → 01</span>
+      </article>
+      <article>
+        <p class="idx">03 / Loop B</p>
+        <h2>人才池复用，缩短下一次招聘</h2>
+        <p>23 将未录用与离职人才沉淀到人才库，候选人可被复用，并回流至 02 招聘需求申请。</p>
+        <span class="note">23 → 02</span>
+      </article>
+    </section>
+
+    <section class="stage-notes" aria-labelledby="stage-notes-title">
+      <div class="notes-head">
+        <div>
+          <p class="idx">04 / Stage Notes</p>
+          <h2 id="stage-notes-title">七个阶段分别在解决什么问题</h2>
+        </div>
+        <p class="lede-note">沿左侧 A–G 主轴向下读主线，再沿虚线回到 01/02。实线是下一步，虚线是回流；编号 01–25 与需求清单一一对应，灰色卡代表基线或人才池。</p>
+      </div>
+      <div class="table-wrap">
+        <table class="stage-table">
+          <colgroup>
+            <col style="width:17%">
+            <col style="width:12%">
+            <col style="width:45%">
+            <col style="width:26%">
+          </colgroup>
+          <thead>
+            <tr>
+              <th scope="col">阶段</th>
+              <th scope="col">节点</th>
+              <th scope="col">这一段在做什么</th>
+              <th scope="col">交给下一段</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><span class="stage-key">A</span>组织与编制</th>
+              <td class="mono">01 · 25</td>
+              <td>建立组织、岗位、编制与花名册基础资料，明确全流程的编制与权限边界。</td>
+              <td>编制基线、岗位空缺 → 02</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="stage-key">B</span>招聘与入职</th>
+              <td class="mono">02–08</td>
+              <td>从招聘需求与面试审批到录用；05 接受录用并创建员工主数据，06–08 完成合同、入职任务与转正。</td>
+              <td>在职员工、合同与入职状态 → 09 / 19</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="stage-key">C</span>在职异动</th>
+              <td class="mono">09 · 19</td>
+              <td>调动时核对编制；合同到期、试用到期等通过工作台提醒并办理续签。</td>
+              <td>异动记录、续签结果 → 10</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="stage-key">D</span>绩效</th>
+              <td class="mono">10–12</td>
+              <td>指标模板生成与分配、员工填报自评、上级评分与终评看板。</td>
+              <td>绩效结果、能力画像 → 13 / 17</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="stage-key">E</span>培训</th>
+              <td class="mono">13–16</td>
+              <td>讲师与课程、培训需求与开班、报名签到、成绩费用，并把技能回写到技能图谱。</td>
+              <td>技能画像、培养记录 → 17</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="stage-key">F</span>人才盘点</th>
+              <td class="mono">17–18</td>
+              <td>九宫格盘点，识别关键岗位、人才梯队与继任人选。</td>
+              <td>继任名单、发展对象 → 20</td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="stage-key">G</span>离职闭环</th>
+              <td class="mono">20–24</td>
+              <td>离职申请与交接审批、手续办理、执行离职释放编制；人才库复用与岗位补招。</td>
+              <td>释放编制 → 01；候选人 → 02</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">注：阶段内卡片按编号顺序流转；19 是跨阶段的工作台提醒，不改变主链顺序；23 的人才来源同时包括离职人员与未录用候选人。</p>
+    </section>
+
+    <footer class="footer">
+      <span>HCM Lifecycle Map · HR Platform</span>
+      <span>Functional numbering follows the 01–25 requirements list</span>
+    </footer>
+  </main>
+</body>
+</html>

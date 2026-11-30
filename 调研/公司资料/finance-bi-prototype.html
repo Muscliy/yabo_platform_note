@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>雅博嘉兴｜6月经营驾驶舱</title>
+  <style>
+    :root {
+      --ink: #102532;
+      --ink-soft: #21404e;
+      --paper: #f3f6f3;
+      --card: #ffffff;
+      --line: #dce4df;
+      --muted: #6b7b7c;
+      --teal: #087e70;
+      --teal-pale: #dff3ed;
+      --red: #c6483d;
+      --red-pale: #fae8e5;
+      --ochre: #d49433;
+      --slate: #8ea1a0;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    button { font: inherit; }
+    .shell { display: grid; grid-template-columns: 236px minmax(0, 1fr); min-height: 100vh; }
+    .sidebar { background: var(--ink); color: #d9e5e4; padding: 28px 18px; display: flex; flex-direction: column; }
+    .brand { padding: 4px 12px 30px; border-bottom: 1px solid rgba(255,255,255,.12); }
+    .brand-mark { color: #76d7c5; font-family: Georgia, serif; font-size: 28px; font-weight: 700; letter-spacing: .08em; }
+    .brand small { display: block; margin-top: 8px; color: #91a9aa; letter-spacing: .08em; font-size: 11px; }
+    nav { margin-top: 24px; }
+    .nav-item { width: 100%; color: #b7c9c9; border: 0; background: transparent; border-left: 2px solid transparent; text-align: left; padding: 12px; cursor: pointer; font-size: 14px; }
+    .nav-item:hover, .nav-item.active { color: #fff; border-left-color: #72d4c3; background: rgba(255,255,255,.055); }
+    .nav-item span { display: inline-block; width: 29px; color: #78d6c5; font-family: Georgia, serif; }
+    .source-note { margin-top: auto; padding: 14px 12px; border-top: 1px solid rgba(255,255,255,.12); color: #88a1a3; font-size: 11px; line-height: 1.7; }
+
+    main { min-width: 0; padding: 34px clamp(22px, 4vw, 58px) 44px; }
+    .topline { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; }
+    .eyebrow, .card-label, .section-label { color: var(--muted); letter-spacing: .13em; font-size: 11px; font-weight: 700; }
+    h1 { margin: 7px 0 5px; font-family: Georgia, "Songti SC", serif; font-size: clamp(28px, 3.2vw, 43px); letter-spacing: -.04em; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 14px; }
+    .period { border: 1px solid var(--line); background: #fff; padding: 9px 12px; color: var(--ink-soft); font-size: 13px; white-space: nowrap; }
+    .period::before { content: "核算期间"; color: var(--muted); margin-right: 10px; font-size: 11px; }
+
+    .hero { margin-top: 30px; background: var(--ink); color: white; padding: clamp(22px, 3vw, 34px); position: relative; overflow: hidden; }
+    .hero > * { position: relative; }
+    .hero .eyebrow { color: #88cabe; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr .8fr .8fr; align-items: end; gap: 18px; margin-top: 14px; }
+    .hero-value { font: 52px/1 Georgia, serif; letter-spacing: -.05em; color: #84dccd; }
+    .hero-value small { font: 18px "PingFang SC", sans-serif; margin-left: 4px; letter-spacing: 0; }
+    .hero-desc { margin: 11px 0 0; color: #b8d0cc; font-size: 13px; }
+    .hero-stat { border-left: 1px solid rgba(255,255,255,.2); padding-left: 18px; }
+    .hero-stat b { display: block; margin-top: 8px; font: 28px Georgia, serif; }
+    .hero-stat.negative b { color: #ff978d; }
+
+    .kpis { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 14px; margin-top: 14px; }
+    .kpi, .panel { background: var(--card); border: 1px solid var(--line); }
+    .kpi { padding: 17px 18px; }
+    .kpi .value { display: block; margin-top: 8px; font: 29px Georgia, serif; letter-spacing: -.035em; }
+    .kpi .value small { font: 12px "PingFang SC", sans-serif; color: var(--muted); letter-spacing: 0; }
+    .trend { display: block; margin-top: 7px; font-size: 12px; color: var(--muted); }
+    .up { color: var(--teal); } .down { color: var(--red); }
+
+    .section-head { display: flex; justify-content: space-between; align-items: baseline; margin: 37px 0 13px; }
+    .section-head h2 { margin: 0; font: 24px Georgia, "Songti SC", serif; letter-spacing: -.025em; }
+    .section-head p { margin: 0; color: var(--muted); font-size: 12px; }
+    .bridge { padding: 21px 22px 24px; }
+    .bridge-bar { display: flex; align-items: stretch; min-height: 92px; margin-top: 16px; }
+    .bridge-step { position: relative; display: flex; flex: var(--width) 1 0; flex-direction: column; justify-content: center; min-width: 112px; padding: 14px 14px; color: #fff; }
+    .bridge-step b { font: 26px Georgia, serif; } .bridge-step small { margin-top: 4px; color: rgba(255,255,255,.78); }
+    .bridge-step.product { background: var(--teal); } .bridge-step.mold { background: var(--red); } .bridge-step.company { background: var(--ink-soft); }
+    .bridge-step:not(:last-child)::after { content: "−"; position: absolute; right: -15px; z-index: 2; top: calc(50% - 15px); width: 30px; height: 30px; border-radius: 50%; background: var(--paper); color: var(--muted); text-align: center; line-height: 27px; font-size: 23px; }
+    .bridge-caption { margin: 15px 0 0; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    .bridge-caption strong { color: var(--red); }
+
+    .two-col { display: grid; grid-template-columns: 1.15fr .85fr; gap: 14px; }
+    .panel { padding: 20px; }
+    .profit-list { margin-top: 15px; }
+    .profit-row { display: grid; grid-template-columns: 145px 1fr 76px 65px; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid var(--line); font-size: 13px; }
+    .profit-row:first-child { border-top: 0; }
+    .profit-row b { font: 17px Georgia, serif; text-align: right; }
+    .margin { text-align: right; font-size: 12px; }
+    .bar-track { height: 10px; background: #edf0ee; overflow: hidden; }
+    .bar { height: 100%; background: var(--teal); } .bar.red { background: var(--red); }
+    .issue { background: #fff8ed; border-color: #f0d9b6; }
+    .issue h3 { margin: 7px 0 2px; font: 22px Georgia, serif; }
+    .issue-intro { margin: 10px 0 15px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+    .driver { display: grid; grid-template-columns: 1fr auto; gap: 10px; padding: 10px 0; border-top: 1px solid #f2e5ce; font-size: 13px; }
+    .driver b { font-family: Georgia, serif; color: var(--red); }
+    .driver small { color: var(--muted); }
+
+    .drilldown { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+    .drill-card { cursor: pointer; padding: 17px; transition: transform .18s, border-color .18s; }
+    .drill-card:hover { transform: translateY(-2px); border-color: var(--teal); }
+    .drill-card h3 { margin: 9px 0 4px; font: 21px Georgia, serif; }.drill-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+    .tag { display: inline-block; padding: 3px 7px; background: var(--teal-pale); color: var(--teal); font-size: 11px; font-weight: 700; }.tag.alert { background: var(--red-pale); color: var(--red); }
+
+    .drawer { position: fixed; inset: 0 0 0 auto; width: min(440px, 92vw); background: #fff; box-shadow: -14px 0 35px rgba(13,37,48,.18); transform: translateX(105%); transition: transform .25s ease; z-index: 8; padding: 28px; overflow: auto; }
+    .drawer.open { transform: translateX(0); }.drawer button { border: 0; background: transparent; color: var(--muted); cursor: pointer; float: right; font-size: 20px; }.drawer h2 { margin: 24px 0 8px; font: 30px Georgia, serif; }.drawer p { color: var(--muted); font-size: 14px; line-height: 1.7; }.detail-total { padding: 17px; margin: 22px 0; background: var(--ink); color: white; }.detail-total b { display: block; margin-top: 6px; color: #8be0d1; font: 32px Georgia, serif; }.detail-row { display:flex; justify-content:space-between; gap:10px; padding:12px 0; border-bottom:1px solid var(--line); font-size:13px; }.detail-row span:last-child { font-family: Georgia, serif; }
+    @media (max-width: 900px) { .shell { grid-template-columns: 1fr; }.sidebar { display:none; }.kpis { grid-template-columns: repeat(2, 1fr); }.hero-grid, .two-col { grid-template-columns: 1fr; }.hero-stat { border-left: 0; border-top: 1px solid rgba(255,255,255,.2); padding: 14px 0 0; }.profit-row { grid-template-columns: 105px 1fr 55px; }.profit-row .margin { display: none; }.drilldown { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+
+    /* Phone-first reading mode: the owner gets the conclusion in one thumb-length scroll. */
+    @media (max-width: 759px) {
+      body { background: #eef3f0; }
+      .shell { display: block; min-height: 100dvh; }
+      .sidebar { position: fixed; z-index: 10; inset: auto 0 0; height: 68px; padding: 0 8px; background: rgba(16,37,50,.97); border-top: 1px solid rgba(255,255,255,.12); display: block; }
+      .brand, .source-note { display: none; }
+      nav { height: 100%; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; }
+      .nav-item, .nav-item:hover, .nav-item.active { border: 0; background: transparent; padding: 9px 2px 7px; text-align: center; color: #9bb2b3; font-size: 11px; line-height: 1.2; }
+      .nav-item.active { color: #8ce1d2; }
+      .nav-item span { display: block; width: auto; margin-bottom: 4px; color: #6dc9bb; font-size: 10px; }
+      main { padding: 22px 14px 94px; }
+      .topline { align-items: center; gap: 8px; }
+      .eyebrow { font-size: 10px; letter-spacing: .1em; }
+      h1 { max-width: 250px; margin: 6px 0 4px; font-size: 27px; line-height: 1.1; }
+      .subtitle { font-size: 12px; }
+      .period { padding: 7px 8px; font-size: 11px; }
+      .period::before { display: none; }
+      .hero { margin-top: 21px; padding: 19px 17px 20px; border-radius: 2px; }
+      .hero::after { right: -7px; top: 22px; font-size: 118px; }
+      .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+      .hero-grid > div:first-child { grid-column: 1 / -1; }
+      .hero-value { font-size: 43px; }
+      .hero-value small { font-size: 15px; }
+      .hero-desc { margin-top: 8px; font-size: 11px; }
+      .hero-stat { border-left: 0; border-top: 1px solid rgba(255,255,255,.2); padding: 12px 0 0; }
+      .hero-stat b { font-size: 20px; }
+      .hero-stat small { font-size: 11px; }
+      .kpis { grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 9px; }
+      .kpi { min-height: 95px; padding: 13px 12px; }
+      .kpi .value { margin-top: 7px; font-size: 22px; }
+      .kpi .value small { font-size: 11px; }
+      .trend { margin-top: 5px; font-size: 10px; line-height: 1.35; }
+      .section-head { margin: 29px 2px 10px; }
+      .section-head h2 { font-size: 20px; }
+      .section-head p { font-size: 11px; }
+      .panel { border-radius: 2px; }
+      .bridge { padding: 16px 14px 17px; }
+      .bridge-bar { display: block; min-height: 0; margin-top: 13px; }
+      .bridge-step { min-width: 0; min-height: 64px; padding: 10px 12px; }
+      .bridge-step b { font-size: 22px; }
+      .bridge-step small { font-size: 11px; }
+      .bridge-step:not(:last-child)::after { right: auto; left: calc(50% - 12px); top: auto; bottom: -12px; width: 24px; height: 24px; line-height: 21px; font-size: 18px; }
+      .bridge-caption { margin-top: 17px; padding-top: 12px; font-size: 11px; line-height: 1.55; }
+      .two-col { grid-template-columns: 1fr; gap: 9px; }
+      .panel { padding: 16px 14px; }
+      .profit-row { grid-template-columns: 112px 1fr 58px; gap: 8px; padding: 13px 0; font-size: 12px; }
+      .profit-row b { font-size: 15px; }
+      .profit-row .margin { display: none; }
+      .bar-track { height: 8px; }
+      .issue h3 { font-size: 20px; line-height: 1.2; }
+      .issue-intro { font-size: 12px; }
+      .driver { font-size: 12px; }
+      .drilldown { grid-template-columns: 1fr; gap: 9px; }
+      .drill-card { padding: 15px 14px; }
+      .drill-card h3 { font-size: 19px; }
+      .drill-card p { font-size: 12px; }
+      .drawer { width: 100%; padding: 22px 18px 90px; }
+      .drawer h2 { margin-top: 28px; font-size: 27px; }
+      .detail-row { font-size: 12px; }
+    }
+
+    @media (min-width: 760px) and (max-width: 1050px) {
+      .shell { grid-template-columns: 190px minmax(0, 1fr); }
+      main { padding-left: 28px; padding-right: 28px; }
+    }
+
+    /* Internal finance report: quiet, factual, and deliberately unbranded. */
+    :root { --ink: #172b4d; --ink-soft: #24436f; --paper: #f5f6f8; --card: #fff; --line: #e2e6ec; --muted: #6b778c; --teal: #1769aa; --teal-pale: #e9f2fb; --red: #c9372c; --red-pale: #ffebe6; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .brand-mark, h1, .hero-value, .hero-stat b, .kpi .value, .section-head h2, .bridge-step b, .profit-row b, .issue h3, .drill-card h3, .drawer h2, .detail-total b, .detail-row span:last-child { font-family: inherit; letter-spacing: 0; }
+    .eyebrow, .card-label, .section-label { letter-spacing: 0; font-weight: 500; }
+    .sidebar { background: #fff; color: var(--ink); border-right: 1px solid var(--line); }
+    .brand { border-bottom-color: var(--line); }.brand-mark { color: var(--ink); font-size: 20px; }.brand small, .source-note { color: var(--muted); }
+    .nav-item { color: #52637a; border-left-width: 3px; }.nav-item:hover, .nav-item.active { color: #1769aa; background: #eef5fc; border-left-color: #1769aa; }.nav-item span { color: #8091a8; font-family: inherit; }
+    .hero { background: #fff; color: var(--ink); border: 1px solid var(--line); box-shadow: 0 1px 2px rgba(9,30,66,.04); }
+    .hero::after { content: none; }.hero .eyebrow { color: var(--muted); }.hero-value { color: var(--ink); font-weight: 650; }.hero-desc { color: var(--muted); }.hero-stat { border-left-color: var(--line); }.hero-stat b { font-weight: 650; }.hero-stat.negative b { color: var(--red); }
+    .kpi, .panel { border-color: var(--line); box-shadow: 0 1px 2px rgba(9,30,66,.03); }.kpi .value { font-weight: 650; }.issue { background: #fff; border-top: 3px solid var(--red); }.issue h3 { font-weight: 650; }.bridge-step.product { background: #1769aa; }.bridge-step.company { background: #24436f; }.bridge-step:not(:last-child)::after { background: #f5f6f8; }.tag { border-radius: 3px; }.drawer { box-shadow: -8px 0 24px rgba(9,30,66,.13); }
+    @media (max-width: 759px) {
+      body { background: #f5f6f8; }.sidebar { background: #fff; border-top-color: var(--line); }.nav-item, .nav-item:hover, .nav-item.active { color: #6b778c; }.nav-item.active { color: #1769aa; }.nav-item span { color: inherit; }
+      h1 { max-width: none; font-size: 22px; font-weight: 650; }.hero { margin-top: 16px; padding: 16px; }.hero-value { font-size: 36px; }.hero-stat { padding-top: 10px; }.hero-stat b { font-size: 18px; }.kpi { min-height: 88px; }.kpi .value { font-size: 21px; }.section-head { margin-top: 25px; }.section-head h2 { font-size: 17px; font-weight: 650; }.bridge-step { min-height: 58px; }.bridge-step b { font-size: 19px; }.issue h3 { font-size: 18px; }.drawer { border-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">嘉兴核算</div><small>6月经营分析</small></div>
+      <nav aria-label="页面导航">
+        <button class="nav-item active"><span>总览</span>经营总览</button>
+        <button class="nav-item"><span>中心</span>利润中心</button>
+        <button class="nav-item"><span>异常</span>异常归因</button>
+        <button class="nav-item"><span>明细</span>明细下钻</button>
+      </nav>
+      <div class="source-note">核算口径：未税收入<br>单位：人民币 / 万元<br>数据版本：2026-07-29</div>
+    </aside>
+    <main>
+      <header class="topline">
+        <div><div class="eyebrow">核算利润口径 · 单位：万元</div><h1>嘉兴公司 6 月经营分析</h1><p class="subtitle">数据更新：2026-07-29</p></div>
+        <div class="period">2026年6月</div>
+      </header>
+
+      <section class="hero" aria-label="本月经营结论">
+        <div class="eyebrow">销技公司利润</div>
+        <div class="hero-grid">
+          <div><div class="hero-value">130.4<small>万元</small></div><p class="hero-desc">销技公司核算利润，利润率 6.3%</p></div>
+          <div class="hero-stat"><small>塑件业务贡献</small><b>+220.0 万</b></div>
+          <div class="hero-stat negative"><small>模具业务侵蚀</small><b>−89.6 万</b></div>
+        </div>
+      </section>
+
+      <section class="kpis" aria-label="关键经营指标">
+        <article class="kpi"><div class="card-label">塑件业务收入</div><span class="value">2,054.4 <small>万</small></span><span class="trend">主利润来源</span></article>
+        <article class="kpi"><div class="card-label">塑件利润率</div><span class="value up">10.7<small>%</small></span><span class="trend">材料成本占收入 79.1%</span></article>
+        <article class="kpi"><div class="card-label">模具业务利润率</div><span class="value down">−30.2<small>%</small></span><span class="trend">支出高于收入 89.6 万</span></article>
+        <article class="kpi"><div class="card-label">塑件加工中心</div><span class="value down">−65.8 <small>万</small></span><span class="trend">制造端需专项复盘</span></article>
+      </section>
+
+      <div class="section-head"><h2>利润构成</h2><p>塑件利润与模具业务损益</p></div>
+      <section class="panel bridge">
+        <div class="section-label">销技公司利润桥 / 万元</div>
+        <div class="bridge-bar">
+          <div class="bridge-step product" style="--width:220"><b>+220.0</b><small>塑件业务利润</small></div>
+          <div class="bridge-step mold" style="--width:90"><b>−89.6</b><small>模具业务亏损</small></div>
+          <div class="bridge-step company" style="--width:130"><b>130.4</b><small>销技公司利润</small></div>
+        </div>
+        <p class="bridge-caption">模具业务亏损占塑件业务利润的 <strong>40.7%</strong>，本月应优先核查其加工费、配件及人工成本。</p>
+      </section>
+
+      <div class="section-head"><h2>利润中心</h2><p>点击查看核算明细</p></div>
+      <section class="two-col">
+        <article class="panel"><div class="section-label">各单元盈利能力</div><div class="profit-list">
+          <div class="profit-row" data-detail="product"><span>销技塑件业务</span><div class="bar-track"><div class="bar" style="width:100%"></div></div><b>+220.0</b><span class="margin up">10.7%</span></div>
+          <div class="profit-row" data-detail="mold"><span>销技模具业务</span><div class="bar-track"><div class="bar red" style="width:41%"></div></div><b class="down">−89.6</b><span class="margin down">−30.2%</span></div>
+          <div class="profit-row" data-detail="plastic"><span>塑件加工中心</span><div class="bar-track"><div class="bar red" style="width:30%"></div></div><b class="down">−65.8</b><span class="margin down">−5.4%</span></div>
+          <div class="profit-row" data-detail="production"><span>模具生产中心</span><div class="bar-track"><div class="bar" style="width:45%"></div></div><b>+10.0</b><span class="margin up">5.4%</span></div>
+        </div></article>
+        <article class="panel issue"><div class="section-label">首要预警 · 模具业务</div><h3>支出 386.2 万，超收入 89.6 万</h3><p class="issue-intro">不是收入不足一个原因造成，而是内加工、人工、配件、往来与外协同时高企。</p>
+          <div class="driver"><span>内部加工费 <small>占模具收入 46.1%</small></span><b>136.6 万</b></div>
+          <div class="driver"><span>技术中心工资 <small>占模具收入 21.1%</small></span><b>62.5 万</b></div>
+          <div class="driver"><span>仓库零配件 / 温州应付</span><b>111.1 万</b></div>
+          <div class="driver"><span>采购外加工费</span><b>46.9 万</b></div>
+        </article>
+      </section>
+
+      <div class="section-head"><h2>查看明细</h2><p>按业务单元进入</p></div>
+      <section class="drilldown">
+        <article class="panel drill-card" data-detail="mold"><span class="tag alert">优先处理</span><h3>模具成本结构</h3><p>按内加工、外协、配件、人工逐级展开，定位超收入的真正来源。</p></article>
+        <article class="panel drill-card" data-detail="plastic"><span class="tag alert">制造预警</span><h3>塑件加工亏损</h3><p>将材料、工资、水电、折旧和质量损失拆开，与标准成本逐项比较。</p></article>
+        <article class="panel drill-card" data-detail="product"><span class="tag">盈利下钻</span><h3>客户 / 产品贡献</h3><p>从塑件利润进入客户、业务员、产品型号及销售明细。</p></article>
+      </section>
+    </main>
+  </div>
+  <aside class="drawer" id="drawer" aria-live="polite"><button type="button" id="close" aria-label="关闭明细">×</button><div id="drawer-content"></div></aside>
+  <script>
+    const details = {
+      product: { title: '销技塑件业务', intro: '本月主利润来源。先关注收入质量与材料成本率，再下钻客户、业务员和产品型号。', total: '+220.0 万', rows: [['未税销售收入','2,054.4 万'],['塑件成本','−1,625.2 万'],['销售部工资','−71.5 万'],['运费','−20.5 万'],['设计不当报废 / 退货 / 返工净额','−12.4 万']] },
+      mold: { title: '销技模具业务', intro: '亏损不是单一成本项造成。建议先核对内部加工定价、配件归属，以及温州往来应付的业务性质。', total: '−89.6 万', rows: [['模具完工业绩收入','296.6 万'],['内部加工费','−136.6 万'],['工程师工资','−62.5 万'],['零配件 + 温州应付','−111.1 万'],['采购外加工费','−46.9 万']] },
+      plastic: { title: '塑件加工中心', intro: '加工中心为亏损状态。该页应增加“实际 vs 标准”成本差异，以区分效率问题、价格问题和质量问题。', total: '−65.8 万', rows: [['完工与辅助收入','1,218.6 万'],['材料成本','−919.2 万'],['员工工资','−246.0 万'],['水电 + 折旧 + 租金','−85.9 万'],['退货 / 返工净损失','−2.5 万']] },
+      production: { title: '模具生产中心', intro: '本月微利，建议跟踪收入能否覆盖人工与设备的固定成本，并按模具项目进一步拆分。', total: '+10.0 万', rows: [['加工及废品收入','185.2 万'],['员工工资','−95.8 万'],['应付账款 + 模配领用','−53.4 万'],['折旧 + 水电 + 租金','−23.9 万'],['本月利润','10.0 万']] }
+    };
+    const drawer = document.getElementById('drawer'); const content = document.getElementById('drawer-content');
+    function show(key) { const d = details[key]; content.innerHTML = `<div class="eyebrow">下钻分析 / 核算利润口径</div><h2>${d.title}</h2><p>${d.intro}</p><div class="detail-total">本月利润<b>${d.total}</b></div>${d.rows.map(([k,v])=>`<div class="detail-row"><span>${k}</span><span>${v}</span></div>`).join('')}<p>下一层：按客户 / 工程师 / 产品（或模具） / 原始单据继续筛选。</p>`; drawer.classList.add('open'); }
+    document.querySelectorAll('[data-detail]').forEach(el => el.addEventListener('click', () => show(el.dataset.detail)));
+    document.getElementById('close').addEventListener('click', () => drawer.classList.remove('open'));
+    document.querySelectorAll('.nav-item').forEach(item => item.addEventListener('click', () => {
+      document.querySelectorAll('.nav-item').forEach(nav => nav.classList.remove('active'));
+      item.classList.add('active');
+      const target = item.textContent.includes('异常') ? document.querySelector('.issue') : item.textContent.includes('利润中心') ? document.querySelector('.two-col') : item.textContent.includes('明细') ? document.querySelector('.drilldown') : document.querySelector('.hero');
+      target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }));
+  </script>
+</body>
+</html>

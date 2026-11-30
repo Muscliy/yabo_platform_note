@@ -1,0 +1,53 @@
+001 原材料
+  ABS ABS分组
+  ASA ASA分组
+  BMC BMC分组
+  HIPS HIPS分组
+  PA PA分组
+  PBT PBT分组
+  PC PC分组
+  PE PE分组
+  PEI PEI分组
+  PES PES分组
+  PET PET分组
+  PMC PMC分组
+  PMMA PMMA分组
+  POM POM分组
+  PP PP分组
+  PPA PPA分组
+  PPE PPE分组
+  PPO PPO分组
+  PPS PPS分组
+  PS PS分组
+  PTS PTS(分组)
+  PVC PVC分组
+  SMC SMC分组
+  SML 试模料
+  TPC TPC分组
+  TPE TPE分组
+  TPU TPU分组
+  TPV TPV分组
+  YBPA YBPA（分组）
+002 半成品
+003 成品
+004 辅料
+  YPZY 送样包材
+005 五金
+  BZJ 标准件
+  BZLH 模具标准料号
+  DMB 电木
+  DZ 顶针
+  JRQ 加热圈
+  JZ 咀嘴
+  LS 螺丝
+  SL 水路
+  XD 铣刀
+  XHP 消耗品
+006 固定资产
+007 周转性物品
+008 模具加工费
+009 浙江代工
+FZBL 辅助拌料
+SF 色粉
+SM 色母
+YB 雅博模具

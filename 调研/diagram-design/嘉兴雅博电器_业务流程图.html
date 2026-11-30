@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>嘉兴雅博电器 · 业务流程图</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Noto+Serif:ital@0;1&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f8fa;--paper-2:#eef1f5;--ink:#1f2933;--muted:#52606d;--soft:#67707c;--rule:#cbd2d9;--accent:#0b5ed7;--accent-tint:#eef4ff;--sans:'Geist','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;--serif:'Instrument Serif','Noto Serif SC','Songti SC',serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 var(--sans)}main{max-width:1200px;margin:0 auto;padding:48px 40px 64px;min-width:0}
+header{padding-bottom:28px;border-bottom:1px solid var(--rule)}.eyebrow{margin:0;color:var(--accent);font-size:13px;font-weight:600;letter-spacing:.08em}h1{font:400 40px/1.3 var(--serif);margin:12px 0 16px}h2{font-size:26px;font-weight:600;line-height:1.4;margin:0 0 8px}h3{font-size:17px;line-height:1.5;margin:0 0 20px;font-weight:600}p{margin:8px 0;color:var(--muted)}.intro{max-width:72ch}.meta{font-size:13px;color:var(--soft);margin-top:16px}
+a{color:var(--accent);text-decoration:none;text-underline-offset:4px}a:hover{text-decoration:underline}a:focus-visible,.diagram-container:focus-visible{outline:2px solid var(--accent);outline-offset:4px}nav{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px}
+section{padding-top:36px;margin-top:28px;border-top:1px solid var(--rule);scroll-margin-top:24px;position:relative}.section-heading{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:baseline}.section-no{color:var(--accent);font:500 13px/1.6 'Geist Mono',monospace;letter-spacing:.08em}.caption{max-width:76ch;margin:0}.reading-layout{display:grid;grid-template-columns:640px minmax(0,1fr);gap:40px;margin-top:24px;align-items:start;min-width:0}.diagram-container{width:100%;max-width:100%;min-width:0;overflow-x:auto}svg{display:block;width:640px;min-width:640px;height:auto;margin:0 auto}
+aside{padding:24px 0 0 24px;border-left:1px solid var(--rule);min-width:0}dl{margin:0}dl>div+div{margin-top:20px}dt{font-weight:600;font-size:15px}dd{margin:4px 0 0;color:var(--muted);font-size:15px;line-height:1.8}.callout{border-top:1px solid var(--rule);margin-top:24px;padding-top:16px;color:var(--ink);font-size:15px;line-height:1.8}.note{max-width:94ch;margin:12px 0 0 56px;font-size:15px;padding-left:16px;border-left:2px solid var(--rule)}.anchor-alias{position:absolute;top:0;scroll-margin-top:24px}footer{border-top:1px solid var(--rule);margin-top:48px;padding-top:24px;font-size:13px;color:var(--soft)}
+.node{fill:#fff;stroke:#7d8995;stroke-width:.8}.focal{fill:var(--accent-tint);stroke:var(--accent);stroke-width:1}.terminal{fill:var(--paper-2);stroke:#7d8995;stroke-width:.8}.decision{fill:#fff;stroke:var(--muted);stroke-width:.9}.name{fill:var(--ink);font:600 13px var(--sans)}.role{fill:var(--soft);font:400 12px var(--sans)}.sub{fill:var(--muted);font:400 12px var(--sans)}.edge{stroke:var(--muted);stroke-width:1;fill:none}.label,.legend{fill:var(--muted);font:400 12px var(--sans)}.rule{stroke:var(--rule);stroke-width:.8}
+@media(max-width:1080px){.reading-layout{grid-template-columns:minmax(0,1fr);gap:16px}aside{border-left:0;border-top:1px solid var(--rule);padding:24px 0 0}dl{display:grid;grid-template-columns:1fr 1fr;gap:20px 32px}dl>div+div{margin-top:0}.callout{max-width:80ch}.note{margin-left:0}}
+@media(max-width:640px){main{padding:28px 20px 40px}h1{font-size:30px}h2{font-size:23px}.section-heading{grid-template-columns:28px minmax(0,1fr);gap:8px}nav{gap:8px 16px}dl{grid-template-columns:minmax(0,1fr)}}
+@media print{main{max-width:none;padding:0}nav{display:none}.reading-layout{display:block}.diagram-container{overflow-x:visible}svg{width:100%;min-width:0;max-width:640px}aside{border-left:0;border-top:1px solid var(--rule);padding:16px 0 0}dl{display:block}dl>div{break-inside:avoid}dl>div+div{margin-top:12px}section{break-before:page;padding-top:16px;margin-top:0}section:first-of-type{break-before:auto}.note{margin-left:0}.section-heading{break-after:avoid}a{color:var(--ink)}footer{margin-top:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@page{size:A4 portrait;margin:12mm}
+
+/* Cross-department overview: vertically ordered columns; detail figures retain 640px. */
+.mainline-svg{width:1112px;min-width:1112px}.mainline-container{margin-top:16px}.main-lane{fill:#f4f6f8;stroke:#d7dce2;stroke-width:.8}.main-lane-name{fill:#52606d;font:600 14px var(--sans)}.main-conditional{stroke-dasharray:5 4}.mainline-intro{margin:16px 0 0 56px;max-width:100ch;font-size:15px}.mainline-notes{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:20px;border-top:1px solid var(--rule);padding-top:12px}.mainline-notes p{font-size:15px;margin:0}.mainline-notes strong{font-weight:600;color:var(--ink)}
+@media(max-width:640px){.mainline-intro{margin-left:0}.mainline-notes{grid-template-columns:minmax(0,1fr);gap:12px}}
+@media print{.mainline-svg{width:100%;min-width:0;max-width:1112px}.mainline-notes{display:block}.mainline-notes p+p{margin-top:12px}.mainline-intro{margin-left:0}}
+.mold-part{margin:32px 0 12px;font-size:18px;font-weight:600}.mold-part+.reading-layout{margin-top:16px}
+
+.mold-swimlane-svg{width:1112px;min-width:1112px}
+@media print{.mold-swimlane-svg{width:100%;min-width:0;max-width:1112px}}
+</style>
+</head>
+<body><main><header><p class="eyebrow">嘉兴雅博电器 · 公司业务梳理</p><h1>业务流程，从接单到交付</h1>
+<p class="intro">先从跨部门主线看订单如何流转，再看业务入口、备料、生产、装配及交付。图中保留办理岗位与记录载体，旁边补充实际操作和关键区别。</p>
+<p class="meta">更新：2026-11-04 · 根据已完成访谈整理 · <a href="../嘉兴雅博电器_业务调研.md">公司调研报告</a> · <a href="../嘉兴雅博电器_调研详细笔记.md">详细笔记与待核实问题</a></p>
+<nav aria-label="业务流程导航"><a href="#mainline">总图 跨部门主线</a><a href="#overview">01 业务总览</a><a href="#order">02 接单与备料</a><a href="#injection">03 注塑与入库</a><a href="#assembly">04 按需装配</a><a href="#shipment">05 发货与对账</a><a href="#mold">06 模具开发与转入</a></nav></header>
+<section id="mainline" class="mainline-section">
+<div class="section-heading"><span class="section-no">总图</span><div><h2>跨部门业务主线 · 从上到下阅读</h2><p class="caption">部门分列，沿箭头向下看一笔订单怎样流转。需生产时展开备料、生产及入库；现货、原辅料已齐或无需装配时，沿虚线跳过相应环节。</p></div></div>
+<p class="mainline-intro">新产品开模、外部模具转入在前端完成后接入本主线；PMC 与采购都可直接在 ERP 查订单和用料需求，并行核查物料。PMC 排产前还需确认人、机、料、法齐备：人员、空闲机台及可上机模具、原辅料和工艺文件。</p>
+<div class="diagram-container mainline-container" tabindex="0" aria-label="跨部门业务主线，部门分列、从上到下阅读，窄屏可横向滚动"><svg class="mainline-svg" viewBox="0 0 1112 1484" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="yabo-mainline-title yabo-mainline-desc">
+<title id="yabo-mainline-title">跨部门业务主线，从接单到开票</title>
+<desc id="yabo-mainline-desc">PMC 确认人机料法齐备后排产，领料与按单发料同步交接，生产烘料后再调机送检；各部门继续完成检验、入库、交付和对账开票。</desc>
+<defs>
+<marker id="yabo-mainline-arrow" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#52606d"/></marker>
+<marker id="yabo-mainline-accent" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0b5ed7"/></marker>
+<marker id="yabo-mainline-link" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0f62d6"/></marker>
+</defs>
+<rect width="1112" height="1484" fill="#f7f8fa"/>
+<g data-lane="0" data-label="销售内勤"><rect x="16" y="56" width="144" height="1364" rx="6" class="main-lane"/><text x="88" y="32" class="main-lane-name" text-anchor="middle">销售内勤</text></g>
+<g data-lane="1" data-label="PMC"><rect x="172" y="56" width="144" height="1364" rx="6" class="main-lane"/><text x="244" y="32" class="main-lane-name" text-anchor="middle">PMC</text></g>
+<g data-lane="2" data-label="采购／原料仓"><rect x="328" y="56" width="144" height="1364" rx="6" class="main-lane"/><text x="400" y="32" class="main-lane-name" text-anchor="middle">采购／原料仓</text></g>
+<g data-lane="3" data-label="生产／装配"><rect x="484" y="56" width="144" height="1364" rx="6" class="main-lane"/><text x="556" y="32" class="main-lane-name" text-anchor="middle">生产／装配</text></g>
+<g data-lane="4" data-label="质量运营部"><rect x="640" y="56" width="144" height="1364" rx="6" class="main-lane"/><text x="712" y="32" class="main-lane-name" text-anchor="middle">质量运营部</text></g>
+<g data-lane="5" data-label="仓储物流部"><rect x="796" y="56" width="144" height="1364" rx="6" class="main-lane"/><text x="868" y="32" class="main-lane-name" text-anchor="middle">仓储物流部</text></g>
+<g data-lane="6" data-label="财务部"><rect x="952" y="56" width="144" height="1364" rx="6" class="main-lane"/><text x="1024" y="32" class="main-lane-name" text-anchor="middle">财务部</text></g>
+<path d="M 108 116 L 108 122 Q 108 128 114 128 L 238 128 Q 244 128 244 134 L 244 140" data-edge="true" data-from="order" data-to="demand" data-route="108,116;108,128;244,128;244,140" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 264 176 L 264 184 Q 264 192 272 192 L 392 192 Q 400 192 400 200 L 400 208" data-edge="true" data-from="demand" data-to="purchase" data-route="264,176;264,192;400,192;400,208" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 400 244 L 400 250 Q 400 256 406 256 L 706 256 Q 712 256 712 262 L 712 268" data-edge="true" data-from="purchase" data-to="incoming" data-route="400,244;400,256;712,256;712,268" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 712 304 L 712 310 Q 712 316 706 316 L 406 316 Q 400 316 400 322 L 400 328" data-edge="true" data-from="incoming" data-to="stock" data-route="712,304;712,316;400,316;400,328" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 400 364 L 400 370 Q 400 376 394 376 L 270 376 Q 264 376 264 382 L 264 388" data-edge="true" data-from="stock" data-to="plan" data-route="400,364;400,376;264,376;264,388" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 244 424 L 244 430 Q 244 436 250 436 L 394 436 Q 400 436 400 442 L 400 448" data-edge="true" data-from="plan" data-to="issue" data-route="244,424;244,436;400,436;400,448" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<line x1="464" y1="466" x2="492" y2="466" data-edge="true" data-from="issue" data-to="receive-material" data-route="464,466;492,466" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<line x1="556" y1="484" x2="556" y2="508" data-edge="true" data-from="receive-material" data-to="drying" data-route="556,484;556,508" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<line x1="556" y1="544" x2="556" y2="568" data-edge="true" data-from="drying" data-to="setup" data-route="556,544;556,568" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 556 604 L 556 610 Q 556 616 562 616 L 706 616 Q 712 616 712 622 L 712 628" data-edge="true" data-from="setup" data-to="first" data-route="556,604;556,616;712,616;712,628" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 712 664 L 712 670 Q 712 676 706 676 L 562 676 Q 556 676 556 682 L 556 688" data-edge="true" data-from="first" data-to="injection" data-route="712,664;712,676;556,676;556,688" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 556 724 L 556 730 Q 556 736 562 736 L 706 736 Q 712 736 712 742 L 712 748" data-edge="true" data-from="injection" data-to="patrol" data-route="556,724;556,736;712,736;712,748" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 712 784 L 712 790 Q 712 796 718 796 L 862 796 Q 868 796 868 802 L 868 808" data-edge="true" data-from="patrol" data-to="inbound" data-route="712,784;712,796;868,796;868,808" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 868 844 L 868 850 Q 868 856 862 856 L 562 856 Q 556 856 556 862 L 556 868" data-edge="true" data-from="inbound" data-to="assembly" data-route="868,844;868,856;556,856;556,868" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 556 904 L 556 910 Q 556 916 562 916 L 706 916 Q 712 916 712 922 L 712 928" data-edge="true" data-from="assembly" data-to="assembly-check" data-route="556,904;556,916;712,916;712,928" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 712 964 L 712 970 Q 712 976 718 976 L 862 976 Q 868 976 868 982 L 868 988" data-edge="true" data-from="assembly-check" data-to="assembly-in" data-route="712,964;712,976;868,976;868,988" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 868 1024 L 868 1030 Q 868 1036 862 1036 L 96 1036 Q 88 1036 88 1044 L 88 1064" data-edge="true" data-from="assembly-in" data-to="schedule" data-route="868,1024;868,1036;88,1036;88,1064" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 88 1100 L 88 1106 Q 88 1112 94 1112 L 862 1112 Q 868 1112 868 1118 L 868 1124" data-edge="true" data-from="schedule" data-to="prepare" data-route="88,1100;88,1112;868,1112;868,1124" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 868 1160 L 868 1166 Q 868 1172 862 1172 L 718 1172 Q 712 1172 712 1178 L 712 1184" data-edge="true" data-from="prepare" data-to="out-check" data-route="868,1160;868,1172;712,1172;712,1184" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 712 1220 L 712 1226 Q 712 1232 718 1232 L 862 1232 Q 868 1232 868 1238 L 868 1244" data-edge="true" data-from="out-check" data-to="ship" data-route="712,1220;712,1232;868,1232;868,1244" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 868 1280 L 868 1286 Q 868 1292 862 1292 L 94 1292 Q 88 1292 88 1298 L 88 1304" data-edge="true" data-from="ship" data-to="reconcile" data-route="868,1280;868,1292;88,1292;88,1304" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 88 1340 L 88 1346 Q 88 1352 94 1352 L 1018 1352 Q 1024 1352 1024 1358 L 1024 1364" data-edge="true" data-from="reconcile" data-to="invoice" data-route="88,1340;88,1352;1024,1352;1024,1364" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 68 116 L 68 1042 Q 68 1048 62 1048 L 62 1048 Q 56 1048 56 1054 L 56 1064" data-edge="true" data-from="order" data-to="schedule" data-route="68,116;68,1048;56,1048;56,1064" class="edge main-conditional" marker-end="url(#yabo-mainline-arrow)"/>
+<line x1="224" y1="176" x2="224" y2="388" data-edge="true" data-from="demand" data-to="plan" data-route="224,176;224,388" class="edge main-conditional" marker-end="url(#yabo-mainline-arrow)"/>
+<path d="M 932 826 L 938 826 Q 944 826 944 832 L 944 1044 Q 944 1052 936 1052 L 126 1052 Q 120 1052 120 1058 L 120 1064" data-edge="true" data-from="inbound" data-to="schedule" data-route="932,826;944,826;944,1052;120,1052;120,1064" class="edge main-conditional" marker-end="url(#yabo-mainline-arrow)"/>
+<g data-label="true"><rect x="76" y="312" width="72" height="20" fill="#f7f8fa"/><text x="112.0" y="326" class="label" text-anchor="middle">现货直发</text></g>
+<g data-label="true"><rect x="232" y="248" width="88" height="20" fill="#f7f8fa"/><text x="276.0" y="262" class="label" text-anchor="middle">原辅料已齐</text></g>
+<g data-label="true"><rect x="328" y="164" width="48" height="20" fill="#f7f8fa"/><text x="352.0" y="178" class="label" text-anchor="middle">缺料</text></g>
+<g data-label="true"><rect x="696" y="828" width="72" height="20" fill="#f7f8fa"/><text x="732.0" y="842" class="label" text-anchor="middle">需装配</text></g>
+<g data-label="true"><rect x="952" y="924" width="96" height="20" fill="#f7f8fa"/><text x="1000.0" y="938" class="label" text-anchor="middle">无需装配</text></g>
+<g data-node="order" data-kind="step" data-step="01"><rect x="24" y="80" width="128" height="36" rx="4" class="node"/><text x="88" y="103" class="name" text-anchor="middle">接单并核查库存</text></g>
+<g data-node="demand" data-kind="step" data-step="02"><rect x="180" y="140" width="128" height="36" rx="4" class="node"/><text x="244" y="163" class="name" text-anchor="middle">查料并提到料要求</text></g>
+<g data-node="purchase" data-kind="step" data-step="03"><rect x="336" y="208" width="128" height="36" rx="4" class="node"/><text x="400" y="231" class="name" text-anchor="middle">缺料采购、收料</text></g>
+<g data-node="incoming" data-kind="step" data-step="04"><rect x="648" y="268" width="128" height="36" rx="4" class="node"/><text x="712" y="291" class="name" text-anchor="middle">来料抽检</text></g>
+<g data-node="stock" data-kind="step" data-step="05"><rect x="336" y="328" width="128" height="36" rx="4" class="node"/><text x="400" y="351" class="name" text-anchor="middle">合格料采购入库</text></g>
+<g data-node="plan" data-kind="step" data-step="06"><rect x="180" y="388" width="128" height="36" rx="4" class="node"/><text x="244" y="411" class="name" text-anchor="middle">人机料法确认排产</text></g>
+<g data-node="issue" data-kind="step" data-step="07"><rect x="336" y="448" width="128" height="36" rx="4" class="node"/><text x="400" y="471" class="name" text-anchor="middle">按单发料</text></g>
+<g data-node="receive-material" data-kind="step" data-step="08"><rect x="492" y="448" width="128" height="36" rx="4" class="node"/><text x="556" y="471" class="name" text-anchor="middle">同步领料</text></g>
+<g data-node="drying" data-kind="step" data-step="09"><rect x="492" y="508" width="128" height="36" rx="4" class="node"/><text x="556" y="531" class="name" text-anchor="middle">烘料</text></g>
+<g data-node="setup" data-kind="step" data-step="10"><rect x="492" y="568" width="128" height="36" rx="4" class="node"/><text x="556" y="591" class="name" text-anchor="middle">调机、首件送检</text></g>
+<g data-node="first" data-kind="step" data-step="11"><rect x="648" y="628" width="128" height="36" rx="4" class="node"/><text x="712" y="651" class="name" text-anchor="middle">首件检验</text></g>
+<g data-node="injection" data-kind="step" data-step="12"><rect x="492" y="688" width="128" height="36" rx="4" class="node"/><text x="556" y="711" class="name" text-anchor="middle">注塑开工与生产</text></g>
+<g data-node="patrol" data-kind="step" data-step="13"><rect x="648" y="748" width="128" height="36" rx="4" class="node"/><text x="712" y="771" class="name" text-anchor="middle">生产过程巡检</text></g>
+<g data-node="inbound" data-kind="step" data-step="14"><rect x="804" y="808" width="128" height="36" rx="4" class="node focal"/><text x="868" y="831" class="name" text-anchor="middle">核对实物并入库</text></g>
+<g data-node="assembly" data-kind="step" data-step="15"><rect x="492" y="868" width="128" height="36" rx="4" class="node"/><text x="556" y="891" class="name" text-anchor="middle">按需装配</text></g>
+<g data-node="assembly-check" data-kind="step" data-step="16"><rect x="648" y="928" width="128" height="36" rx="4" class="node"/><text x="712" y="951" class="name" text-anchor="middle">装配全检</text></g>
+<g data-node="assembly-in" data-kind="step" data-step="17"><rect x="804" y="988" width="128" height="36" rx="4" class="node"/><text x="868" y="1011" class="name" text-anchor="middle">装配成品入库</text></g>
+<g data-node="schedule" data-kind="step" data-step="18"><rect x="24" y="1064" width="128" height="36" rx="4" class="node"/><text x="88" y="1087" class="name" text-anchor="middle">下发发货排程</text></g>
+<g data-node="prepare" data-kind="step" data-step="19"><rect x="804" y="1124" width="128" height="36" rx="4" class="node"/><text x="868" y="1147" class="name" text-anchor="middle">按排程备货</text></g>
+<g data-node="out-check" data-kind="step" data-step="20"><rect x="648" y="1184" width="128" height="36" rx="4" class="node"/><text x="712" y="1207" class="name" text-anchor="middle">出货检</text></g>
+<g data-node="ship" data-kind="step" data-step="21"><rect x="804" y="1244" width="128" height="36" rx="4" class="node"/><text x="868" y="1267" class="name" text-anchor="middle">出库并安排运输</text></g>
+<g data-node="reconcile" data-kind="step" data-step="22"><rect x="24" y="1304" width="128" height="36" rx="4" class="node"/><text x="88" y="1327" class="name" text-anchor="middle">对账后推应收</text></g>
+<g data-node="invoice" data-kind="step" data-step="23"><rect x="960" y="1364" width="128" height="36" rx="4" class="node"/><text x="1024" y="1387" class="name" text-anchor="middle">开具发票</text></g>
+<line x1="16" y1="1436" x2="1096" y2="1436" class="rule"/>
+<line x1="24" y1="1468" x2="72" y2="1468" class="edge" marker-end="url(#yabo-mainline-arrow)"/>
+<text x="84" y="1472" class="legend">业务交接主线 · 同行领发料为同步交接</text>
+<line x1="484" y1="1468" x2="532" y2="1468" class="edge main-conditional" marker-end="url(#yabo-mainline-arrow)"/>
+<text x="544" y="1472" class="legend">条件分支：现货直发／原辅料已齐／无需装配</text>
+</svg></div>
+<div class="mainline-notes"><p><strong>生产与检验：</strong>领料和按单发料是同步交接；生产部门烘料后再调机送检。注塑巡检合格的批次可先入库，整单结束再末检；MES 产量不自动同步 ERP，仓库依流转单核实入库。</p><p><strong>装配与交付：</strong>装配员工产量、计件数据由仓库登记；签收回单并不完整，应收后通知财务及开票后的收款仍待核实。</p></div>
+</section>
+<section id="overview">
+<div class="section-heading"><span class="section-no">01</span><div><h2>业务总览</h2><p class="caption">从三种业务入口看全局，再沿订单履行主线往下看。</p></div></div>
+<div class="reading-layout"><div class="diagram-container" tabindex="0" aria-label="业务总览，窄屏可横向滚动"><svg viewBox="0 0 640 580" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="yabo-overview-title yabo-overview-desc">
+<title id="yabo-overview-title">雅博业务总览</title>
+<desc id="yabo-overview-desc">新产品开模、外部模具转入与已有模具订单衔接常规订单履行，再进入交付与对账开票。</desc>
+<defs>
+<marker id="yabo-overview-arrow" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#52606d"/></marker>
+<marker id="yabo-overview-accent" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0b5ed7"/></marker>
+<marker id="yabo-overview-link" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0f62d6"/></marker>
+</defs>
+<rect width="640" height="580" fill="#f7f8fa"/>
+<line x1="120" y1="112" x2="120" y2="156" data-edge="true" data-from="new" data-to="develop" data-route="120,112;120,156" class="edge" marker-end="url(#yabo-overview-arrow)"/>
+<line x1="320" y1="112" x2="320" y2="156" data-edge="true" data-from="transfer" data-to="validate" data-route="320,112;320,156" class="edge" marker-end="url(#yabo-overview-arrow)"/>
+<path d="M 120 236 L 120 316 Q 120 324 128 324 L 240 324" data-edge="true" data-from="develop" data-to="fulfil" data-route="120,236;120,324;240,324" class="edge" marker-end="url(#yabo-overview-arrow)"/>
+<line x1="320" y1="236" x2="320" y2="280" data-edge="true" data-from="validate" data-to="fulfil" data-route="320,236;320,280" class="edge" marker-end="url(#yabo-overview-arrow)"/>
+<path d="M 520 112 L 520 336 Q 520 344 512 344 L 400 344" data-edge="true" data-from="repeat" data-to="fulfil" data-route="520,112;520,344;400,344" class="edge" marker-end="url(#yabo-overview-arrow)"/>
+<line x1="320" y1="368" x2="320" y2="412" data-edge="true" data-from="fulfil" data-to="deliver" data-route="320,368;320,412" class="edge" marker-end="url(#yabo-overview-arrow)"/>
+<g data-node="new" data-kind="terminal"><rect x="40" y="32" width="160" height="80" rx="20" class="terminal"/><text x="120.0" y="68.0" class="name" text-anchor="middle">新产品需求</text><text x="120.0" y="91.0" class="sub" text-anchor="middle">没有现成模具</text></g>
+<g data-node="transfer" data-kind="terminal"><rect x="240" y="32" width="160" height="80" rx="20" class="terminal"/><text x="320.0" y="68.0" class="name" text-anchor="middle">外部模具转入</text><text x="320.0" y="91.0" class="sub" text-anchor="middle">客户／其他厂家已有模具</text></g>
+<g data-node="repeat" data-kind="terminal"><rect x="440" y="32" width="160" height="80" rx="20" class="terminal"/><text x="520.0" y="68.0" class="name" text-anchor="middle">已有模具订单</text><text x="520.0" y="91.0" class="sub" text-anchor="middle">现有产品继续供货</text></g>
+<g data-node="develop" data-kind="step"><rect x="40" y="156" width="160" height="80" rx="4" class="node"/><text x="120.0" y="192.0" class="name" text-anchor="middle">开模、试模与送样</text><text x="120.0" y="215.0" class="sub" text-anchor="middle">客户认可后进入小批</text></g>
+<g data-node="validate" data-kind="step"><rect x="240" y="156" width="160" height="80" rx="4" class="node"/><text x="320.0" y="192.0" class="name" text-anchor="middle">试样、小批验证</text><text x="320.0" y="215.0" class="sub" text-anchor="middle">可省去重新设计制造</text></g>
+<g data-node="fulfil" data-kind="step"><rect x="240" y="280" width="160" height="88" rx="4" class="node focal"/><text x="320.0" y="301" class="role" text-anchor="middle">销售／PMC／生产</text><text x="320.0" y="325" class="name" text-anchor="middle">常规订单履行</text><text x="320.0" y="348" class="sub" text-anchor="middle">库存发货或组织生产</text></g>
+<g data-node="deliver" data-kind="step"><rect x="240" y="412" width="160" height="80" rx="4" class="node"/><text x="320.0" y="448.0" class="name" text-anchor="middle">发货、对账与开票</text><text x="320.0" y="471.0" class="sub" text-anchor="middle">内勤／仓库／质量／财务</text></g>
+<line x1="24" y1="528" x2="616" y2="528" class="rule"/>
+<text x="320" y="556" class="legend" text-anchor="middle">箭头：业务顺序　 方框：办理环节　 圆角：入口／衔接</text>
+</svg></div><aside><h3>先分清三件事</h3><dl><div><dt>新产品开模</dt><dd>先完成模具开发及送样，客户认可后下达小批订单。</dd></div><div><dt>外部模具转入</dt><dd>已有模具转来雅博生产，衔接试样、小批及量产。</dd></div><div><dt>已有模具订单</dt><dd>先查成品库存；需要生产时，进入备料、排产和生产。</dd></div></dl><p class="callout">小批生产与量产共用生产订单流程；装配按产品需要安排。</p></aside></div>
+</section>
+<section id="order"><span id="receiving" class="anchor-alias" aria-hidden="true"></span>
+<div class="section-heading"><span class="section-no">02</span><div><h2>接单、备料与排产</h2><p class="caption">先判断是否需要生产。库存、在制订单和历史发货共同影响生产数量。</p></div></div>
+<div class="reading-layout"><div class="diagram-container" tabindex="0" aria-label="接单、备料与排产，窄屏可横向滚动"><svg viewBox="0 0 640 588" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="yabo-order-title yabo-order-desc">
+<title id="yabo-order-title">接单到齐料排产</title>
+<desc id="yabo-order-desc">销售内勤接单查库存，库存足够进入发货，否则创建生产订单，由 PMC 和采购落实物料，PMC 确认人机料法齐备后排产。</desc>
+<defs>
+<marker id="yabo-order-arrow" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#52606d"/></marker>
+<marker id="yabo-order-accent" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0b5ed7"/></marker>
+<marker id="yabo-order-link" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0f62d6"/></marker>
+</defs>
+<rect width="640" height="588" fill="#f7f8fa"/>
+<line x1="160" y1="112" x2="160" y2="152" data-edge="true" data-from="receive" data-to="stock" data-route="160,112;160,152" class="edge" marker-end="url(#yabo-order-arrow)"/>
+<line x1="256" y1="200" x2="384" y2="200" data-edge="true" data-from="stock" data-to="ship" data-route="256,200;384,200" class="edge" marker-end="url(#yabo-order-arrow)"/>
+<line x1="160" y1="248" x2="160" y2="288" data-edge="true" data-from="stock" data-to="order" data-route="160,248;160,288" class="edge" marker-end="url(#yabo-order-arrow)"/>
+<line x1="256" y1="332" x2="384" y2="332" data-edge="true" data-from="order" data-to="materials" data-route="256,332;384,332" class="edge" marker-end="url(#yabo-order-arrow)"/>
+<line x1="480" y1="376" x2="480" y2="424" data-edge="true" data-from="materials" data-to="plan" data-route="480,376;480,424" class="edge" marker-end="url(#yabo-order-arrow)"/>
+<g data-label="true"><rect x="296" y="172" width="48" height="20" fill="#f7f8fa"/><text x="320.0" y="186" class="label" text-anchor="middle">足够</text></g>
+<g data-label="true"><rect x="168" y="256" width="64" height="20" fill="#f7f8fa"/><text x="200.0" y="270" class="label" text-anchor="middle">不足</text></g>
+<g data-node="receive" data-kind="step"><rect x="64" y="32" width="192" height="80" rx="4" class="node"/><text x="160.0" y="53" class="role" text-anchor="middle">销售内勤</text><text x="160.0" y="77" class="name" text-anchor="middle">接单并核对需求</text><text x="160.0" y="100" class="sub" text-anchor="middle">邮件／客户网站</text></g>
+<g data-node="stock" data-kind="decision"><polygon points="160.0,152 256,200.0 160.0,248 64,200.0" class="decision"/><text x="160.0" y="200.0" class="name" text-anchor="middle">成品库存够用？</text><text x="160.0" y="224.0" class="role" text-anchor="middle">销售内勤</text></g>
+<g data-node="ship" data-kind="terminal"><rect x="384" y="160" width="192" height="80" rx="20" class="terminal"/><text x="480.0" y="196.0" class="name" text-anchor="middle">转入发货环节</text><text x="480.0" y="219.0" class="sub" text-anchor="middle">见第 05 节</text></g>
+<g data-node="order" data-kind="step"><rect x="64" y="288" width="192" height="88" rx="4" class="node"/><text x="160.0" y="309" class="role" text-anchor="middle">销售内勤</text><text x="160.0" y="333" class="name" text-anchor="middle">创建生产订单</text><text x="160.0" y="356" class="sub" text-anchor="middle">ERP · 注塑／装配类型</text></g>
+<g data-node="materials" data-kind="step"><rect x="384" y="288" width="192" height="88" rx="4" class="node"/><text x="480.0" y="309" class="role" text-anchor="middle">PMC／采购</text><text x="480.0" y="333" class="name" text-anchor="middle">核查用料、落实到料</text><text x="480.0" y="356" class="sub" text-anchor="middle">ERP 查料 · 缺料采购</text></g>
+<g data-node="plan" data-kind="step"><rect x="384" y="424" width="192" height="88" rx="4" class="node focal"/><text x="480.0" y="445" class="role" text-anchor="middle">PMC</text><text x="480.0" y="469" class="name" text-anchor="middle">人机料法确认排产</text><text x="480.0" y="492" class="sub" text-anchor="middle">注塑：纸单／MES 上传</text></g>
+<line x1="24" y1="536" x2="616" y2="536" class="rule"/>
+<text x="320" y="564" class="legend" text-anchor="middle">箭头：业务顺序　 方框：办理环节　 菱形：判断　 圆角：入口／衔接</text>
+</svg></div><aside><h3>物料与排产条件的实际分工</h3><dl><div><dt>采购</dt><dd>在 ERP 查看用料需求，库存不足时人工创建采购订单。</dd></div><div><dt>采购仓库组＋质量运营部</dt><dd>仓库收料并报检，质量抽检；合格盖章后做 ERP 采购入库。</dd></div><div><dt>不合格来料</dt><dd>由采购退回，供应商重新发料，再走收料检验。</dd></div><div><dt>PMC</dt><dd>提出到料时间要求并主动查 ERP 跟踪物料；排产前确认人员、机台空闲、模具可上机、原辅料和工艺文件齐备。</dd></div></dl><p class="callout">注塑计划纸单分别交技术员、领班、加料员、架模员；计划另批量上传 MES。</p></aside></div>
+<p class="note">销售订单的创建时点、采购单发送及供应商确认交期方式、装配计划下达方式仍待核实。</p></section>
+<section id="injection"><span id="production-inbound" class="anchor-alias" aria-hidden="true"></span><span id="materials" class="anchor-alias" aria-hidden="true"></span>
+<div class="section-heading"><span class="section-no">03</span><div><h2>注塑生产与分批入库</h2><p class="caption">领发料同步交接后，由生产部门烘料，再调机并送首件检验；巡检合格的批次可分批入库。</p></div></div>
+<div class="reading-layout"><div class="diagram-container" tabindex="0" aria-label="注塑生产与分批入库，窄屏可横向滚动"><svg viewBox="0 0 640 704" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="yabo-injection-title yabo-injection-desc">
+<title id="yabo-injection-title">注塑生产与分批入库</title>
+<desc id="yabo-injection-desc">领发料同步交接，由生产部门烘料后调机送检；首件合格后生产，巡检合格的批次凭流转单核实入库。</desc>
+<defs>
+<marker id="yabo-injection-arrow" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#52606d"/></marker>
+<marker id="yabo-injection-accent" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0b5ed7"/></marker>
+<marker id="yabo-injection-link" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0f62d6"/></marker>
+</defs>
+<rect width="640" height="704" fill="#f7f8fa"/>
+<line x1="200" y1="84" x2="240" y2="84" data-edge="true" data-from="handoff" data-to="drying" data-route="200,84;240,84" class="edge" marker-end="url(#yabo-injection-arrow)"/>
+<line x1="400" y1="84" x2="440" y2="84" data-edge="true" data-from="drying" data-to="setup" data-route="400,84;440,84" class="edge" marker-end="url(#yabo-injection-arrow)"/>
+<line x1="520" y1="128" x2="520" y2="192" data-edge="true" data-from="setup" data-to="first" data-route="520,128;520,192" class="edge" marker-end="url(#yabo-injection-arrow)"/>
+<line x1="440" y1="244" x2="400" y2="244" data-edge="true" data-from="first" data-to="produce" data-route="440,244;400,244" class="edge" marker-end="url(#yabo-injection-arrow)"/>
+<line x1="520" y1="296" x2="520" y2="360" data-edge="true" data-from="first" data-to="feedback" data-route="520,296;520,360" class="edge" marker-end="url(#yabo-injection-arrow)"/>
+<line x1="320" y1="288" x2="320" y2="360" data-edge="true" data-from="produce" data-to="patrol" data-route="320,288;320,360" class="edge" marker-end="url(#yabo-injection-arrow)"/>
+<path d="M 320 448 L 320 480 Q 320 488 312 488 L 128 488 Q 120 488 120 496 L 120 520" data-edge="true" data-from="patrol" data-to="paper" data-route="320,448;320,488;120,488;120,520" class="edge" marker-end="url(#yabo-injection-arrow)"/>
+<line x1="200" y1="564" x2="240" y2="564" data-edge="true" data-from="paper" data-to="inbound" data-route="200,564;240,564" class="edge" marker-end="url(#yabo-injection-arrow)"/>
+<g data-label="true"><rect x="400" y="216" width="40" height="20" fill="#f7f8fa"/><text x="420.0" y="230" class="label" text-anchor="middle">合格</text></g>
+<g data-label="true"><rect x="528" y="312" width="72" height="20" fill="#f7f8fa"/><text x="564.0" y="326" class="label" text-anchor="middle">不合格</text></g>
+<g data-label="true"><rect x="180" y="460" width="96" height="20" fill="#f7f8fa"/><text x="228.0" y="474" class="label" text-anchor="middle">合格批次</text></g>
+<g data-node="handoff" data-kind="step"><rect x="40" y="40" width="160" height="88" rx="4" class="node"/><text x="120.0" y="61" class="role" text-anchor="middle">仓库／塑件成型部</text><text x="120.0" y="85" class="name" text-anchor="middle">同步领料与发料</text><text x="120.0" y="108" class="sub" text-anchor="middle">同一次物料交接</text></g>
+<g data-node="drying" data-kind="step"><rect x="240" y="40" width="160" height="88" rx="4" class="node"/><text x="320.0" y="61" class="role" text-anchor="middle">生产部门</text><text x="320.0" y="85" class="name" text-anchor="middle">烘料</text><text x="320.0" y="108" class="sub" text-anchor="middle">烘干后进入调机</text></g>
+<g data-node="setup" data-kind="step"><rect x="440" y="40" width="160" height="88" rx="4" class="node"/><text x="520.0" y="61" class="role" text-anchor="middle">塑件成型部</text><text x="520.0" y="85" class="name" text-anchor="middle">调机、首件送检</text><text x="520.0" y="108" class="sub" text-anchor="middle">技术员按工艺卡调参</text></g>
+<g data-node="first" data-kind="decision"><polygon points="520.0,192 600,244.0 520.0,296 440,244.0" class="decision"/><text x="520.0" y="244.0" class="name" text-anchor="middle">首件合格？</text><text x="520.0" y="268.0" class="role" text-anchor="middle">质量运营部</text></g>
+<g data-node="produce" data-kind="step"><rect x="240" y="200" width="160" height="88" rx="4" class="node"/><text x="320.0" y="221" class="role" text-anchor="middle">塑件成型部</text><text x="320.0" y="245" class="name" text-anchor="middle">开工并持续生产</text><text x="320.0" y="268" class="sub" text-anchor="middle">MES 开工／自动采产量</text></g>
+<g data-node="feedback" data-kind="step"><rect x="440" y="360" width="160" height="80" rx="4" class="node"/><text x="520.0" y="396.0" class="name" text-anchor="middle">群内反馈不合格</text><text x="520.0" y="419.0" class="sub" text-anchor="middle">后续调试复验细节待核</text></g>
+<g data-node="patrol" data-kind="step"><rect x="240" y="360" width="160" height="88" rx="4" class="node"/><text x="320.0" y="381" class="role" text-anchor="middle">质量运营部</text><text x="320.0" y="405" class="name" text-anchor="middle">生产过程巡检</text><text x="320.0" y="428" class="sub" text-anchor="middle">巡检记录在 MES</text></g>
+<g data-node="paper" data-kind="step"><rect x="40" y="520" width="160" height="88" rx="4" class="node"/><text x="120.0" y="541" class="role" text-anchor="middle">注塑现场</text><text x="120.0" y="565" class="name" text-anchor="middle">合格批次开流转单</text><text x="120.0" y="588" class="sub" text-anchor="middle">纸质生产流转单</text></g>
+<g data-node="inbound" data-kind="step"><rect x="240" y="520" width="160" height="88" rx="4" class="node focal"/><text x="320.0" y="541" class="role" text-anchor="middle">仓储物流部</text><text x="320.0" y="565" class="name" text-anchor="middle">核对实物并入库</text><text x="320.0" y="588" class="sub" text-anchor="middle">人工登记 ERP 生产入库</text></g>
+<line x1="24" y1="652" x2="616" y2="652" class="rule"/>
+<text x="320" y="680" class="legend" text-anchor="middle">箭头：业务顺序　 方框：办理环节　 菱形：判断</text>
+</svg></div><aside><h3>领料与质量记录</h3><dl><div><dt>原材料</dt><dd>PMC 在钉钉文档开需求，领料与按单发料同步交接；仓库填实际批号、数量并在 ERP 出库，群内通知、无签收确认。</dd></div><div><dt>其他物料</dt><dd>五金配件用纸单；纸箱等包材按现场方式直接进出给生产。</dd></div><div><dt>烘料</dt><dd>由生产部门执行，位于调机送检之前；记录方式及具体操作岗位尚未确认。</dd></div><div><dt>原料约束</dt><dd>回料比例为零只发正料。实际发料可能按整包或余料数量，与需求量不同。</dd></div><div><dt>整单结束</dt><dd>再做末检；末检不作为前面每批入库的共同前置条件。</dd></div></dl><p class="callout">注塑可以分批入库。MES 采集产量不自动同步 ERP，仓库依流转单核实入账。</p></aside></div>
+<p class="note">MES 中完工由人工点击；系统正式名称及具体转单操作待核实。仓库不直接用 MES 产量代替实物核对。</p></section>
+<section id="assembly">
+<div class="section-heading"><span class="section-no">04</span><div><h2>按需装配与入库</h2><p class="caption">装配订单和注塑订单都称生产订单，ERP 中的类型不同。</p></div></div>
+<div class="reading-layout"><div class="diagram-container" tabindex="0" aria-label="按需装配与入库，窄屏可横向滚动"><svg viewBox="0 0 640 548" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="yabo-assembly-title yabo-assembly-desc">
+<title id="yabo-assembly-title">装配生产与入库</title>
+<desc id="yabo-assembly-desc">销售内勤创建装配类型生产订单，PMC 排产，装配自开纸单领半成品，完成生产与全检后用流转单交仓并登记 ERP 入库。</desc>
+<defs>
+<marker id="yabo-assembly-arrow" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#52606d"/></marker>
+<marker id="yabo-assembly-accent" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0b5ed7"/></marker>
+<marker id="yabo-assembly-link" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0f62d6"/></marker>
+</defs>
+<rect width="640" height="548" fill="#f7f8fa"/>
+<line x1="280" y1="84" x2="360" y2="84" data-edge="true" data-from="order" data-to="request" data-route="280,84;360,84" class="edge" marker-end="url(#yabo-assembly-arrow)"/>
+<line x1="480" y1="128" x2="480" y2="200" data-edge="true" data-from="request" data-to="issue" data-route="480,128;480,200" class="edge" marker-end="url(#yabo-assembly-arrow)"/>
+<line x1="360" y1="244" x2="280" y2="244" data-edge="true" data-from="issue" data-to="assemble" data-route="360,244;280,244" class="edge" marker-end="url(#yabo-assembly-arrow)"/>
+<line x1="160" y1="288" x2="160" y2="360" data-edge="true" data-from="assemble" data-to="inspect" data-route="160,288;160,360" class="edge" marker-end="url(#yabo-assembly-arrow)"/>
+<line x1="280" y1="404" x2="360" y2="404" data-edge="true" data-from="inspect" data-to="inbound" data-route="280,404;360,404" class="edge" marker-end="url(#yabo-assembly-arrow)"/>
+<g data-node="order" data-kind="step"><rect x="40" y="40" width="240" height="88" rx="4" class="node"/><text x="160.0" y="61" class="role" text-anchor="middle">销售内勤／PMC</text><text x="160.0" y="85" class="name" text-anchor="middle">装配生产订单与排产</text><text x="160.0" y="108" class="sub" text-anchor="middle">ERP · 装配类型</text></g>
+<g data-node="request" data-kind="step"><rect x="360" y="40" width="240" height="88" rx="4" class="node"/><text x="480.0" y="61" class="role" text-anchor="middle">装配车间</text><text x="480.0" y="85" class="name" text-anchor="middle">装配自行开领料单</text><text x="480.0" y="108" class="sub" text-anchor="middle">纸质生产领料单</text></g>
+<g data-node="issue" data-kind="step"><rect x="360" y="200" width="240" height="88" rx="4" class="node"/><text x="480.0" y="221" class="role" text-anchor="middle">仓储物流部</text><text x="480.0" y="245" class="name" text-anchor="middle">发出半成品</text><text x="480.0" y="268" class="sub" text-anchor="middle">ERP 领料出库</text></g>
+<g data-node="assemble" data-kind="step"><rect x="40" y="200" width="240" height="88" rx="4" class="node"/><text x="160.0" y="221" class="role" text-anchor="middle">装配车间</text><text x="160.0" y="245" class="name" text-anchor="middle">装配生产</text><text x="160.0" y="268" class="sub" text-anchor="middle">无 MES 过程记录</text></g>
+<g data-node="inspect" data-kind="step"><rect x="40" y="360" width="240" height="88" rx="4" class="node"/><text x="160.0" y="381" class="role" text-anchor="middle">质量运营部</text><text x="160.0" y="405" class="name" text-anchor="middle">装配全检</text><text x="160.0" y="428" class="sub" text-anchor="middle">纸单／本地电脑记录</text></g>
+<g data-node="inbound" data-kind="step"><rect x="360" y="360" width="240" height="88" rx="4" class="node focal"/><text x="480.0" y="381" class="role" text-anchor="middle">装配现场 → 仓库</text><text x="480.0" y="405" class="name" text-anchor="middle">流转单交仓、核实入库</text><text x="480.0" y="428" class="sub" text-anchor="middle">ERP · 仓库登记产量与计件</text></g>
+<line x1="24" y1="496" x2="616" y2="496" class="rule"/>
+<text x="320" y="524" class="legend" text-anchor="middle">箭头：业务顺序　 方框：办理环节</text>
+</svg></div><aside><h3>装配与注塑的区别</h3><dl><div><dt>没有 MES 过程记录</dt><dd>装配每天完成数量主要通过生产入库体现。</dd></div><div><dt>合格品交仓</dt><dd>现场开生产流转单，随合格产品交仓库；仓库核实后做 ERP 入库。</dd></div><div><dt>可以次日入库</dt><dd>装配晚于仓库下班时，完成批次可在次日早上入库。</dd></div><div><dt>员工产量与计件</dt><dd>由仓库登记；最初采集依据和计件单价维护责任仍待核实。</dd></div></dl><p class="callout">装配检验提到纸单与本地电脑，两者怎样衔接尚未确认；ERP 没有检验记录。</p></aside></div>
+</section>
+<section id="shipment">
+<div class="section-heading"><span class="section-no">05</span><div><h2>发货、对账与开票</h2><p class="caption">交付环节由内勤、仓库和质量协作，对账由销售内勤负责，开票由财务负责。</p></div></div>
+<div class="reading-layout"><div class="diagram-container" tabindex="0" aria-label="发货、对账与开票，窄屏可横向滚动"><svg viewBox="0 0 640 548" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="yabo-shipment-title yabo-shipment-desc">
+<title id="yabo-shipment-title">发货到对账开票</title>
+<desc id="yabo-shipment-desc">销售内勤在微信群下发排程，仓库备货、质量出货检后出库运输，内勤对账推应收，再由财务开票。</desc>
+<defs>
+<marker id="yabo-shipment-arrow" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#52606d"/></marker>
+<marker id="yabo-shipment-accent" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0b5ed7"/></marker>
+<marker id="yabo-shipment-link" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0f62d6"/></marker>
+</defs>
+<rect width="640" height="548" fill="#f7f8fa"/>
+<line x1="280" y1="84" x2="360" y2="84" data-edge="true" data-from="schedule" data-to="prepare" data-route="280,84;360,84" class="edge" marker-end="url(#yabo-shipment-arrow)"/>
+<line x1="480" y1="128" x2="480" y2="200" data-edge="true" data-from="prepare" data-to="inspect" data-route="480,128;480,200" class="edge" marker-end="url(#yabo-shipment-arrow)"/>
+<line x1="360" y1="244" x2="280" y2="244" data-edge="true" data-from="inspect" data-to="ship" data-route="360,244;280,244" class="edge" marker-end="url(#yabo-shipment-arrow)"/>
+<line x1="160" y1="288" x2="160" y2="360" data-edge="true" data-from="ship" data-to="reconcile" data-route="160,288;160,360" class="edge" marker-end="url(#yabo-shipment-arrow)"/>
+<line x1="280" y1="404" x2="360" y2="404" data-edge="true" data-from="reconcile" data-to="invoice" data-route="280,404;360,404" class="edge" marker-end="url(#yabo-shipment-arrow)"/>
+<g data-node="schedule" data-kind="step"><rect x="40" y="40" width="240" height="88" rx="4" class="node"/><text x="160.0" y="61" class="role" text-anchor="middle">销售内勤</text><text x="160.0" y="85" class="name" text-anchor="middle">下发客户发货排程</text><text x="160.0" y="108" class="sub" text-anchor="middle">微信群 · 各客户格式不同</text></g>
+<g data-node="prepare" data-kind="step"><rect x="360" y="40" width="240" height="88" rx="4" class="node"/><text x="480.0" y="61" class="role" text-anchor="middle">仓储物流部</text><text x="480.0" y="85" class="name" text-anchor="middle">按排程备货</text><text x="480.0" y="108" class="sub" text-anchor="middle">实物与发货要求</text></g>
+<g data-node="inspect" data-kind="step"><rect x="360" y="200" width="240" height="88" rx="4" class="node"/><text x="480.0" y="221" class="role" text-anchor="middle">质量运营部</text><text x="480.0" y="245" class="name" text-anchor="middle">出货检</text><text x="480.0" y="268" class="sub" text-anchor="middle">检验后安排发货</text></g>
+<g data-node="ship" data-kind="step"><rect x="40" y="200" width="240" height="88" rx="4" class="node"/><text x="160.0" y="221" class="role" text-anchor="middle">仓储物流部</text><text x="160.0" y="245" class="name" text-anchor="middle">出库、随货送货单与运输</text><text x="160.0" y="268" class="sub" text-anchor="middle">ERP 销售出库 · 货拉拉／快递</text></g>
+<g data-node="reconcile" data-kind="step"><rect x="40" y="360" width="240" height="88" rx="4" class="node focal"/><text x="160.0" y="381" class="role" text-anchor="middle">销售内勤</text><text x="160.0" y="405" class="name" text-anchor="middle">线下对账后推应收</text><text x="160.0" y="428" class="sub" text-anchor="middle">客户入库记录 ↔ ERP 出货记录</text></g>
+<g data-node="invoice" data-kind="step"><rect x="360" y="360" width="240" height="88" rx="4" class="node"/><text x="480.0" y="381" class="role" text-anchor="middle">财务部</text><text x="480.0" y="405" class="name" text-anchor="middle">开具发票</text><text x="480.0" y="428" class="sub" text-anchor="middle">应收交接方式待核实</text></g>
+<line x1="24" y1="496" x2="616" y2="496" class="rule"/>
+<text x="320" y="524" class="legend" text-anchor="middle">箭头：业务顺序　 方框：办理环节</text>
+</svg></div><aside><h3>交付后的实际情况</h3><dl><div><dt>签收回单不完整</dt><dd>部分纸质回单由司机带回仓库；很多发货没有回单，快递签收基本无人主动查询。</dd></div><div><dt>对账资料</dt><dd>有系统客户从客户网站查看／导出入库记录；无系统客户提供记录，内勤线下核对数量和单价。</dd></div><div><dt>发现未收货</dt><dd>客户通常联系销售内勤或销售经理，也可能在月底对账时发现差异。</dd></div><div><dt>开票之后</dt><dd>收款、核销等后续流程留待财务访谈。</dd></div></dl></aside></div>
+<p class="note">图中“发货→对账”表示后续业务关系，不代表已建立逐单签收确认。</p></section>
+<section id="mold"><span id="transfer" class="anchor-alias" aria-hidden="true"></span>
+<div class="section-heading"><span class="section-no">06</span><div><h2>模具开发与外部模具转入</h2><p class="caption">模具技术中心统筹开发，项目设计部负责模具设计和出图。先看从上到下的跨部门泳道主线，再看需求设计、制造试模两段细节。</p></div></div>
+<h3 class="mold-part" id="mold-swimlane">6.1 模具开发跨部门泳道 · 从上到下阅读</h3>
+<p class="caption">按参与部门及审批角色分列，沿箭头向下看开发交接；每个框只保留一行粗体环节名称。</p>
+<div class="diagram-container mainline-container" tabindex="0" aria-label="模具开发跨部门泳道主线，从上到下阅读，窄屏可横向滚动"><svg class="mold-swimlane-svg" viewBox="0 0 1112 1184" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="yabo-mold-swimlane-title yabo-mold-swimlane-desc">
+<title id="yabo-mold-swimlane-title">模具开发跨部门泳道主线，从上到下阅读</title>
+<desc id="yabo-mold-swimlane-desc">营销传递需求，模具技术中心统筹分析与项目，项目设计部设计出图，经理和总工审核批准后制造，PMC 排单、工艺部门试模、检测部检验，合格样品送客户确认并衔接小批订单。</desc>
+<defs>
+<marker id="yabo-mold-swimlane-arrow" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#52606d"/></marker>
+<marker id="yabo-mold-swimlane-accent" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0b5ed7"/></marker>
+<marker id="yabo-mold-swimlane-link" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0f62d6"/></marker>
+</defs>
+<rect width="1112" height="1184" fill="#f7f8fa"/>
+<g data-lane="0" data-label="营销／客户"><rect x="16" y="56" width="144" height="1040" rx="6" class="main-lane"/><text x="88" y="32" class="main-lane-name" text-anchor="middle">营销／客户</text></g>
+<g data-lane="1" data-label="模具技术中心"><rect x="172" y="56" width="144" height="1040" rx="6" class="main-lane"/><text x="244" y="32" class="main-lane-name" text-anchor="middle">模具技术中心</text></g>
+<g data-lane="2" data-label="项目设计部"><rect x="328" y="56" width="144" height="1040" rx="6" class="main-lane"/><text x="400" y="32" class="main-lane-name" text-anchor="middle">项目设计部</text></g>
+<g data-lane="3" data-label="项目经理／总工"><rect x="484" y="56" width="144" height="1040" rx="6" class="main-lane"/><text x="556" y="32" class="main-lane-name" text-anchor="middle">项目经理／总工</text></g>
+<g data-lane="4" data-label="模具制造部"><rect x="640" y="56" width="144" height="1040" rx="6" class="main-lane"/><text x="712" y="32" class="main-lane-name" text-anchor="middle">模具制造部</text></g>
+<g data-lane="5" data-label="PMC／工艺部门"><rect x="796" y="56" width="144" height="1040" rx="6" class="main-lane"/><text x="868" y="32" class="main-lane-name" text-anchor="middle">PMC／工艺部门</text></g>
+<g data-lane="6" data-label="检测部"><rect x="952" y="56" width="144" height="1040" rx="6" class="main-lane"/><text x="1024" y="32" class="main-lane-name" text-anchor="middle">检测部</text></g>
+<path d="M 88 116 L 88 123 Q 88 130 95 130 L 237 130 Q 244 130 244 137 L 244 144" data-edge="true" data-from="receive" data-to="quote-review" data-route="88,116;88,130;244,130;244,144" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<line x1="244" y1="180" x2="244" y2="208" data-edge="true" data-from="quote-review" data-to="analysis" data-route="244,180;244,208" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<path d="M 244 244 L 244 251 Q 244 258 237 258 L 95 258 Q 88 258 88 265 L 88 272" data-edge="true" data-from="analysis" data-to="analysis-confirm" data-route="244,244;244,258;88,258;88,272" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<path d="M 88 308 L 88 315 Q 88 322 95 322 L 237 322 Q 244 322 244 329 L 244 336" data-edge="true" data-from="analysis-confirm" data-to="task" data-route="88,308;88,322;244,322;244,336" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<path d="M 244 372 L 244 379 Q 244 386 251 386 L 393 386 Q 400 386 400 393 L 400 400" data-edge="true" data-from="task" data-to="design" data-route="244,372;244,386;400,386;400,400" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<path d="M 400 436 L 400 443 Q 400 450 407 450 L 549 450 Q 556 450 556 457 L 556 464" data-edge="true" data-from="design" data-to="approve" data-route="400,436;400,450;556,450;556,464" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<path d="M 556 500 L 556 507 Q 556 514 563 514 L 705 514 Q 712 514 712 521 L 712 528" data-edge="true" data-from="approve" data-to="manufacture" data-route="556,500;556,514;712,514;712,528" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<path d="M 712 564 L 712 571 Q 712 578 719 578 L 1017 578 Q 1024 578 1024 585 L 1024 592" data-edge="true" data-from="manufacture" data-to="precheck" data-route="712,564;712,578;1024,578;1024,592" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<path d="M 1024 628 L 1024 635 Q 1024 642 1017 642 L 251 642 Q 244 642 244 649 L 244 656" data-edge="true" data-from="precheck" data-to="trial-request" data-route="1024,628;1024,642;244,642;244,656" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<path d="M 244 692 L 244 699 Q 244 706 251 706 L 861 706 Q 868 706 868 713 L 868 720" data-edge="true" data-from="trial-request" data-to="schedule" data-route="244,692;244,706;868,706;868,720" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<line x1="868" y1="756" x2="868" y2="784" data-edge="true" data-from="schedule" data-to="trial" data-route="868,756;868,784" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<path d="M 868 820 L 868 827 Q 868 834 875 834 L 1017 834 Q 1024 834 1024 841 L 1024 848" data-edge="true" data-from="trial" data-to="measure" data-route="868,820;868,834;1024,834;1024,848" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<path d="M 1024 884 L 1024 891 Q 1024 898 1017 898 L 251 898 Q 244 898 244 905 L 244 912" data-edge="true" data-from="measure" data-to="sample" data-route="1024,884;1024,898;244,898;244,912" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<path d="M 244 948 L 244 955 Q 244 962 237 962 L 95 962 Q 88 962 88 969 L 88 976" data-edge="true" data-from="sample" data-to="customer" data-route="244,948;244,962;88,962;88,976" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<line x1="88" y1="1012" x2="88" y2="1040" data-edge="true" data-from="customer" data-to="pilot" data-route="88,1012;88,1040" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<g data-label="true"><rect x="168" y="294" width="56" height="20" fill="#f7f8fa"/><text x="196.0" y="308" class="label" text-anchor="middle">认可</text></g>
+<g data-label="true"><rect x="596" y="870" width="56" height="20" fill="#f7f8fa"/><text x="624.0" y="884" class="label" text-anchor="middle">合格</text></g>
+<g data-node="receive" data-kind="step" data-step="01"><rect x="24" y="80" width="128" height="36" rx="4" class="node"/><text x="88" y="103" class="name" text-anchor="middle">接收需求、传递资料</text></g>
+<g data-node="quote-review" data-kind="step" data-step="02"><rect x="180" y="144" width="128" height="36" rx="4" class="node"/><text x="244" y="167" class="name" text-anchor="middle">报价评审与排期</text></g>
+<g data-node="analysis" data-kind="step" data-step="03"><rect x="180" y="208" width="128" height="36" rx="4" class="node"/><text x="244" y="231" class="name" text-anchor="middle">DFM／模流分析</text></g>
+<g data-node="analysis-confirm" data-kind="step" data-step="04"><rect x="24" y="272" width="128" height="36" rx="4" class="node"/><text x="88" y="295" class="name" text-anchor="middle">客户确认分析报告</text></g>
+<g data-node="task" data-kind="step" data-step="05"><rect x="180" y="336" width="128" height="36" rx="4" class="node"/><text x="244" y="359" class="name" text-anchor="middle">下达任务确认图纸</text></g>
+<g data-node="design" data-kind="step" data-step="06"><rect x="336" y="400" width="128" height="36" rx="4" class="node focal"/><text x="400" y="423" class="name" text-anchor="middle">模具设计与出图</text></g>
+<g data-node="approve" data-kind="step" data-step="07"><rect x="492" y="464" width="128" height="36" rx="4" class="node"/><text x="556" y="487" class="name" text-anchor="middle">经理审核、总工批准</text></g>
+<g data-node="manufacture" data-kind="step" data-step="08"><rect x="648" y="528" width="128" height="36" rx="4" class="node"/><text x="712" y="551" class="name" text-anchor="middle">模具加工、组模</text></g>
+<g data-node="precheck" data-kind="step" data-step="09"><rect x="960" y="592" width="128" height="36" rx="4" class="node"/><text x="1024" y="615" class="name" text-anchor="middle">试模前检查</text></g>
+<g data-node="trial-request" data-kind="step" data-step="10"><rect x="180" y="656" width="128" height="36" rx="4" class="node"/><text x="244" y="679" class="name" text-anchor="middle">下发试模资料</text></g>
+<g data-node="schedule" data-kind="step" data-step="11"><rect x="804" y="720" width="128" height="36" rx="4" class="node"/><text x="868" y="743" class="name" text-anchor="middle">PMC 试模排单</text></g>
+<g data-node="trial" data-kind="step" data-step="12"><rect x="804" y="784" width="128" height="36" rx="4" class="node"/><text x="868" y="807" class="name" text-anchor="middle">试模员 T0 试模</text></g>
+<g data-node="measure" data-kind="step" data-step="13"><rect x="960" y="848" width="128" height="36" rx="4" class="node"/><text x="1024" y="871" class="name" text-anchor="middle">外观及全尺寸检测</text></g>
+<g data-node="sample" data-kind="step" data-step="14"><rect x="180" y="912" width="128" height="36" rx="4" class="node"/><text x="244" y="935" class="name" text-anchor="middle">合格样品资料交业务</text></g>
+<g data-node="customer" data-kind="step" data-step="15"><rect x="24" y="976" width="128" height="36" rx="4" class="node"/><text x="88" y="999" class="name" text-anchor="middle">业务经理送客户确认</text></g>
+<g data-node="pilot" data-kind="step" data-step="16"><rect x="24" y="1040" width="128" height="36" rx="4" class="node"/><text x="88" y="1063" class="name" text-anchor="middle">客户下达小批订单</text></g>
+<line x1="16" y1="1124" x2="1096" y2="1124" class="rule"/>
+<line x1="24" y1="1156" x2="72" y2="1156" class="edge" marker-end="url(#yabo-mold-swimlane-arrow)"/>
+<text x="84" y="1160" class="legend">认可／合格路径主线</text>
+<text x="400" y="1160" class="legend">分析退回、修模复试回路见下方详细流程</text>
+</svg></div>
+<p class="note">模具技术中心统筹，项目设计部负责设计出图，模具制造部参与结构评审；试模前检查由检测部与钳工配合。PMC 和工艺部门在同一协作列内分别排单、试模。总图按客户认可、检测合格路径展开，退回分析及修模复试见下方两张详细图。</p>
+<h3 class="mold-part">6.2 需求分析、客户确认与设计审批</h3>
+<div class="reading-layout"><div class="diagram-container" tabindex="0" aria-label="模具设计与审批流程，窄屏可横向滚动"><svg viewBox="0 0 640 696" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="yabo-mold-design-title yabo-mold-design-desc">
+<title id="yabo-mold-design-title">模具开发的需求分析与设计审批</title>
+<desc id="yabo-mold-design-desc">模具技术中心统筹报价评审和 DFM／模流分析，客户不认可则更新重提；认可后由项目设计部设计出图，经项目经理审核、技术总工批准。</desc>
+<defs>
+<marker id="yabo-mold-design-arrow" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#52606d"/></marker>
+<marker id="yabo-mold-design-accent" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0b5ed7"/></marker>
+<marker id="yabo-mold-design-link" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0f62d6"/></marker>
+</defs>
+<rect width="640" height="696" fill="#f7f8fa"/>
+<line x1="280" y1="84" x2="360" y2="84" data-edge="true" data-from="receive" data-to="review" data-route="280,84;360,84" class="edge" marker-end="url(#yabo-mold-design-arrow)"/>
+<path d="M 480 128 L 480 152 Q 480 160 472 160 L 452 160 Q 444 160 444 168 L 444 200" data-edge="true" data-from="review" data-to="analysis" data-route="480,128;480,160;444,160;444,200" class="edge" marker-end="url(#yabo-mold-design-arrow)"/>
+<line x1="480" y1="288" x2="480" y2="344" data-edge="true" data-from="analysis" data-to="confirm" data-route="480,288;480,344" class="edge" marker-end="url(#yabo-mold-design-arrow)"/>
+<line x1="360" y1="400" x2="280" y2="400" data-edge="true" data-from="confirm" data-to="task" data-route="360,400;280,400" class="edge" marker-end="url(#yabo-mold-design-arrow)"/>
+<path d="M 600 400 L 616 400 Q 624 400 624 392 L 624 184 Q 624 176 616 176 L 524 176 Q 516 176 516 184 L 516 200" data-edge="true" data-from="confirm" data-to="analysis" data-route="600,400;624,400;624,176;516,176;516,200" class="edge" marker-end="url(#yabo-mold-design-arrow)"/>
+<line x1="160" y1="444" x2="160" y2="520" data-edge="true" data-from="task" data-to="design" data-route="160,444;160,520" class="edge" marker-end="url(#yabo-mold-design-arrow)"/>
+<line x1="280" y1="564" x2="360" y2="564" data-edge="true" data-from="design" data-to="approve" data-route="280,564;360,564" class="edge" marker-end="url(#yabo-mold-design-arrow)"/>
+<g data-label="true"><rect x="292" y="372" width="56" height="20" fill="#f7f8fa"/><text x="320.0" y="386" class="label" text-anchor="middle">认可</text></g>
+<g data-label="true"><rect x="536" y="300" width="80" height="20" fill="#f7f8fa"/><text x="576.0" y="314" class="label" text-anchor="middle">不认可</text></g>
+<g data-node="receive" data-kind="step"><rect x="40" y="40" width="240" height="88" rx="4" class="node"/><text x="160.0" y="61" class="role" text-anchor="middle">营销中心／销售</text><text x="160.0" y="85" class="name" text-anchor="middle">接收需求、传递资料</text><text x="160.0" y="108" class="sub" text-anchor="middle">客户要求及产品资料</text></g>
+<g data-node="review" data-kind="step"><rect x="360" y="40" width="240" height="88" rx="4" class="node"/><text x="480.0" y="61" class="role" text-anchor="middle">模具技术中心牵头</text><text x="480.0" y="85" class="name" text-anchor="middle">报价、订单评审与进度安排</text><text x="480.0" y="108" class="sub" text-anchor="middle">营销、制造参与评审</text></g>
+<g data-node="analysis" data-kind="step"><rect x="360" y="200" width="240" height="88" rx="4" class="node"/><text x="480.0" y="221" class="role" text-anchor="middle">项目工程师／设计／模流</text><text x="480.0" y="245" class="name" text-anchor="middle">DFM 与模流分析</text><text x="480.0" y="268" class="sub" text-anchor="middle">分析产品 2D／3D 图纸</text></g>
+<g data-node="confirm" data-kind="decision"><polygon points="480.0,344 600,400.0 480.0,456 360,400.0" class="decision"/><text x="480.0" y="400.0" class="name" text-anchor="middle">客户认可分析？</text><text x="480.0" y="424.0" class="role" text-anchor="middle">客户</text></g>
+<g data-node="task" data-kind="step"><rect x="40" y="356" width="240" height="88" rx="4" class="node"/><text x="160.0" y="377" class="role" text-anchor="middle">模具技术中心</text><text x="160.0" y="401" class="name" text-anchor="middle">下发任务、确认最终产品图</text><text x="160.0" y="424" class="sub" text-anchor="middle">生产任务单／最终 2D、3D 图</text></g>
+<g data-node="design" data-kind="step"><rect x="40" y="520" width="240" height="88" rx="4" class="node"/><text x="160.0" y="541" class="role" text-anchor="middle">项目设计部／模具制造部</text><text x="160.0" y="565" class="name" text-anchor="middle">模具设计、结构评审与出图</text><text x="160.0" y="588" class="sub" text-anchor="middle">项目设计部出图，制造参与评审</text></g>
+<g data-node="approve" data-kind="step"><rect x="360" y="520" width="240" height="88" rx="4" class="node focal"/><text x="480.0" y="541" class="role" text-anchor="middle">项目经理／技术总工</text><text x="480.0" y="565" class="name" text-anchor="middle">审核与批准模具图纸</text><text x="480.0" y="588" class="sub" text-anchor="middle">经理审核，总工批准后进入制造</text></g>
+<line x1="24" y1="644" x2="616" y2="644" class="rule"/>
+<text x="320" y="672" class="legend" text-anchor="middle">箭头：业务顺序　 方框：办理环节　 菱形：判断</text>
+</svg></div><aside><h3>设计阶段的责任与资料</h3><dl><div><dt>统筹与报价</dt><dd>模具技术中心负责整体协调、订单评审和开发进度；报价按文件要求发销售经理，由销售对外沟通。</dd></div><div><dt>客户确认</dt><dd>DFM、模流报告提交客户；不认可时更新后重提。认可后确认最终产品 2D／3D 图，并下发模具生产任务。</dd></div><div><dt>设计与出图</dt><dd>项目设计部负责模具设计及出图，模具制造部参与结构评审。图纸由项目经理审核、技术总工批准。</dd></div><div><dt>输出资料</dt><dd>需求立项任务书、订单评审记录、开发进度表、分析报告、生产任务单、设计评审表及模具图纸。</dd></div></dl><p class="callout">文件中的“项目工程部”按本次确认对应模具技术中心；设计与出图归项目设计部。</p></aside></div>
+<h3 class="mold-part">6.3 模具制造、试模修模与送样</h3>
+<p class="caption">承接上图获批的模具图纸。试模检测不合格时修模、复查、重新排单，合格后进入送样。</p>
+<div class="reading-layout"><div class="diagram-container" tabindex="0" aria-label="模具制造、试模修模与送样流程，窄屏可横向滚动"><svg viewBox="0 0 640 888" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="yabo-mold-trial-title yabo-mold-trial-desc">
+<title id="yabo-mold-trial-title">模具制造与试模修模送样</title>
+<desc id="yabo-mold-trial-desc">模具制造和试模前检查后，项目交 PMC 排单试模，检测合格进入送样；不合格则修模复查，重新排单试模，客户认可后衔接小批生产。</desc>
+<defs>
+<marker id="yabo-mold-trial-arrow" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#52606d"/></marker>
+<marker id="yabo-mold-trial-accent" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0b5ed7"/></marker>
+<marker id="yabo-mold-trial-link" markerWidth="6" markerHeight="4" refX="5.5" refY="2" orient="auto"><polygon points="0 0,6 2,0 4" fill="#0f62d6"/></marker>
+</defs>
+<rect width="640" height="888" fill="#f7f8fa"/>
+<line x1="280" y1="84" x2="360" y2="84" data-edge="true" data-from="manufacture" data-to="precheck" data-route="280,84;360,84" class="edge" marker-end="url(#yabo-mold-trial-arrow)"/>
+<line x1="480" y1="128" x2="480" y2="200" data-edge="true" data-from="precheck" data-to="schedule" data-route="480,128;480,200" class="edge" marker-end="url(#yabo-mold-trial-arrow)"/>
+<line x1="360" y1="244" x2="280" y2="244" data-edge="true" data-from="schedule" data-to="trial" data-route="360,244;280,244" class="edge" marker-end="url(#yabo-mold-trial-arrow)"/>
+<line x1="160" y1="288" x2="160" y2="360" data-edge="true" data-from="trial" data-to="measure" data-route="160,288;160,360" class="edge" marker-end="url(#yabo-mold-trial-arrow)"/>
+<line x1="160" y1="448" x2="160" y2="512" data-edge="true" data-from="measure" data-to="pass" data-route="160,448;160,512" class="edge" marker-end="url(#yabo-mold-trial-arrow)"/>
+<line x1="160" y1="624" x2="160" y2="704" data-edge="true" data-from="pass" data-to="send" data-route="160,624;160,704" class="edge" marker-end="url(#yabo-mold-trial-arrow)"/>
+<line x1="280" y1="568" x2="360" y2="568" data-edge="true" data-from="pass" data-to="repair" data-route="280,568;360,568" class="edge" marker-end="url(#yabo-mold-trial-arrow)"/>
+<path d="M 480 520 L 480 480 Q 480 472 472 472 L 328 472 Q 320 472 320 464 L 320 320 Q 320 312 328 312 L 392 312 Q 400 312 400 304 L 400 288" data-edge="true" data-from="repair" data-to="schedule" data-route="480,520;480,472;320,472;320,312;400,312;400,288" class="edge" marker-end="url(#yabo-mold-trial-arrow)"/>
+<line x1="280" y1="748" x2="360" y2="748" data-edge="true" data-from="send" data-to="customer" data-route="280,748;360,748" class="edge" marker-end="url(#yabo-mold-trial-arrow)"/>
+<g data-label="true"><rect x="168" y="652" width="56" height="20" fill="#f7f8fa"/><text x="196.0" y="666" class="label" text-anchor="middle">合格</text></g>
+<g data-label="true"><rect x="292" y="540" width="56" height="20" fill="#f7f8fa"/><text x="320.0" y="554" class="label" text-anchor="middle">不合格</text></g>
+<g data-label="true"><rect x="328" y="444" width="128" height="20" fill="#f7f8fa"/><text x="392.0" y="458" class="label" text-anchor="middle">复查后重新排单</text></g>
+<g data-node="manufacture" data-kind="step"><rect x="40" y="40" width="240" height="88" rx="4" class="node"/><text x="160.0" y="61" class="role" text-anchor="middle">模具制造部</text><text x="160.0" y="85" class="name" text-anchor="middle">模具加工、组模</text><text x="160.0" y="108" class="sub" text-anchor="middle">按批准图纸、工艺和开发进度</text></g>
+<g data-node="precheck" data-kind="step"><rect x="360" y="40" width="240" height="88" rx="4" class="node"/><text x="480.0" y="61" class="role" text-anchor="middle">检测部／钳工</text><text x="480.0" y="85" class="name" text-anchor="middle">试模前检查</text><text x="480.0" y="108" class="sub" text-anchor="middle">依据《模具检查表》</text></g>
+<g data-node="schedule" data-kind="step"><rect x="360" y="200" width="240" height="88" rx="4" class="node"/><text x="480.0" y="221" class="role" text-anchor="middle">项目工程师 → PMC</text><text x="480.0" y="245" class="name" text-anchor="middle">安排试模、下达计划</text><text x="480.0" y="268" class="sub" text-anchor="middle">项目交试模资料，PMC 排单</text></g>
+<g data-node="trial" data-kind="step"><rect x="40" y="200" width="240" height="88" rx="4" class="node"/><text x="160.0" y="221" class="role" text-anchor="middle">工艺部门／试模员</text><text x="160.0" y="245" class="name" text-anchor="middle">T0／修模后复试</text><text x="160.0" y="268" class="sub" text-anchor="middle">首次 T0；修模后按 T1 等复试</text></g>
+<g data-node="measure" data-kind="step"><rect x="40" y="360" width="240" height="88" rx="4" class="node"/><text x="160.0" y="381" class="role" text-anchor="middle">检测部</text><text x="160.0" y="405" class="name" text-anchor="middle">外观检验、全尺寸检测</text><text x="160.0" y="428" class="sub" text-anchor="middle">形成尺寸及分析报告</text></g>
+<g data-node="pass" data-kind="decision"><polygon points="160.0,512 280,568.0 160.0,624 40,568.0" class="decision"/><text x="160.0" y="568.0" class="name" text-anchor="middle">检测合格？</text><text x="160.0" y="592.0" class="role" text-anchor="middle">检测部</text></g>
+<g data-node="repair" data-kind="step"><rect x="360" y="520" width="240" height="88" rx="4" class="node focal"/><text x="480.0" y="541" class="role" text-anchor="middle">项目／制造／检测与钳工</text><text x="480.0" y="565" class="name" text-anchor="middle">修模、上机前复查</text><text x="480.0" y="588" class="sub" text-anchor="middle">修模报告 → 修模 → 逐项复查</text></g>
+<g data-node="send" data-kind="step"><rect x="40" y="704" width="240" height="88" rx="4" class="node"/><text x="160.0" y="725" class="role" text-anchor="middle">项目工程师</text><text x="160.0" y="749" class="name" text-anchor="middle">合格样品与报告交业务经理</text><text x="160.0" y="772" class="sub" text-anchor="middle">尺寸报告／样件确认记录</text></g>
+<g data-node="customer" data-kind="step"><rect x="360" y="704" width="240" height="88" rx="4" class="node"/><text x="480.0" y="725" class="role" text-anchor="middle">营销中心／客户</text><text x="480.0" y="749" class="name" text-anchor="middle">业务经理送客户确认</text><text x="480.0" y="772" class="sub" text-anchor="middle">认可后衔接小批与量产</text></g>
+<line x1="24" y1="836" x2="616" y2="836" class="rule"/>
+<text x="320" y="864" class="legend" text-anchor="middle">箭头：业务顺序　 方框：办理环节　 菱形：判断</text>
+</svg></div><aside><h3>制造、试模与送样的交接</h3><dl><div><dt>加工异常</dt><dd>检测部开加工异常单，相关部门评审后重新输出加工单，由制造部处理。</dd></div><div><dt>试模安排</dt><dd>项目工程师将试模资料交 PMC；PMC 排单后下发工艺部门，由试模员执行并记录问题。</dd></div><div><dt>修模闭环</dt><dd>外观或尺寸不合格，项目工程师出修模报告，制造部修模，检测部与钳工逐项复查，再排单、复试。</dd></div><div><dt>对外送样</dt><dd>项目工程师将合格样品、尺寸报告和样件确认记录交业务经理，业务经理送客户确认。</dd></div></dl><p class="callout">T0 检测合格可直接进入送样；T1 参照 T0 执行，属于修模复试路径。</p></aside></div>
+<div class="mainline-notes"><p><strong>外部模具转入：</strong>客户或其他厂家已有模具转入时，可省去重新设计、制造，接入试样、小批及后续量产；接收检查的详细规则仍待后续了解。</p><p><strong>客户资产与记录：</strong>客户已付款的模具属于客户资产。开发进度、图纸版本及试模修模资料的实际管理工具，留待信息化需求调研。</p></div>
+<p class="note">依据《T-03-001模具开发管理流程》B/3，以及本次确认的部门对应和设计职责。客户认可后的小批、量产衔接沿用前期订单访谈。</p>
+</section><footer>依据：2026-10-29 订单流程访谈、2026-10-30 部门职责访谈，以及 2026-11-03 问答、单据样例，2026-11-04 生产准备补充及《T-03-001模具开发管理流程》与部门职责核对。全部业务流程在本文件持续更新。</footer></main></body></html>

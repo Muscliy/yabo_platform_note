@@ -1,0 +1,3106 @@
+{
+  "date": "2026-11-15",
+  "scope": "当前默认账套及已配置组织范围内接口可见的全部组织物料档案；含各审核/禁用状态；未跨组织实体去重",
+  "complete": true,
+  "record_count": 40537,
+  "group_count": 53,
+  "roots": {
+    "001": {
+      "rows": 2570,
+      "material_properties": {
+        "外购": 2567,
+        "自制": 3
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 2570
+        },
+        "FIsPurchase": {
+          "是": 2567,
+          "否": 3
+        },
+        "FIsSale": {
+          "是": 2570
+        },
+        "FIsProduce": {
+          "否": 2567,
+          "是": 3
+        },
+        "FIsSubContract": {
+          "否": 2570
+        },
+        "FIsAsset": {
+          "否": 2570
+        }
+      },
+      "units": {
+        "千克": 2562,
+        "Pcs": 8
+      },
+      "organization_counts": {
+        "100": 1373,
+        "300": 1197
+      },
+      "document_status": {
+        "C": 2567,
+        "D": 3
+      },
+      "forbid_status": {
+        "A": 2557,
+        "B": 13
+      }
+    },
+    "002": {
+      "rows": 2077,
+      "material_properties": {
+        "自制": 1970,
+        "委外": 10,
+        "外购": 97
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 2077
+        },
+        "FIsPurchase": {
+          "否": 1904,
+          "是": 173
+        },
+        "FIsSale": {
+          "是": 2077
+        },
+        "FIsProduce": {
+          "是": 1958,
+          "否": 119
+        },
+        "FIsSubContract": {
+          "是": 565,
+          "否": 1512
+        },
+        "FIsAsset": {
+          "否": 2077
+        }
+      },
+      "units": {
+        "Pcs": 2077
+      },
+      "organization_counts": {
+        "100": 1157,
+        "300": 920
+      },
+      "document_status": {
+        "C": 2016,
+        "A": 57,
+        "D": 1,
+        "B": 3
+      },
+      "forbid_status": {
+        "A": 2065,
+        "B": 12
+      }
+    },
+    "003": {
+      "rows": 14371,
+      "material_properties": {
+        "自制": 11609,
+        "外购": 2286,
+        "委外": 476
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 14371
+        },
+        "FIsPurchase": {
+          "否": 10696,
+          "是": 3675
+        },
+        "FIsSale": {
+          "是": 14371
+        },
+        "FIsProduce": {
+          "是": 11618,
+          "否": 2753
+        },
+        "FIsSubContract": {
+          "否": 13751,
+          "是": 620
+        },
+        "FIsAsset": {
+          "否": 14369,
+          "是": 2
+        }
+      },
+      "units": {
+        "Pcs": 9696,
+        "副": 4675
+      },
+      "organization_counts": {
+        "100": 5593,
+        "200": 3952,
+        "400": 802,
+        "300": 4024
+      },
+      "document_status": {
+        "C": 13481,
+        "D": 17,
+        "A": 864,
+        "B": 9
+      },
+      "forbid_status": {
+        "A": 14293,
+        "B": 78
+      }
+    },
+    "004": {
+      "rows": 6007,
+      "material_properties": {
+        "外购": 6005,
+        "自制": 2
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 6007
+        },
+        "FIsPurchase": {
+          "是": 6005,
+          "否": 2
+        },
+        "FIsSale": {
+          "是": 6007
+        },
+        "FIsProduce": {
+          "否": 6001,
+          "是": 6
+        },
+        "FIsSubContract": {
+          "否": 6007
+        },
+        "FIsAsset": {
+          "否": 5999,
+          "是": 8
+        }
+      },
+      "units": {
+        "Pcs": 4912,
+        "套": 82,
+        "千克": 240,
+        "斤": 14,
+        "个": 580,
+        "包": 22,
+        "升": 4,
+        "台": 35,
+        "米": 117,
+        "副": 1
+      },
+      "organization_counts": {
+        "100": 3334,
+        "200": 1,
+        "400": 1,
+        "300": 2671
+      },
+      "document_status": {
+        "C": 5999,
+        "D": 3,
+        "Z": 2,
+        "A": 3
+      },
+      "forbid_status": {
+        "A": 6005,
+        "B": 2
+      }
+    },
+    "FZBL": {
+      "rows": 12,
+      "material_properties": {
+        "外购": 12
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 12
+        },
+        "FIsPurchase": {
+          "是": 12
+        },
+        "FIsSale": {
+          "是": 12
+        },
+        "FIsProduce": {
+          "否": 12
+        },
+        "FIsSubContract": {
+          "否": 12
+        },
+        "FIsAsset": {
+          "否": 12
+        }
+      },
+      "units": {
+        "千克": 12
+      },
+      "organization_counts": {
+        "100": 6,
+        "300": 6
+      },
+      "document_status": {
+        "C": 12
+      },
+      "forbid_status": {
+        "A": 12
+      }
+    },
+    "SF": {
+      "rows": 794,
+      "material_properties": {
+        "外购": 794
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 794
+        },
+        "FIsPurchase": {
+          "是": 794
+        },
+        "FIsSale": {
+          "是": 794
+        },
+        "FIsProduce": {
+          "否": 794
+        },
+        "FIsSubContract": {
+          "否": 794
+        },
+        "FIsAsset": {
+          "否": 794
+        }
+      },
+      "units": {
+        "包": 749,
+        "Pcs": 39,
+        "个": 2,
+        "千克": 4
+      },
+      "organization_counts": {
+        "100": 426,
+        "300": 368
+      },
+      "document_status": {
+        "C": 794
+      },
+      "forbid_status": {
+        "A": 793,
+        "B": 1
+      }
+    },
+    "SM": {
+      "rows": 75,
+      "material_properties": {
+        "外购": 75
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 75
+        },
+        "FIsPurchase": {
+          "是": 75
+        },
+        "FIsSale": {
+          "是": 75
+        },
+        "FIsProduce": {
+          "否": 75
+        },
+        "FIsSubContract": {
+          "否": 75
+        },
+        "FIsAsset": {
+          "否": 75
+        }
+      },
+      "units": {
+        "千克": 72,
+        "Pcs": 3
+      },
+      "organization_counts": {
+        "100": 40,
+        "300": 35
+      },
+      "document_status": {
+        "C": 75
+      },
+      "forbid_status": {
+        "A": 73,
+        "B": 2
+      }
+    },
+    "005": {
+      "rows": 10321,
+      "material_properties": {
+        "外购": 10321
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 10321
+        },
+        "FIsPurchase": {
+          "是": 10321
+        },
+        "FIsSale": {
+          "是": 10321
+        },
+        "FIsProduce": {
+          "否": 10321
+        },
+        "FIsSubContract": {
+          "否": 10321
+        },
+        "FIsAsset": {
+          "否": 10321
+        }
+      },
+      "units": {
+        "Pcs": 9998,
+        "米": 19,
+        "千克": 32,
+        "套": 58,
+        "个": 194,
+        "包": 8,
+        "副": 4,
+        "升": 2,
+        "台": 6
+      },
+      "organization_counts": {
+        "200": 6259,
+        "100": 22,
+        "400": 4027,
+        "300": 13
+      },
+      "document_status": {
+        "C": 10313,
+        "D": 6,
+        "B": 2
+      },
+      "forbid_status": {
+        "A": 10208,
+        "B": 113
+      }
+    },
+    "YB": {
+      "rows": 3367,
+      "material_properties": {
+        "自制": 2520,
+        "外购": 847
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 3367
+        },
+        "FIsPurchase": {
+          "是": 1359,
+          "否": 2008
+        },
+        "FIsSale": {
+          "是": 3367
+        },
+        "FIsProduce": {
+          "是": 2518,
+          "否": 849
+        },
+        "FIsSubContract": {
+          "是": 504,
+          "否": 2863
+        },
+        "FIsAsset": {
+          "否": 3353,
+          "是": 14
+        }
+      },
+      "units": {
+        "副": 3363,
+        "Pcs": 4
+      },
+      "organization_counts": {
+        "200": 1687,
+        "400": 1680
+      },
+      "document_status": {
+        "C": 3367
+      },
+      "forbid_status": {
+        "A": 3367
+      }
+    },
+    "006": {
+      "rows": 505,
+      "material_properties": {
+        "资产": 487,
+        "外购": 18
+      },
+      "flags": {
+        "FIsInventory": {
+          "否": 487,
+          "是": 18
+        },
+        "FIsPurchase": {
+          "是": 505
+        },
+        "FIsSale": {
+          "否": 487,
+          "是": 18
+        },
+        "FIsProduce": {
+          "否": 505
+        },
+        "FIsSubContract": {
+          "否": 505
+        },
+        "FIsAsset": {
+          "是": 489,
+          "否": 16
+        }
+      },
+      "units": {
+        "Pcs": 91,
+        "副": 28,
+        "套": 8,
+        "个": 20,
+        "台": 352,
+        "辆": 2,
+        "米": 4
+      },
+      "organization_counts": {
+        "100": 247,
+        "200": 19,
+        "400": 14,
+        "300": 225
+      },
+      "document_status": {
+        "C": 490,
+        "Z": 15
+      },
+      "forbid_status": {
+        "A": 505
+      }
+    },
+    "007": {
+      "rows": 55,
+      "material_properties": {
+        "外购": 55
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 55
+        },
+        "FIsPurchase": {
+          "是": 55
+        },
+        "FIsSale": {
+          "是": 55
+        },
+        "FIsProduce": {
+          "否": 55
+        },
+        "FIsSubContract": {
+          "否": 55
+        },
+        "FIsAsset": {
+          "否": 55
+        }
+      },
+      "units": {
+        "Pcs": 49,
+        "个": 6
+      },
+      "organization_counts": {
+        "100": 19,
+        "200": 13,
+        "400": 5,
+        "300": 18
+      },
+      "document_status": {
+        "C": 50,
+        "Z": 5
+      },
+      "forbid_status": {
+        "A": 55
+      }
+    },
+    "008": {
+      "rows": 57,
+      "material_properties": {
+        "费用": 57
+      },
+      "flags": {
+        "FIsInventory": {
+          "否": 57
+        },
+        "FIsPurchase": {
+          "是": 57
+        },
+        "FIsSale": {
+          "否": 57
+        },
+        "FIsProduce": {
+          "否": 57
+        },
+        "FIsSubContract": {
+          "否": 57
+        },
+        "FIsAsset": {
+          "否": 57
+        }
+      },
+      "units": {
+        "千克": 4,
+        "Pcs": 53
+      },
+      "organization_counts": {
+        "200": 15,
+        "100": 14,
+        "400": 14,
+        "300": 14
+      },
+      "document_status": {
+        "C": 57
+      },
+      "forbid_status": {
+        "A": 57
+      }
+    },
+    "009": {
+      "rows": 318,
+      "material_properties": {
+        "自制": 210,
+        "委外": 15,
+        "外购": 93
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 318
+        },
+        "FIsPurchase": {
+          "是": 318
+        },
+        "FIsSale": {
+          "是": 318
+        },
+        "FIsProduce": {
+          "是": 210,
+          "否": 108
+        },
+        "FIsSubContract": {
+          "否": 303,
+          "是": 15
+        },
+        "FIsAsset": {
+          "否": 318
+        }
+      },
+      "units": {
+        "Pcs": 318
+      },
+      "organization_counts": {
+        "100": 159,
+        "300": 159
+      },
+      "document_status": {
+        "C": 157,
+        "D": 1,
+        "B": 1,
+        "Z": 159
+      },
+      "forbid_status": {
+        "A": 318
+      }
+    }
+  },
+  "groups": {
+    "001": {
+      "rows": 8,
+      "material_properties": {
+        "自制": 3,
+        "外购": 5
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 8
+        },
+        "FIsPurchase": {
+          "否": 3,
+          "是": 5
+        },
+        "FIsSale": {
+          "是": 8
+        },
+        "FIsProduce": {
+          "是": 3,
+          "否": 5
+        },
+        "FIsSubContract": {
+          "否": 8
+        },
+        "FIsAsset": {
+          "否": 8
+        }
+      },
+      "units": {
+        "Pcs": 3,
+        "千克": 5
+      },
+      "organization_counts": {
+        "100": 7,
+        "300": 1
+      },
+      "document_status": {
+        "C": 8
+      },
+      "forbid_status": {
+        "A": 8
+      }
+    },
+    "002": {
+      "rows": 2077,
+      "material_properties": {
+        "自制": 1970,
+        "委外": 10,
+        "外购": 97
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 2077
+        },
+        "FIsPurchase": {
+          "否": 1904,
+          "是": 173
+        },
+        "FIsSale": {
+          "是": 2077
+        },
+        "FIsProduce": {
+          "是": 1958,
+          "否": 119
+        },
+        "FIsSubContract": {
+          "是": 565,
+          "否": 1512
+        },
+        "FIsAsset": {
+          "否": 2077
+        }
+      },
+      "units": {
+        "Pcs": 2077
+      },
+      "organization_counts": {
+        "100": 1157,
+        "300": 920
+      },
+      "document_status": {
+        "C": 2016,
+        "A": 57,
+        "D": 1,
+        "B": 3
+      },
+      "forbid_status": {
+        "A": 2065,
+        "B": 12
+      }
+    },
+    "003": {
+      "rows": 14371,
+      "material_properties": {
+        "自制": 11609,
+        "外购": 2286,
+        "委外": 476
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 14371
+        },
+        "FIsPurchase": {
+          "否": 10696,
+          "是": 3675
+        },
+        "FIsSale": {
+          "是": 14371
+        },
+        "FIsProduce": {
+          "是": 11618,
+          "否": 2753
+        },
+        "FIsSubContract": {
+          "否": 13751,
+          "是": 620
+        },
+        "FIsAsset": {
+          "否": 14369,
+          "是": 2
+        }
+      },
+      "units": {
+        "Pcs": 9696,
+        "副": 4675
+      },
+      "organization_counts": {
+        "100": 5593,
+        "200": 3952,
+        "400": 802,
+        "300": 4024
+      },
+      "document_status": {
+        "C": 13481,
+        "D": 17,
+        "A": 864,
+        "B": 9
+      },
+      "forbid_status": {
+        "A": 14293,
+        "B": 78
+      }
+    },
+    "004": {
+      "rows": 5991,
+      "material_properties": {
+        "外购": 5989,
+        "自制": 2
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 5991
+        },
+        "FIsPurchase": {
+          "是": 5989,
+          "否": 2
+        },
+        "FIsSale": {
+          "是": 5991
+        },
+        "FIsProduce": {
+          "否": 5985,
+          "是": 6
+        },
+        "FIsSubContract": {
+          "否": 5991
+        },
+        "FIsAsset": {
+          "否": 5983,
+          "是": 8
+        }
+      },
+      "units": {
+        "Pcs": 4898,
+        "套": 82,
+        "千克": 240,
+        "斤": 14,
+        "个": 578,
+        "包": 22,
+        "升": 4,
+        "台": 35,
+        "米": 117,
+        "副": 1
+      },
+      "organization_counts": {
+        "100": 3326,
+        "200": 1,
+        "400": 1,
+        "300": 2663
+      },
+      "document_status": {
+        "C": 5983,
+        "D": 3,
+        "Z": 2,
+        "A": 3
+      },
+      "forbid_status": {
+        "A": 5989,
+        "B": 2
+      }
+    },
+    "ABS": {
+      "rows": 102,
+      "material_properties": {
+        "外购": 102
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 102
+        },
+        "FIsPurchase": {
+          "是": 102
+        },
+        "FIsSale": {
+          "是": 102
+        },
+        "FIsProduce": {
+          "否": 102
+        },
+        "FIsSubContract": {
+          "否": 102
+        },
+        "FIsAsset": {
+          "否": 102
+        }
+      },
+      "units": {
+        "千克": 102
+      },
+      "organization_counts": {
+        "100": 54,
+        "300": 48
+      },
+      "document_status": {
+        "C": 102
+      },
+      "forbid_status": {
+        "A": 102
+      }
+    },
+    "ASA": {
+      "rows": 5,
+      "material_properties": {
+        "外购": 5
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 5
+        },
+        "FIsPurchase": {
+          "是": 5
+        },
+        "FIsSale": {
+          "是": 5
+        },
+        "FIsProduce": {
+          "否": 5
+        },
+        "FIsSubContract": {
+          "否": 5
+        },
+        "FIsAsset": {
+          "否": 5
+        }
+      },
+      "units": {
+        "千克": 5
+      },
+      "organization_counts": {
+        "100": 3,
+        "300": 2
+      },
+      "document_status": {
+        "C": 5
+      },
+      "forbid_status": {
+        "A": 5
+      }
+    },
+    "FZBL": {
+      "rows": 12,
+      "material_properties": {
+        "外购": 12
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 12
+        },
+        "FIsPurchase": {
+          "是": 12
+        },
+        "FIsSale": {
+          "是": 12
+        },
+        "FIsProduce": {
+          "否": 12
+        },
+        "FIsSubContract": {
+          "否": 12
+        },
+        "FIsAsset": {
+          "否": 12
+        }
+      },
+      "units": {
+        "千克": 12
+      },
+      "organization_counts": {
+        "100": 6,
+        "300": 6
+      },
+      "document_status": {
+        "C": 12
+      },
+      "forbid_status": {
+        "A": 12
+      }
+    },
+    "PA": {
+      "rows": 1294,
+      "material_properties": {
+        "外购": 1294
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 1294
+        },
+        "FIsPurchase": {
+          "是": 1294
+        },
+        "FIsSale": {
+          "是": 1294
+        },
+        "FIsProduce": {
+          "否": 1294
+        },
+        "FIsSubContract": {
+          "否": 1294
+        },
+        "FIsAsset": {
+          "否": 1294
+        }
+      },
+      "units": {
+        "千克": 1293,
+        "Pcs": 1
+      },
+      "organization_counts": {
+        "100": 678,
+        "300": 616
+      },
+      "document_status": {
+        "C": 1291,
+        "D": 3
+      },
+      "forbid_status": {
+        "A": 1287,
+        "B": 7
+      }
+    },
+    "PBT": {
+      "rows": 152,
+      "material_properties": {
+        "外购": 152
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 152
+        },
+        "FIsPurchase": {
+          "是": 152
+        },
+        "FIsSale": {
+          "是": 152
+        },
+        "FIsProduce": {
+          "否": 152
+        },
+        "FIsSubContract": {
+          "否": 152
+        },
+        "FIsAsset": {
+          "否": 152
+        }
+      },
+      "units": {
+        "千克": 152
+      },
+      "organization_counts": {
+        "100": 85,
+        "300": 67
+      },
+      "document_status": {
+        "C": 152
+      },
+      "forbid_status": {
+        "A": 150,
+        "B": 2
+      }
+    },
+    "PC": {
+      "rows": 431,
+      "material_properties": {
+        "外购": 431
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 431
+        },
+        "FIsPurchase": {
+          "是": 431
+        },
+        "FIsSale": {
+          "是": 431
+        },
+        "FIsProduce": {
+          "否": 431
+        },
+        "FIsSubContract": {
+          "否": 431
+        },
+        "FIsAsset": {
+          "否": 431
+        }
+      },
+      "units": {
+        "千克": 431
+      },
+      "organization_counts": {
+        "100": 230,
+        "300": 201
+      },
+      "document_status": {
+        "C": 431
+      },
+      "forbid_status": {
+        "A": 427,
+        "B": 4
+      }
+    },
+    "PE": {
+      "rows": 0,
+      "material_properties": {},
+      "flags": {
+        "FIsInventory": {},
+        "FIsPurchase": {},
+        "FIsSale": {},
+        "FIsProduce": {},
+        "FIsSubContract": {},
+        "FIsAsset": {}
+      },
+      "units": {},
+      "organization_counts": {},
+      "document_status": {},
+      "forbid_status": {}
+    },
+    "PES": {
+      "rows": 4,
+      "material_properties": {
+        "外购": 4
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 4
+        },
+        "FIsPurchase": {
+          "是": 4
+        },
+        "FIsSale": {
+          "是": 4
+        },
+        "FIsProduce": {
+          "否": 4
+        },
+        "FIsSubContract": {
+          "否": 4
+        },
+        "FIsAsset": {
+          "否": 4
+        }
+      },
+      "units": {
+        "千克": 2,
+        "Pcs": 2
+      },
+      "organization_counts": {
+        "100": 2,
+        "300": 2
+      },
+      "document_status": {
+        "C": 4
+      },
+      "forbid_status": {
+        "A": 4
+      }
+    },
+    "PET": {
+      "rows": 10,
+      "material_properties": {
+        "外购": 10
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 10
+        },
+        "FIsPurchase": {
+          "是": 10
+        },
+        "FIsSale": {
+          "是": 10
+        },
+        "FIsProduce": {
+          "否": 10
+        },
+        "FIsSubContract": {
+          "否": 10
+        },
+        "FIsAsset": {
+          "否": 10
+        }
+      },
+      "units": {
+        "千克": 10
+      },
+      "organization_counts": {
+        "100": 5,
+        "300": 5
+      },
+      "document_status": {
+        "C": 10
+      },
+      "forbid_status": {
+        "A": 10
+      }
+    },
+    "PMC": {
+      "rows": 8,
+      "material_properties": {
+        "外购": 8
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 8
+        },
+        "FIsPurchase": {
+          "是": 8
+        },
+        "FIsSale": {
+          "是": 8
+        },
+        "FIsProduce": {
+          "否": 8
+        },
+        "FIsSubContract": {
+          "否": 8
+        },
+        "FIsAsset": {
+          "否": 8
+        }
+      },
+      "units": {
+        "千克": 8
+      },
+      "organization_counts": {
+        "100": 4,
+        "300": 4
+      },
+      "document_status": {
+        "C": 8
+      },
+      "forbid_status": {
+        "A": 8
+      }
+    },
+    "PMMA": {
+      "rows": 4,
+      "material_properties": {
+        "外购": 4
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 4
+        },
+        "FIsPurchase": {
+          "是": 4
+        },
+        "FIsSale": {
+          "是": 4
+        },
+        "FIsProduce": {
+          "否": 4
+        },
+        "FIsSubContract": {
+          "否": 4
+        },
+        "FIsAsset": {
+          "否": 4
+        }
+      },
+      "units": {
+        "千克": 4
+      },
+      "organization_counts": {
+        "100": 2,
+        "300": 2
+      },
+      "document_status": {
+        "C": 4
+      },
+      "forbid_status": {
+        "A": 4
+      }
+    },
+    "POM": {
+      "rows": 55,
+      "material_properties": {
+        "外购": 55
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 55
+        },
+        "FIsPurchase": {
+          "是": 55
+        },
+        "FIsSale": {
+          "是": 55
+        },
+        "FIsProduce": {
+          "否": 55
+        },
+        "FIsSubContract": {
+          "否": 55
+        },
+        "FIsAsset": {
+          "否": 55
+        }
+      },
+      "units": {
+        "千克": 55
+      },
+      "organization_counts": {
+        "100": 28,
+        "300": 27
+      },
+      "document_status": {
+        "C": 55
+      },
+      "forbid_status": {
+        "A": 55
+      }
+    },
+    "PP": {
+      "rows": 75,
+      "material_properties": {
+        "外购": 75
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 75
+        },
+        "FIsPurchase": {
+          "是": 75
+        },
+        "FIsSale": {
+          "是": 75
+        },
+        "FIsProduce": {
+          "否": 75
+        },
+        "FIsSubContract": {
+          "否": 75
+        },
+        "FIsAsset": {
+          "否": 75
+        }
+      },
+      "units": {
+        "千克": 75
+      },
+      "organization_counts": {
+        "100": 42,
+        "300": 33
+      },
+      "document_status": {
+        "C": 75
+      },
+      "forbid_status": {
+        "A": 75
+      }
+    },
+    "PPA": {
+      "rows": 23,
+      "material_properties": {
+        "外购": 23
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 23
+        },
+        "FIsPurchase": {
+          "是": 23
+        },
+        "FIsSale": {
+          "是": 23
+        },
+        "FIsProduce": {
+          "否": 23
+        },
+        "FIsSubContract": {
+          "否": 23
+        },
+        "FIsAsset": {
+          "否": 23
+        }
+      },
+      "units": {
+        "千克": 23
+      },
+      "organization_counts": {
+        "100": 13,
+        "300": 10
+      },
+      "document_status": {
+        "C": 23
+      },
+      "forbid_status": {
+        "A": 23
+      }
+    },
+    "PPE": {
+      "rows": 2,
+      "material_properties": {
+        "外购": 2
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 2
+        },
+        "FIsPurchase": {
+          "是": 2
+        },
+        "FIsSale": {
+          "是": 2
+        },
+        "FIsProduce": {
+          "否": 2
+        },
+        "FIsSubContract": {
+          "否": 2
+        },
+        "FIsAsset": {
+          "否": 2
+        }
+      },
+      "units": {
+        "千克": 2
+      },
+      "organization_counts": {
+        "100": 1,
+        "300": 1
+      },
+      "document_status": {
+        "C": 2
+      },
+      "forbid_status": {
+        "A": 2
+      }
+    },
+    "PPO": {
+      "rows": 4,
+      "material_properties": {
+        "外购": 4
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 4
+        },
+        "FIsPurchase": {
+          "是": 4
+        },
+        "FIsSale": {
+          "是": 4
+        },
+        "FIsProduce": {
+          "否": 4
+        },
+        "FIsSubContract": {
+          "否": 4
+        },
+        "FIsAsset": {
+          "否": 4
+        }
+      },
+      "units": {
+        "千克": 4
+      },
+      "organization_counts": {
+        "100": 2,
+        "300": 2
+      },
+      "document_status": {
+        "C": 4
+      },
+      "forbid_status": {
+        "A": 4
+      }
+    },
+    "PPS": {
+      "rows": 61,
+      "material_properties": {
+        "外购": 61
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 61
+        },
+        "FIsPurchase": {
+          "是": 61
+        },
+        "FIsSale": {
+          "是": 61
+        },
+        "FIsProduce": {
+          "否": 61
+        },
+        "FIsSubContract": {
+          "否": 61
+        },
+        "FIsAsset": {
+          "否": 61
+        }
+      },
+      "units": {
+        "千克": 61
+      },
+      "organization_counts": {
+        "100": 35,
+        "300": 26
+      },
+      "document_status": {
+        "C": 61
+      },
+      "forbid_status": {
+        "A": 61
+      }
+    },
+    "PS": {
+      "rows": 4,
+      "material_properties": {
+        "外购": 4
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 4
+        },
+        "FIsPurchase": {
+          "是": 4
+        },
+        "FIsSale": {
+          "是": 4
+        },
+        "FIsProduce": {
+          "否": 4
+        },
+        "FIsSubContract": {
+          "否": 4
+        },
+        "FIsAsset": {
+          "否": 4
+        }
+      },
+      "units": {
+        "千克": 4
+      },
+      "organization_counts": {
+        "100": 2,
+        "300": 2
+      },
+      "document_status": {
+        "C": 4
+      },
+      "forbid_status": {
+        "A": 4
+      }
+    },
+    "PVC": {
+      "rows": 9,
+      "material_properties": {
+        "外购": 9
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 9
+        },
+        "FIsPurchase": {
+          "是": 9
+        },
+        "FIsSale": {
+          "是": 9
+        },
+        "FIsProduce": {
+          "否": 9
+        },
+        "FIsSubContract": {
+          "否": 9
+        },
+        "FIsAsset": {
+          "否": 9
+        }
+      },
+      "units": {
+        "千克": 9
+      },
+      "organization_counts": {
+        "100": 5,
+        "300": 4
+      },
+      "document_status": {
+        "C": 9
+      },
+      "forbid_status": {
+        "A": 9
+      }
+    },
+    "SF": {
+      "rows": 794,
+      "material_properties": {
+        "外购": 794
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 794
+        },
+        "FIsPurchase": {
+          "是": 794
+        },
+        "FIsSale": {
+          "是": 794
+        },
+        "FIsProduce": {
+          "否": 794
+        },
+        "FIsSubContract": {
+          "否": 794
+        },
+        "FIsAsset": {
+          "否": 794
+        }
+      },
+      "units": {
+        "包": 749,
+        "Pcs": 39,
+        "个": 2,
+        "千克": 4
+      },
+      "organization_counts": {
+        "100": 426,
+        "300": 368
+      },
+      "document_status": {
+        "C": 794
+      },
+      "forbid_status": {
+        "A": 793,
+        "B": 1
+      }
+    },
+    "SM": {
+      "rows": 75,
+      "material_properties": {
+        "外购": 75
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 75
+        },
+        "FIsPurchase": {
+          "是": 75
+        },
+        "FIsSale": {
+          "是": 75
+        },
+        "FIsProduce": {
+          "否": 75
+        },
+        "FIsSubContract": {
+          "否": 75
+        },
+        "FIsAsset": {
+          "否": 75
+        }
+      },
+      "units": {
+        "千克": 72,
+        "Pcs": 3
+      },
+      "organization_counts": {
+        "100": 40,
+        "300": 35
+      },
+      "document_status": {
+        "C": 75
+      },
+      "forbid_status": {
+        "A": 73,
+        "B": 2
+      }
+    },
+    "TPE": {
+      "rows": 25,
+      "material_properties": {
+        "外购": 25
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 25
+        },
+        "FIsPurchase": {
+          "是": 25
+        },
+        "FIsSale": {
+          "是": 25
+        },
+        "FIsProduce": {
+          "否": 25
+        },
+        "FIsSubContract": {
+          "否": 25
+        },
+        "FIsAsset": {
+          "否": 25
+        }
+      },
+      "units": {
+        "千克": 25
+      },
+      "organization_counts": {
+        "100": 14,
+        "300": 11
+      },
+      "document_status": {
+        "C": 25
+      },
+      "forbid_status": {
+        "A": 25
+      }
+    },
+    "TPV": {
+      "rows": 17,
+      "material_properties": {
+        "外购": 17
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 17
+        },
+        "FIsPurchase": {
+          "是": 17
+        },
+        "FIsSale": {
+          "是": 17
+        },
+        "FIsProduce": {
+          "否": 17
+        },
+        "FIsSubContract": {
+          "否": 17
+        },
+        "FIsAsset": {
+          "否": 17
+        }
+      },
+      "units": {
+        "千克": 17
+      },
+      "organization_counts": {
+        "100": 9,
+        "300": 8
+      },
+      "document_status": {
+        "C": 17
+      },
+      "forbid_status": {
+        "A": 17
+      }
+    },
+    "TPU": {
+      "rows": 14,
+      "material_properties": {
+        "外购": 14
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 14
+        },
+        "FIsPurchase": {
+          "是": 14
+        },
+        "FIsSale": {
+          "是": 14
+        },
+        "FIsProduce": {
+          "否": 14
+        },
+        "FIsSubContract": {
+          "否": 14
+        },
+        "FIsAsset": {
+          "否": 14
+        }
+      },
+      "units": {
+        "千克": 14
+      },
+      "organization_counts": {
+        "100": 8,
+        "300": 6
+      },
+      "document_status": {
+        "C": 14
+      },
+      "forbid_status": {
+        "A": 14
+      }
+    },
+    "SML": {
+      "rows": 2,
+      "material_properties": {
+        "外购": 2
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 2
+        },
+        "FIsPurchase": {
+          "是": 2
+        },
+        "FIsSale": {
+          "是": 2
+        },
+        "FIsProduce": {
+          "否": 2
+        },
+        "FIsSubContract": {
+          "否": 2
+        },
+        "FIsAsset": {
+          "否": 2
+        }
+      },
+      "units": {
+        "千克": 2
+      },
+      "organization_counts": {
+        "100": 1,
+        "300": 1
+      },
+      "document_status": {
+        "C": 2
+      },
+      "forbid_status": {
+        "A": 2
+      }
+    },
+    "005": {
+      "rows": 24,
+      "material_properties": {
+        "外购": 24
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 24
+        },
+        "FIsPurchase": {
+          "是": 24
+        },
+        "FIsSale": {
+          "是": 24
+        },
+        "FIsProduce": {
+          "否": 24
+        },
+        "FIsSubContract": {
+          "否": 24
+        },
+        "FIsAsset": {
+          "否": 24
+        }
+      },
+      "units": {
+        "Pcs": 24
+      },
+      "organization_counts": {
+        "100": 12,
+        "200": 1,
+        "400": 1,
+        "300": 10
+      },
+      "document_status": {
+        "C": 23,
+        "B": 1
+      },
+      "forbid_status": {
+        "A": 24
+      }
+    },
+    "BZJ": {
+      "rows": 4311,
+      "material_properties": {
+        "外购": 4311
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 4311
+        },
+        "FIsPurchase": {
+          "是": 4311
+        },
+        "FIsSale": {
+          "是": 4311
+        },
+        "FIsProduce": {
+          "否": 4311
+        },
+        "FIsSubContract": {
+          "否": 4311
+        },
+        "FIsAsset": {
+          "否": 4311
+        }
+      },
+      "units": {
+        "Pcs": 4302,
+        "套": 9
+      },
+      "organization_counts": {
+        "200": 2681,
+        "400": 1630
+      },
+      "document_status": {
+        "C": 4310,
+        "D": 1
+      },
+      "forbid_status": {
+        "A": 4310,
+        "B": 1
+      }
+    },
+    "DZ": {
+      "rows": 465,
+      "material_properties": {
+        "外购": 465
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 465
+        },
+        "FIsPurchase": {
+          "是": 465
+        },
+        "FIsSale": {
+          "是": 465
+        },
+        "FIsProduce": {
+          "否": 465
+        },
+        "FIsSubContract": {
+          "否": 465
+        },
+        "FIsAsset": {
+          "否": 465
+        }
+      },
+      "units": {
+        "Pcs": 465
+      },
+      "organization_counts": {
+        "200": 291,
+        "400": 174
+      },
+      "document_status": {
+        "C": 464,
+        "D": 1
+      },
+      "forbid_status": {
+        "A": 464,
+        "B": 1
+      }
+    },
+    "JRQ": {
+      "rows": 37,
+      "material_properties": {
+        "外购": 37
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 37
+        },
+        "FIsPurchase": {
+          "是": 37
+        },
+        "FIsSale": {
+          "是": 37
+        },
+        "FIsProduce": {
+          "否": 37
+        },
+        "FIsSubContract": {
+          "否": 37
+        },
+        "FIsAsset": {
+          "否": 37
+        }
+      },
+      "units": {
+        "Pcs": 37
+      },
+      "organization_counts": {
+        "200": 19,
+        "400": 18
+      },
+      "document_status": {
+        "C": 37
+      },
+      "forbid_status": {
+        "A": 37
+      }
+    },
+    "JZ": {
+      "rows": 63,
+      "material_properties": {
+        "外购": 63
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 63
+        },
+        "FIsPurchase": {
+          "是": 63
+        },
+        "FIsSale": {
+          "是": 63
+        },
+        "FIsProduce": {
+          "否": 63
+        },
+        "FIsSubContract": {
+          "否": 63
+        },
+        "FIsAsset": {
+          "否": 63
+        }
+      },
+      "units": {
+        "Pcs": 63
+      },
+      "organization_counts": {
+        "200": 34,
+        "400": 29
+      },
+      "document_status": {
+        "C": 63
+      },
+      "forbid_status": {
+        "A": 63
+      }
+    },
+    "LS": {
+      "rows": 1122,
+      "material_properties": {
+        "外购": 1122
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 1122
+        },
+        "FIsPurchase": {
+          "是": 1122
+        },
+        "FIsSale": {
+          "是": 1122
+        },
+        "FIsProduce": {
+          "否": 1122
+        },
+        "FIsSubContract": {
+          "否": 1122
+        },
+        "FIsAsset": {
+          "否": 1122
+        }
+      },
+      "units": {
+        "Pcs": 1122
+      },
+      "organization_counts": {
+        "200": 642,
+        "400": 480
+      },
+      "document_status": {
+        "C": 1120,
+        "D": 2
+      },
+      "forbid_status": {
+        "A": 1122
+      }
+    },
+    "SL": {
+      "rows": 817,
+      "material_properties": {
+        "外购": 817
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 817
+        },
+        "FIsPurchase": {
+          "是": 817
+        },
+        "FIsSale": {
+          "是": 817
+        },
+        "FIsProduce": {
+          "否": 817
+        },
+        "FIsSubContract": {
+          "否": 817
+        },
+        "FIsAsset": {
+          "否": 817
+        }
+      },
+      "units": {
+        "Pcs": 721,
+        "米": 2,
+        "个": 94
+      },
+      "organization_counts": {
+        "200": 505,
+        "400": 312
+      },
+      "document_status": {
+        "C": 816,
+        "D": 1
+      },
+      "forbid_status": {
+        "A": 817
+      }
+    },
+    "XD": {
+      "rows": 938,
+      "material_properties": {
+        "外购": 938
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 938
+        },
+        "FIsPurchase": {
+          "是": 938
+        },
+        "FIsSale": {
+          "是": 938
+        },
+        "FIsProduce": {
+          "否": 938
+        },
+        "FIsSubContract": {
+          "否": 938
+        },
+        "FIsAsset": {
+          "否": 938
+        }
+      },
+      "units": {
+        "Pcs": 938
+      },
+      "organization_counts": {
+        "200": 517,
+        "400": 421
+      },
+      "document_status": {
+        "C": 937,
+        "B": 1
+      },
+      "forbid_status": {
+        "A": 938
+      }
+    },
+    "XHP": {
+      "rows": 2341,
+      "material_properties": {
+        "外购": 2341
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 2341
+        },
+        "FIsPurchase": {
+          "是": 2341
+        },
+        "FIsSale": {
+          "是": 2341
+        },
+        "FIsProduce": {
+          "否": 2341
+        },
+        "FIsSubContract": {
+          "否": 2341
+        },
+        "FIsAsset": {
+          "否": 2341
+        }
+      },
+      "units": {
+        "Pcs": 2125,
+        "千克": 30,
+        "套": 49,
+        "米": 17,
+        "个": 100,
+        "包": 8,
+        "副": 4,
+        "升": 2,
+        "台": 6
+      },
+      "organization_counts": {
+        "200": 1457,
+        "100": 8,
+        "400": 875,
+        "300": 1
+      },
+      "document_status": {
+        "C": 2340,
+        "D": 1
+      },
+      "forbid_status": {
+        "A": 2334,
+        "B": 7
+      }
+    },
+    "YB": {
+      "rows": 3367,
+      "material_properties": {
+        "自制": 2520,
+        "外购": 847
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 3367
+        },
+        "FIsPurchase": {
+          "是": 1359,
+          "否": 2008
+        },
+        "FIsSale": {
+          "是": 3367
+        },
+        "FIsProduce": {
+          "是": 2518,
+          "否": 849
+        },
+        "FIsSubContract": {
+          "是": 504,
+          "否": 2863
+        },
+        "FIsAsset": {
+          "否": 3353,
+          "是": 14
+        }
+      },
+      "units": {
+        "副": 3363,
+        "Pcs": 4
+      },
+      "organization_counts": {
+        "200": 1687,
+        "400": 1680
+      },
+      "document_status": {
+        "C": 3367
+      },
+      "forbid_status": {
+        "A": 3367
+      }
+    },
+    "BZLH": {
+      "rows": 18,
+      "material_properties": {
+        "外购": 18
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 18
+        },
+        "FIsPurchase": {
+          "是": 18
+        },
+        "FIsSale": {
+          "是": 18
+        },
+        "FIsProduce": {
+          "否": 18
+        },
+        "FIsSubContract": {
+          "否": 18
+        },
+        "FIsAsset": {
+          "否": 18
+        }
+      },
+      "units": {
+        "Pcs": 16,
+        "千克": 2
+      },
+      "organization_counts": {
+        "200": 7,
+        "100": 2,
+        "400": 7,
+        "300": 2
+      },
+      "document_status": {
+        "C": 18
+      },
+      "forbid_status": {
+        "A": 18
+      }
+    },
+    "006": {
+      "rows": 505,
+      "material_properties": {
+        "资产": 487,
+        "外购": 18
+      },
+      "flags": {
+        "FIsInventory": {
+          "否": 487,
+          "是": 18
+        },
+        "FIsPurchase": {
+          "是": 505
+        },
+        "FIsSale": {
+          "否": 487,
+          "是": 18
+        },
+        "FIsProduce": {
+          "否": 505
+        },
+        "FIsSubContract": {
+          "否": 505
+        },
+        "FIsAsset": {
+          "是": 489,
+          "否": 16
+        }
+      },
+      "units": {
+        "Pcs": 91,
+        "副": 28,
+        "套": 8,
+        "个": 20,
+        "台": 352,
+        "辆": 2,
+        "米": 4
+      },
+      "organization_counts": {
+        "100": 247,
+        "200": 19,
+        "400": 14,
+        "300": 225
+      },
+      "document_status": {
+        "C": 490,
+        "Z": 15
+      },
+      "forbid_status": {
+        "A": 505
+      }
+    },
+    "007": {
+      "rows": 55,
+      "material_properties": {
+        "外购": 55
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 55
+        },
+        "FIsPurchase": {
+          "是": 55
+        },
+        "FIsSale": {
+          "是": 55
+        },
+        "FIsProduce": {
+          "否": 55
+        },
+        "FIsSubContract": {
+          "否": 55
+        },
+        "FIsAsset": {
+          "否": 55
+        }
+      },
+      "units": {
+        "Pcs": 49,
+        "个": 6
+      },
+      "organization_counts": {
+        "100": 19,
+        "200": 13,
+        "400": 5,
+        "300": 18
+      },
+      "document_status": {
+        "C": 50,
+        "Z": 5
+      },
+      "forbid_status": {
+        "A": 55
+      }
+    },
+    "TPC": {
+      "rows": 2,
+      "material_properties": {
+        "外购": 2
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 2
+        },
+        "FIsPurchase": {
+          "是": 2
+        },
+        "FIsSale": {
+          "是": 2
+        },
+        "FIsProduce": {
+          "否": 2
+        },
+        "FIsSubContract": {
+          "否": 2
+        },
+        "FIsAsset": {
+          "否": 2
+        }
+      },
+      "units": {
+        "千克": 2
+      },
+      "organization_counts": {
+        "100": 1,
+        "300": 1
+      },
+      "document_status": {
+        "C": 2
+      },
+      "forbid_status": {
+        "A": 2
+      }
+    },
+    "HIPS": {
+      "rows": 2,
+      "material_properties": {
+        "外购": 2
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 2
+        },
+        "FIsPurchase": {
+          "是": 2
+        },
+        "FIsSale": {
+          "是": 2
+        },
+        "FIsProduce": {
+          "否": 2
+        },
+        "FIsSubContract": {
+          "否": 2
+        },
+        "FIsAsset": {
+          "否": 2
+        }
+      },
+      "units": {
+        "千克": 2
+      },
+      "organization_counts": {
+        "100": 1,
+        "300": 1
+      },
+      "document_status": {
+        "C": 2
+      },
+      "forbid_status": {
+        "A": 2
+      }
+    },
+    "PTS": {
+      "rows": 2,
+      "material_properties": {
+        "外购": 2
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 2
+        },
+        "FIsPurchase": {
+          "是": 2
+        },
+        "FIsSale": {
+          "是": 2
+        },
+        "FIsProduce": {
+          "否": 2
+        },
+        "FIsSubContract": {
+          "否": 2
+        },
+        "FIsAsset": {
+          "否": 2
+        }
+      },
+      "units": {
+        "千克": 2
+      },
+      "organization_counts": {
+        "100": 1,
+        "300": 1
+      },
+      "document_status": {
+        "C": 2
+      },
+      "forbid_status": {
+        "A": 2
+      }
+    },
+    "008": {
+      "rows": 57,
+      "material_properties": {
+        "费用": 57
+      },
+      "flags": {
+        "FIsInventory": {
+          "否": 57
+        },
+        "FIsPurchase": {
+          "是": 57
+        },
+        "FIsSale": {
+          "否": 57
+        },
+        "FIsProduce": {
+          "否": 57
+        },
+        "FIsSubContract": {
+          "否": 57
+        },
+        "FIsAsset": {
+          "否": 57
+        }
+      },
+      "units": {
+        "千克": 4,
+        "Pcs": 53
+      },
+      "organization_counts": {
+        "200": 15,
+        "100": 14,
+        "400": 14,
+        "300": 14
+      },
+      "document_status": {
+        "C": 57
+      },
+      "forbid_status": {
+        "A": 57
+      }
+    },
+    "BMC": {
+      "rows": 68,
+      "material_properties": {
+        "外购": 68
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 68
+        },
+        "FIsPurchase": {
+          "是": 68
+        },
+        "FIsSale": {
+          "是": 68
+        },
+        "FIsProduce": {
+          "否": 68
+        },
+        "FIsSubContract": {
+          "否": 68
+        },
+        "FIsAsset": {
+          "否": 68
+        }
+      },
+      "units": {
+        "千克": 68
+      },
+      "organization_counts": {
+        "100": 36,
+        "300": 32
+      },
+      "document_status": {
+        "C": 68
+      },
+      "forbid_status": {
+        "A": 68
+      }
+    },
+    "SMC": {
+      "rows": 5,
+      "material_properties": {
+        "外购": 5
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 5
+        },
+        "FIsPurchase": {
+          "是": 5
+        },
+        "FIsSale": {
+          "是": 5
+        },
+        "FIsProduce": {
+          "否": 5
+        },
+        "FIsSubContract": {
+          "否": 5
+        },
+        "FIsAsset": {
+          "否": 5
+        }
+      },
+      "units": {
+        "千克": 5
+      },
+      "organization_counts": {
+        "100": 3,
+        "300": 2
+      },
+      "document_status": {
+        "C": 5
+      },
+      "forbid_status": {
+        "A": 5
+      }
+    },
+    "009": {
+      "rows": 318,
+      "material_properties": {
+        "自制": 210,
+        "委外": 15,
+        "外购": 93
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 318
+        },
+        "FIsPurchase": {
+          "是": 318
+        },
+        "FIsSale": {
+          "是": 318
+        },
+        "FIsProduce": {
+          "是": 210,
+          "否": 108
+        },
+        "FIsSubContract": {
+          "否": 303,
+          "是": 15
+        },
+        "FIsAsset": {
+          "否": 318
+        }
+      },
+      "units": {
+        "Pcs": 318
+      },
+      "organization_counts": {
+        "100": 159,
+        "300": 159
+      },
+      "document_status": {
+        "C": 157,
+        "D": 1,
+        "B": 1,
+        "Z": 159
+      },
+      "forbid_status": {
+        "A": 318
+      }
+    },
+    "YBPA": {
+      "rows": 181,
+      "material_properties": {
+        "外购": 181
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 181
+        },
+        "FIsPurchase": {
+          "是": 181
+        },
+        "FIsSale": {
+          "是": 181
+        },
+        "FIsProduce": {
+          "否": 181
+        },
+        "FIsSubContract": {
+          "否": 181
+        },
+        "FIsAsset": {
+          "否": 181
+        }
+      },
+      "units": {
+        "千克": 179,
+        "Pcs": 2
+      },
+      "organization_counts": {
+        "100": 100,
+        "300": 81
+      },
+      "document_status": {
+        "C": 181
+      },
+      "forbid_status": {
+        "A": 181
+      }
+    },
+    "DMB": {
+      "rows": 185,
+      "material_properties": {
+        "外购": 185
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 185
+        },
+        "FIsPurchase": {
+          "是": 185
+        },
+        "FIsSale": {
+          "是": 185
+        },
+        "FIsProduce": {
+          "否": 185
+        },
+        "FIsSubContract": {
+          "否": 185
+        },
+        "FIsAsset": {
+          "否": 185
+        }
+      },
+      "units": {
+        "Pcs": 185
+      },
+      "organization_counts": {
+        "200": 105,
+        "400": 80
+      },
+      "document_status": {
+        "C": 185
+      },
+      "forbid_status": {
+        "B": 104,
+        "A": 81
+      }
+    },
+    "YPZY": {
+      "rows": 16,
+      "material_properties": {
+        "外购": 16
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 16
+        },
+        "FIsPurchase": {
+          "是": 16
+        },
+        "FIsSale": {
+          "是": 16
+        },
+        "FIsProduce": {
+          "否": 16
+        },
+        "FIsSubContract": {
+          "否": 16
+        },
+        "FIsAsset": {
+          "否": 16
+        }
+      },
+      "units": {
+        "Pcs": 14,
+        "个": 2
+      },
+      "organization_counts": {
+        "100": 8,
+        "300": 8
+      },
+      "document_status": {
+        "C": 16
+      },
+      "forbid_status": {
+        "A": 16
+      }
+    },
+    "PEI": {
+      "rows": 1,
+      "material_properties": {
+        "外购": 1
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 1
+        },
+        "FIsPurchase": {
+          "是": 1
+        },
+        "FIsSale": {
+          "是": 1
+        },
+        "FIsProduce": {
+          "否": 1
+        },
+        "FIsSubContract": {
+          "否": 1
+        },
+        "FIsAsset": {
+          "否": 1
+        }
+      },
+      "units": {
+        "千克": 1
+      },
+      "organization_counts": {
+        "100": 1
+      },
+      "document_status": {
+        "C": 1
+      },
+      "forbid_status": {
+        "A": 1
+      }
+    }
+  },
+  "unmapped_group_counts": {
+    "<未分组>": 8
+  },
+  "group_definitions": [
+    {
+      "id": 102762,
+      "code": "001",
+      "name": "原材料",
+      "parent_id": 0
+    },
+    {
+      "id": 102763,
+      "code": "002",
+      "name": "半成品",
+      "parent_id": 0
+    },
+    {
+      "id": 102764,
+      "code": "003",
+      "name": "成品",
+      "parent_id": 0
+    },
+    {
+      "id": 102765,
+      "code": "004",
+      "name": "辅料",
+      "parent_id": 0
+    },
+    {
+      "id": 102767,
+      "code": "ABS",
+      "name": "ABS分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102768,
+      "code": "ASA",
+      "name": "ASA分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102769,
+      "code": "FZBL",
+      "name": "辅助拌料",
+      "parent_id": 0
+    },
+    {
+      "id": 102770,
+      "code": "PA",
+      "name": "PA分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102771,
+      "code": "PBT",
+      "name": "PBT分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102772,
+      "code": "PC",
+      "name": "PC分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102773,
+      "code": "PE",
+      "name": "PE分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102774,
+      "code": "PES",
+      "name": "PES分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102775,
+      "code": "PET",
+      "name": "PET分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102776,
+      "code": "PMC",
+      "name": "PMC分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102777,
+      "code": "PMMA",
+      "name": "PMMA分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102778,
+      "code": "POM",
+      "name": "POM分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102779,
+      "code": "PP",
+      "name": "PP分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102780,
+      "code": "PPA",
+      "name": "PPA分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102781,
+      "code": "PPE",
+      "name": "PPE分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102782,
+      "code": "PPO",
+      "name": "PPO分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102783,
+      "code": "PPS",
+      "name": "PPS分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102784,
+      "code": "PS",
+      "name": "PS分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102785,
+      "code": "PVC",
+      "name": "PVC分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102786,
+      "code": "SF",
+      "name": "色粉",
+      "parent_id": 0
+    },
+    {
+      "id": 102787,
+      "code": "SM",
+      "name": "色母",
+      "parent_id": 0
+    },
+    {
+      "id": 102788,
+      "code": "TPE",
+      "name": "TPE分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102789,
+      "code": "TPV",
+      "name": "TPV分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 105821,
+      "code": "TPU",
+      "name": "TPU分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 123622,
+      "code": "SML",
+      "name": "试模料",
+      "parent_id": 102762
+    },
+    {
+      "id": 128337,
+      "code": "005",
+      "name": "五金",
+      "parent_id": 0
+    },
+    {
+      "id": 128338,
+      "code": "BZJ",
+      "name": "标准件",
+      "parent_id": 128337
+    },
+    {
+      "id": 128339,
+      "code": "DZ",
+      "name": "顶针",
+      "parent_id": 128337
+    },
+    {
+      "id": 128340,
+      "code": "JRQ",
+      "name": "加热圈",
+      "parent_id": 128337
+    },
+    {
+      "id": 128341,
+      "code": "JZ",
+      "name": "咀嘴",
+      "parent_id": 128337
+    },
+    {
+      "id": 128342,
+      "code": "LS",
+      "name": "螺丝",
+      "parent_id": 128337
+    },
+    {
+      "id": 128343,
+      "code": "SL",
+      "name": "水路",
+      "parent_id": 128337
+    },
+    {
+      "id": 128344,
+      "code": "XD",
+      "name": "铣刀",
+      "parent_id": 128337
+    },
+    {
+      "id": 128345,
+      "code": "XHP",
+      "name": "消耗品",
+      "parent_id": 128337
+    },
+    {
+      "id": 131294,
+      "code": "YB",
+      "name": "雅博模具",
+      "parent_id": 0
+    },
+    {
+      "id": 136120,
+      "code": "BZLH",
+      "name": "模具标准料号",
+      "parent_id": 128337
+    },
+    {
+      "id": 136200,
+      "code": "006",
+      "name": "固定资产",
+      "parent_id": 0
+    },
+    {
+      "id": 137246,
+      "code": "007",
+      "name": "周转性物品",
+      "parent_id": 0
+    },
+    {
+      "id": 138607,
+      "code": "TPC",
+      "name": "TPC分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 139070,
+      "code": "HIPS",
+      "name": "HIPS分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 156563,
+      "code": "PTS",
+      "name": "PTS(分组)",
+      "parent_id": 102762
+    },
+    {
+      "id": 174943,
+      "code": "008",
+      "name": "模具加工费",
+      "parent_id": 0
+    },
+    {
+      "id": 313259,
+      "code": "BMC",
+      "name": "BMC分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 363695,
+      "code": "SMC",
+      "name": "SMC分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 374142,
+      "code": "009",
+      "name": "浙江代工",
+      "parent_id": 0
+    },
+    {
+      "id": 430460,
+      "code": "YBPA",
+      "name": "YBPA（分组）",
+      "parent_id": 102762
+    },
+    {
+      "id": 560730,
+      "code": "DMB",
+      "name": "电木",
+      "parent_id": 128337
+    },
+    {
+      "id": 699466,
+      "code": "YPZY",
+      "name": "送样包材",
+      "parent_id": 102765
+    },
+    {
+      "id": 867047,
+      "code": "PEI",
+      "name": "PEI分组",
+      "parent_id": 102762
+    }
+  ],
+  "saved_business_names_codes_prices": false,
+  "writes_to_kingdee_or_odoo": false
+}

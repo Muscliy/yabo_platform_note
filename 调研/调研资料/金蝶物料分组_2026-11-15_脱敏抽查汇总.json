@@ -1,0 +1,518 @@
+{
+  "date": "2026-11-15",
+  "scope": "默认账套接口可见记录；每根组按内码升序前50条组织档案，非随机抽样、非全量、未按跨组织实体去重",
+  "field_keys": [
+    "FMATERIALID",
+    "FMaterialGroup.FNumber",
+    "FErpClsID",
+    "FIsInventory",
+    "FIsPurchase",
+    "FIsSale",
+    "FIsProduce",
+    "FIsSubContract",
+    "FIsAsset",
+    "FBaseUnitId.FName",
+    "FName"
+  ],
+  "root_groups": [
+    {
+      "root_code": "001",
+      "root_name": "原材料",
+      "sample_size": 50,
+      "sample_cap": 50,
+      "material_properties": {
+        "外购": 50
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 50
+        },
+        "FIsPurchase": {
+          "是": 50
+        },
+        "FIsSale": {
+          "是": 50
+        },
+        "FIsProduce": {
+          "否": 50
+        },
+        "FIsSubContract": {
+          "否": 50
+        },
+        "FIsAsset": {
+          "否": 50
+        }
+      },
+      "units": {
+        "千克": 50
+      },
+      "name_keyword_counts": {},
+      "sampled_leaf_groups": {
+        "ABS": 18,
+        "ASA": 2,
+        "PA": 30
+      }
+    },
+    {
+      "root_code": "002",
+      "root_name": "半成品",
+      "sample_size": 50,
+      "sample_cap": 50,
+      "material_properties": {
+        "自制": 50
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 50
+        },
+        "FIsPurchase": {
+          "否": 50
+        },
+        "FIsSale": {
+          "是": 50
+        },
+        "FIsProduce": {
+          "是": 50
+        },
+        "FIsSubContract": {
+          "是": 49,
+          "否": 1
+        },
+        "FIsAsset": {
+          "否": 50
+        }
+      },
+      "units": {
+        "Pcs": 50
+      },
+      "name_keyword_counts": {},
+      "sampled_leaf_groups": {
+        "002": 50
+      }
+    },
+    {
+      "root_code": "003",
+      "root_name": "成品",
+      "sample_size": 50,
+      "sample_cap": 50,
+      "material_properties": {
+        "自制": 50
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 50
+        },
+        "FIsPurchase": {
+          "否": 50
+        },
+        "FIsSale": {
+          "是": 50
+        },
+        "FIsProduce": {
+          "是": 50
+        },
+        "FIsSubContract": {
+          "否": 50
+        },
+        "FIsAsset": {
+          "否": 50
+        }
+      },
+      "units": {
+        "Pcs": 50
+      },
+      "name_keyword_counts": {},
+      "sampled_leaf_groups": {
+        "003": 50
+      }
+    },
+    {
+      "root_code": "004",
+      "root_name": "辅料",
+      "sample_size": 50,
+      "sample_cap": 50,
+      "material_properties": {
+        "外购": 50
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 50
+        },
+        "FIsPurchase": {
+          "是": 50
+        },
+        "FIsSale": {
+          "是": 50
+        },
+        "FIsProduce": {
+          "否": 50
+        },
+        "FIsSubContract": {
+          "否": 50
+        },
+        "FIsAsset": {
+          "否": 50
+        }
+      },
+      "units": {
+        "Pcs": 45,
+        "套": 1,
+        "千克": 4
+      },
+      "name_keyword_counts": {
+        "包装": 5
+      },
+      "sampled_leaf_groups": {
+        "004": 50
+      }
+    },
+    {
+      "root_code": "005",
+      "root_name": "五金",
+      "sample_size": 50,
+      "sample_cap": 50,
+      "material_properties": {
+        "外购": 50
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 50
+        },
+        "FIsPurchase": {
+          "是": 50
+        },
+        "FIsSale": {
+          "是": 50
+        },
+        "FIsProduce": {
+          "否": 50
+        },
+        "FIsSubContract": {
+          "否": 50
+        },
+        "FIsAsset": {
+          "否": 50
+        }
+      },
+      "units": {
+        "Pcs": 50
+      },
+      "name_keyword_counts": {
+        "螺丝": 1
+      },
+      "sampled_leaf_groups": {
+        "BZJ": 50
+      }
+    },
+    {
+      "root_code": "006",
+      "root_name": "固定资产",
+      "sample_size": 50,
+      "sample_cap": 50,
+      "material_properties": {
+        "资产": 48,
+        "外购": 2
+      },
+      "flags": {
+        "FIsInventory": {
+          "否": 48,
+          "是": 2
+        },
+        "FIsPurchase": {
+          "是": 50
+        },
+        "FIsSale": {
+          "否": 48,
+          "是": 2
+        },
+        "FIsProduce": {
+          "否": 50
+        },
+        "FIsSubContract": {
+          "否": 50
+        },
+        "FIsAsset": {
+          "是": 48,
+          "否": 2
+        }
+      },
+      "units": {
+        "Pcs": 11,
+        "副": 7,
+        "套": 1,
+        "个": 3,
+        "台": 28
+      },
+      "name_keyword_counts": {
+        "模具": 6
+      },
+      "sampled_leaf_groups": {
+        "006": 50
+      }
+    },
+    {
+      "root_code": "007",
+      "root_name": "周转性物品",
+      "sample_size": 50,
+      "sample_cap": 50,
+      "material_properties": {
+        "外购": 50
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 50
+        },
+        "FIsPurchase": {
+          "是": 50
+        },
+        "FIsSale": {
+          "是": 50
+        },
+        "FIsProduce": {
+          "否": 50
+        },
+        "FIsSubContract": {
+          "否": 50
+        },
+        "FIsAsset": {
+          "否": 50
+        }
+      },
+      "units": {
+        "Pcs": 44,
+        "个": 6
+      },
+      "name_keyword_counts": {},
+      "sampled_leaf_groups": {
+        "007": 50
+      }
+    },
+    {
+      "root_code": "008",
+      "root_name": "模具加工费",
+      "sample_size": 50,
+      "sample_cap": 50,
+      "material_properties": {
+        "费用": 50
+      },
+      "flags": {
+        "FIsInventory": {
+          "否": 50
+        },
+        "FIsPurchase": {
+          "是": 50
+        },
+        "FIsSale": {
+          "否": 50
+        },
+        "FIsProduce": {
+          "否": 50
+        },
+        "FIsSubContract": {
+          "否": 50
+        },
+        "FIsAsset": {
+          "否": 50
+        }
+      },
+      "units": {
+        "千克": 4,
+        "Pcs": 46
+      },
+      "name_keyword_counts": {},
+      "sampled_leaf_groups": {
+        "008": 50
+      }
+    },
+    {
+      "root_code": "009",
+      "root_name": "浙江代工",
+      "sample_size": 50,
+      "sample_cap": 50,
+      "material_properties": {
+        "自制": 49,
+        "委外": 1
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 50
+        },
+        "FIsPurchase": {
+          "是": 50
+        },
+        "FIsSale": {
+          "是": 50
+        },
+        "FIsProduce": {
+          "是": 49,
+          "否": 1
+        },
+        "FIsSubContract": {
+          "否": 49,
+          "是": 1
+        },
+        "FIsAsset": {
+          "否": 50
+        }
+      },
+      "units": {
+        "Pcs": 50
+      },
+      "name_keyword_counts": {},
+      "sampled_leaf_groups": {
+        "009": 50
+      }
+    },
+    {
+      "root_code": "FZBL",
+      "root_name": "辅助拌料",
+      "sample_size": 12,
+      "sample_cap": 50,
+      "material_properties": {
+        "外购": 12
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 12
+        },
+        "FIsPurchase": {
+          "是": 12
+        },
+        "FIsSale": {
+          "是": 12
+        },
+        "FIsProduce": {
+          "否": 12
+        },
+        "FIsSubContract": {
+          "否": 12
+        },
+        "FIsAsset": {
+          "否": 12
+        }
+      },
+      "units": {
+        "千克": 12
+      },
+      "name_keyword_counts": {},
+      "sampled_leaf_groups": {
+        "FZBL": 12
+      }
+    },
+    {
+      "root_code": "SF",
+      "root_name": "色粉",
+      "sample_size": 50,
+      "sample_cap": 50,
+      "material_properties": {
+        "外购": 50
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 50
+        },
+        "FIsPurchase": {
+          "是": 50
+        },
+        "FIsSale": {
+          "是": 50
+        },
+        "FIsProduce": {
+          "否": 50
+        },
+        "FIsSubContract": {
+          "否": 50
+        },
+        "FIsAsset": {
+          "否": 50
+        }
+      },
+      "units": {
+        "包": 50
+      },
+      "name_keyword_counts": {},
+      "sampled_leaf_groups": {
+        "SF": 50
+      }
+    },
+    {
+      "root_code": "SM",
+      "root_name": "色母",
+      "sample_size": 50,
+      "sample_cap": 50,
+      "material_properties": {
+        "外购": 50
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 50
+        },
+        "FIsPurchase": {
+          "是": 50
+        },
+        "FIsSale": {
+          "是": 50
+        },
+        "FIsProduce": {
+          "否": 50
+        },
+        "FIsSubContract": {
+          "否": 50
+        },
+        "FIsAsset": {
+          "否": 50
+        }
+      },
+      "units": {
+        "千克": 47,
+        "Pcs": 3
+      },
+      "name_keyword_counts": {},
+      "sampled_leaf_groups": {
+        "SM": 50
+      }
+    },
+    {
+      "root_code": "YB",
+      "root_name": "雅博模具",
+      "sample_size": 50,
+      "sample_cap": 50,
+      "material_properties": {
+        "自制": 50
+      },
+      "flags": {
+        "FIsInventory": {
+          "是": 50
+        },
+        "FIsPurchase": {
+          "是": 50
+        },
+        "FIsSale": {
+          "是": 50
+        },
+        "FIsProduce": {
+          "是": 50
+        },
+        "FIsSubContract": {
+          "是": 49,
+          "否": 1
+        },
+        "FIsAsset": {
+          "否": 50
+        }
+      },
+      "units": {
+        "副": 50
+      },
+      "name_keyword_counts": {
+        "修模": 10,
+        "模具": 1
+      },
+      "sampled_leaf_groups": {
+        "YB": 50
+      }
+    }
+  ],
+  "record_names_and_codes_saved": false,
+  "writes_to_kingdee_or_odoo": false
+}

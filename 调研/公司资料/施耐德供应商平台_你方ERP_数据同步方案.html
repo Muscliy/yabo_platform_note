@@ -1,0 +1,101 @@
+<svg role="img" width="100%" viewBox="0 0 680 600">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#534AB7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#3B6D11" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#854F0B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <title>施耐德供应商平台 → 你方ERP 数据同步方案</title>
+  <desc>展示施耐德供应商可以通过的三条数据同步路径：EDI标准化通道、Partner REST API、SupplyOn Web端自动化</desc>
+
+  <text class="th" x="340" y="26" text-anchor="middle" fill="#26215C" font-size="14">施耐德供应商平台 → 你的ERP：三条数据同步路径</text>
+
+  <!-- Left: Schneider side -->
+  <rect x="40" y="42" width="280" height="115" rx="14" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="0.5"/>
+  <text class="th" x="180" y="66" text-anchor="middle" dominant-baseline="central" fill="#2C2C2A" font-size="13">施耐德 Schneider Electric</text>
+
+  <rect x="60" y="78" width="110" height="32" rx="6" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.5"/>
+  <text class="ts" x="115" y="96" text-anchor="middle" dominant-baseline="central" fill="#534AB7" font-size="11">SAP / ERP</text>
+
+  <rect x="185" y="78" width="120" height="32" rx="6" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.5"/>
+  <text class="ts" x="245" y="96" text-anchor="middle" dominant-baseline="central" fill="#534AB7" font-size="11">mySE / Exchange</text>
+
+  <rect x="60" y="118" width="245" height="28" rx="6" fill="#D3D1C7" stroke="#B4B2A9" stroke-width="0.5"/>
+  <text class="ts" x="182" y="134" text-anchor="middle" dominant-baseline="central" fill="#444441" font-size="11">采购订单 · 预测 · 交付计划 · 质量 · 付款</text>
+
+  <!-- Middle: SupplyOn -->
+  <rect x="355" y="42" width="130" height="115" rx="14" fill="#E6F1FB" stroke="#85B7EB" stroke-width="0.5"/>
+  <text class="th" x="420" y="66" text-anchor="middle" dominant-baseline="central" fill="#0C447C" font-size="13">SupplyOn</text>
+  <text class="ts" x="420" y="88" text-anchor="middle" dominant-baseline="central" fill="#378ADD" font-size="11">SSP-SCM 2.0</text>
+  <text class="ts" x="420" y="108" text-anchor="middle" dominant-baseline="central" fill="#185FA5" font-size="11">供应商协同门户</text>
+  <text class="ts" x="420" y="128" text-anchor="middle" dominant-baseline="central" fill="#888780" font-size="11">45€/月 Web · 90€/月 EDI</text>
+
+  <!-- Arrow SE → SupplyOn -->
+  <line x1="320" y1="100" x2="355" y2="100" stroke="#534AB7" stroke-width="1" marker-end="url(#arrow)"/>
+
+  <!-- Three paths -->
+  <!-- Path 1: EDI -->
+  <rect x="40" y="200" width="280" height="110" rx="12" fill="#EAF3DE" stroke="#97C459" stroke-width="0.5"/>
+  <text class="th" x="180" y="223" text-anchor="middle" dominant-baseline="central" fill="#27500A" font-size="13">路径一：EDI（推荐）</text>
+  <text class="ts" x="180" y="245" text-anchor="middle" dominant-baseline="central" fill="#3B6D11" font-size="11">ANSI X12 / EDIFACT / XML</text>
+  <text class="ts" x="180" y="265" text-anchor="middle" dominant-baseline="central" fill="#639922" font-size="11">PO(850) ASN(856) Inv(810) Remit(820)</text>
+  <text class="ts" x="180" y="285" text-anchor="middle" dominant-baseline="central" fill="#639922" font-size="11">TrueCommerce / Cleo / 知行软件</text>
+  <text class="ts" x="180" y="300" text-anchor="middle" dominant-baseline="central" fill="#888780" font-size="11">实施周期 4-8周 · 90€/月 + 一次性实施费</text>
+
+  <!-- Path 2: Partner API -->
+  <rect x="355" y="200" width="285" height="110" rx="12" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.5"/>
+  <text class="th" x="497" y="223" text-anchor="middle" dominant-baseline="central" fill="#26215C" font-size="13">路径二：Partner REST API</text>
+  <text class="ts" x="497" y="245" text-anchor="middle" dominant-baseline="central" fill="#534AB7" font-size="11">api-explorer.se.com · OAuth 2.0</text>
+  <text class="ts" x="497" y="265" text-anchor="middle" dominant-baseline="central" fill="#7F77DD" font-size="11">订单状态 · 库存查询 · 产品目录(ETIM10)</text>
+  <text class="ts" x="497" y="285" text-anchor="middle" dominant-baseline="central" fill="#7F77DD" font-size="11">价格查询 · 产品可用性预测</text>
+  <text class="ts" x="497" y="300" text-anchor="middle" dominant-baseline="central" fill="#888780" font-size="11">适合经销商/分销商 · 不适合传统供应商</text>
+
+  <!-- Path 3: Web Automation -->
+  <rect x="40" y="355" width="280" height="90" rx="12" fill="#FAEEDA" stroke="#EF9F27" stroke-width="0.5"/>
+  <text class="th" x="180" y="378" text-anchor="middle" dominant-baseline="central" fill="#633806" font-size="13">路径三：SupplyOn Web 自动化</text>
+  <text class="ts" x="180" y="400" text-anchor="middle" dominant-baseline="central" fill="#854F0B" font-size="11">Web Portal 手动 → RPA 自动抓取</text>
+  <text class="ts" x="180" y="420" text-anchor="middle" dominant-baseline="central" fill="#BA7517" font-size="11">低技术门槛 · 适合试点过渡</text>
+  <text class="ts" x="180" y="435" text-anchor="middle" dominant-baseline="central" fill="#888780" font-size="11">不稳定 · 页面改版即失效</text>
+
+  <!-- Arrow SupplyOn → Paths -->
+  <line x1="420" y1="157" x2="180" y2="200" stroke="#3B6D11" stroke-width="1" marker-end="url(#arrow-green)"/>
+  <line x1="420" y1="157" x2="497" y2="200" stroke="#534AB7" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="420" y1="157" x2="180" y2="355" stroke="#854F0B" stroke-width="1" marker-end="url(#arrow-amber)"/>
+
+  <!-- Right: Supplier ERP -->
+  <rect x="355" y="355" width="285" height="90" rx="12" fill="#FAECE7" stroke="#F0997B" stroke-width="0.5"/>
+  <text class="th" x="497" y="378" text-anchor="middle" dominant-baseline="central" fill="#712B13" font-size="13">你的 ERP 系统</text>
+  <text class="ts" x="497" y="400" text-anchor="middle" dominant-baseline="central" fill="#D85A30" font-size="11">用友 · 金蝶 · SAP B1 · 自定义ERP</text>
+  <text class="ts" x="497" y="420" text-anchor="middle" dominant-baseline="central" fill="#F0997B" font-size="11">数据转换层 → ERP凭证/单据自动创建</text>
+  <text class="ts" x="497" y="435" text-anchor="middle" dominant-baseline="central" fill="#888780" font-size="11">需自建中间件做格式映射</text>
+
+  <!-- Arrows paths → ERP -->
+  <line x1="320" y1="255" x2="355" y2="400" stroke="#3B6D11" stroke-width="1" marker-end="url(#arrow-green)"/>
+  <line x1="497" y1="310" x2="497" y2="355" stroke="#534AB7" stroke-width="1" marker-end="url(#arrow)"/>
+  <line x1="320" y1="400" x2="355" y2="400" stroke="#854F0B" stroke-width="1" marker-end="url(#arrow-amber)"/>
+
+  <!-- Bottom legend -->
+  <rect x="40" y="470" width="600" height="110" rx="12" fill="#F1EFE8" stroke="#D3D1C7" stroke-width="0.5"/>
+  <text class="th" x="340" y="493" text-anchor="middle" dominant-baseline="central" fill="#2C2C2A" font-size="13">实施关键步骤</text>
+
+  <rect x="60" y="508" width="115" height="28" rx="6" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.5"/>
+  <text class="ts" x="117" y="524" text-anchor="middle" dominant-baseline="central" fill="#534AB7" font-size="11">1 联系施耐德KAM</text>
+
+  <rect x="190" y="508" width="115" height="28" rx="6" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.5"/>
+  <text class="ts" x="247" y="524" text-anchor="middle" dominant-baseline="central" fill="#534AB7" font-size="11">2 注册 SupplyOn</text>
+
+  <rect x="320" y="508" width="115" height="28" rx="6" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.5"/>
+  <text class="ts" x="377" y="524" text-anchor="middle" dominant-baseline="central" fill="#534AB7" font-size="11">3 选EDI服务商</text>
+
+  <rect x="450" y="508" width="175" height="28" rx="6" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="0.5"/>
+  <text class="ts" x="537" y="524" text-anchor="middle" dominant-baseline="central" fill="#534AB7" font-size="11">4 EDI→ERP映射开发</text>
+
+  <text class="ts" x="340" y="558" text-anchor="middle" dominant-baseline="central" fill="#888780" font-size="11">供应商联系 SupplyOn: integration-service@supplyon.com · 施耐德EDI团队邮箱由你方KAM提供</text>
+
+</svg>

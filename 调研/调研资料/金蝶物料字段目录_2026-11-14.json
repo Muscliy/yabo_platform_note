@@ -1,0 +1,4274 @@
+{
+  "form_id": "BD_MATERIAL",
+  "metadata_date": "2026-11-14",
+  "fields": [
+    {
+      "key": "FMATERIALID",
+      "name": "物料系统内码",
+      "section": "系统身份",
+      "entity_key": "<system>",
+      "entity_kind": "PrimaryKey",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FDocumentStatus",
+      "name": "数据状态",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "Z",
+          "name": "暂存",
+          "invalid": false
+        },
+        {
+          "code": "A",
+          "name": "创建",
+          "invalid": false
+        },
+        {
+          "code": "B",
+          "name": "审核中",
+          "invalid": false
+        },
+        {
+          "code": "C",
+          "name": "已审核",
+          "invalid": false
+        },
+        {
+          "code": "D",
+          "name": "重新审核",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FForbidStatus",
+      "name": "禁用状态",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "A",
+          "name": "否",
+          "invalid": false
+        },
+        {
+          "code": "B",
+          "name": "是",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FName",
+      "name": "名称",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FNumber",
+      "name": "编码",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FDescription",
+      "name": "描述",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCreateOrgId",
+      "name": "创建组织",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "关联对象",
+      "lookup_form": "ORG_Organizations",
+      "options": []
+    },
+    {
+      "key": "FUseOrgId",
+      "name": "使用组织",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "关联对象",
+      "lookup_form": "ORG_Organizations",
+      "options": []
+    },
+    {
+      "key": "FCreatorId",
+      "name": "创建人",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "关联对象",
+      "lookup_form": "SEC_User",
+      "options": []
+    },
+    {
+      "key": "FModifierId",
+      "name": "修改人",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "关联对象",
+      "lookup_form": "SEC_User",
+      "options": []
+    },
+    {
+      "key": "FCreateDate",
+      "name": "创建日期",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "日期时间",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FModifyDate",
+      "name": "修改日期",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "日期时间",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMnemonicCode",
+      "name": "助记码",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSpecification",
+      "name": "规格型号",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FForbidderId",
+      "name": "禁用人",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "关联对象",
+      "lookup_form": "SEC_User",
+      "options": []
+    },
+    {
+      "key": "FForbidDate",
+      "name": "禁用日期",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "日期时间",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FApproveDate",
+      "name": "审核日期",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "日期时间",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FApproverId",
+      "name": "审核人",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "关联对象",
+      "lookup_form": "SEC_User",
+      "options": []
+    },
+    {
+      "key": "FImage1",
+      "name": "图片(数据库)",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "其他",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FOldNumber",
+      "name": "旧物料编码",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMaterialGroup",
+      "name": "物料分组",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BOS_FORMGROUP",
+      "options": []
+    },
+    {
+      "key": "FPLMMaterialId",
+      "name": "PLM物料内码",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMaterialSRC",
+      "name": "物料来源",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "B",
+          "name": "ERP",
+          "invalid": false
+        },
+        {
+          "code": "A",
+          "name": "PLM",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FImageFileServer",
+      "name": "图片(文件服务器)",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FImgStorageType",
+      "name": "图片存储类型",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "B",
+          "name": "图片(文件服务)",
+          "invalid": false
+        },
+        {
+          "code": "A",
+          "name": "图片(数据库)",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FIsSalseByNet",
+      "name": "是否网销",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsAutoAllocate",
+      "name": "自动分配",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSPUID",
+      "name": "SPU信息",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "关联对象",
+      "lookup_form": "CMK_HW_SPUINFO",
+      "options": []
+    },
+    {
+      "key": "FPinYin",
+      "name": "拼音",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FDSMatchByLot",
+      "name": "按批号匹配供需",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FForbidReson",
+      "name": "禁用原因",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FRefStatus",
+      "name": "已使用",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsHandleReserve",
+      "name": "可手工预留",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMulReplaceMaterialId",
+      "name": "销售出库替代物料",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_MATERIAL",
+      "options": []
+    },
+    {
+      "key": "F_jxyb_Decimal",
+      "name": "单重",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "F_jxyb_Decimal1",
+      "name": "计件单价",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "F_jxyb_Text",
+      "name": "客户(已放弃)",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FDEHUNIFICATIONCODS",
+      "name": "除湿条件",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsDehumification",
+      "name": "是否除湿",
+      "section": "物料",
+      "entity_key": "FBillHead",
+      "entity_kind": "HeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FComTypeId_CMK",
+      "name": "商品类型",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "CMK_GoodsType",
+      "options": []
+    },
+    {
+      "key": "FBarCodeHeader_CMK",
+      "name": "条码前缀",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FGoodBarCode_CMK",
+      "name": "主条形码",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FComBrandId_CMK",
+      "name": "品牌",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "CMK_BD_Brand",
+      "options": []
+    },
+    {
+      "key": "FBusinessType_CMK",
+      "name": "经营方式",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BOS_ASSISTANTDATA_SELECT",
+      "options": []
+    },
+    {
+      "key": "FSellMethod_CMK",
+      "name": "售卖方式",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BOS_ASSISTANTDATA_SELECT",
+      "options": []
+    },
+    {
+      "key": "FCurrencyId_CMK",
+      "name": "本位币",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_Currency",
+      "options": []
+    },
+    {
+      "key": "FSaleStatus_CMK",
+      "name": "零售状态",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPurStatus_CMK",
+      "name": "采购状态",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPurPrice_CMK",
+      "name": "采购单价",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSalePrice_CMK",
+      "name": "零售价",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FVIPPrice_CMK",
+      "name": "会员价",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPointsRate_CMK",
+      "name": "积分比率",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FImgFile_CMK",
+      "name": "图片(文件服务器)",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FShoppeID_CMK",
+      "name": "所属专柜",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "CMK_BD_ShoppeInfo",
+      "options": []
+    },
+    {
+      "key": "FLSProPrice",
+      "name": "门店供货价",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMaterialSource",
+      "name": "商品来源",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "CMK_HW_MaterialSource",
+      "options": []
+    },
+    {
+      "key": "FIsControlSal",
+      "name": "是否按区间价控制销售",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FUpPercent",
+      "name": "上调百分比",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FLowerPercent",
+      "name": "下调百分比",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCalculateBase",
+      "name": "计算基数",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "0",
+          "name": "最新入库价",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "实际成本",
+          "invalid": true
+        },
+        {
+          "code": "3",
+          "name": "最新入库成本",
+          "invalid": true
+        },
+        {
+          "code": "2",
+          "name": "参考成本",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FMaxSalPrice_CMK",
+      "name": "最高销售价",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMinSalPrice_CMK",
+      "name": "最低销售价",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsAutoRemove",
+      "name": "组装商品退货是否自动拆卸",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsMailVirtual",
+      "name": "快递费虚拟商品",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsFreeSend",
+      "name": "是否包邮",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "0",
+          "name": "包邮",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "运费模板",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FPriceType",
+      "name": "物流计价方式",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1",
+          "name": "按重量",
+          "invalid": false
+        },
+        {
+          "code": "0",
+          "name": "按件",
+          "invalid": false
+        },
+        {
+          "code": "2",
+          "name": "按体积",
+          "invalid": false
+        },
+        {
+          "code": "3",
+          "name": "按价格",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FLogisticsCount",
+      "name": "物流计量",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FRequestMinPackQty",
+      "name": "零售最小包装量",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMinRequestQty",
+      "name": "门店最低要货量",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FRetailUnitID",
+      "name": "零售单位",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FIsPrinttAg",
+      "name": "是否打印",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsAccessory",
+      "name": "是否辅料",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FTimeUnit",
+      "name": "计时单位",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "M",
+          "name": "分",
+          "invalid": false
+        },
+        {
+          "code": "H",
+          "name": "时",
+          "invalid": false
+        },
+        {
+          "code": "D",
+          "name": "日",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FMinRentDura",
+      "name": "最低租赁时长",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FRentBeginPrice",
+      "name": "租赁起步价",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPricingStep",
+      "name": "计价步长",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FRentStepPrice",
+      "name": "租赁步长单价",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FRentFreeDura",
+      "name": "免租时长",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FDepositAmount",
+      "name": "押金金额",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FUploadSkuImage",
+      "name": "是否上传SKU图片",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCMKMINDISCOUNTRATE",
+      "name": "销售价格最低折扣率",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPlanPrice",
+      "name": "单位订金",
+      "section": "零售特性",
+      "entity_key": "FSubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCodeType_CMK",
+      "name": "条形码类型",
+      "section": "条形码",
+      "entity_key": "FBarCodeEntity_CMK",
+      "entity_kind": "EntryEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1",
+          "name": "辅助",
+          "invalid": false
+        },
+        {
+          "code": "0",
+          "name": "默认",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FBarCode_CMK",
+      "name": "条形码",
+      "section": "条形码",
+      "entity_key": "FBarCodeEntity_CMK",
+      "entity_kind": "EntryEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FUnitId_CMK",
+      "name": "计量单位",
+      "section": "条形码",
+      "entity_key": "FBarCodeEntity_CMK",
+      "entity_kind": "EntryEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FVIPCardLevel_CMK",
+      "name": "会员卡级别",
+      "section": "条形码",
+      "entity_key": "FBarCodeEntity_CMK",
+      "entity_kind": "EntryEntity",
+      "type": "关联对象",
+      "lookup_form": "CMK_VIP_CardLevel",
+      "options": []
+    },
+    {
+      "key": "FPrice_CMK",
+      "name": "零售价",
+      "section": "条形码",
+      "entity_key": "FBarCodeEntity_CMK",
+      "entity_kind": "EntryEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FRemarks_CMK",
+      "name": "备注",
+      "section": "条形码",
+      "entity_key": "FBarCodeEntity_CMK",
+      "entity_kind": "EntryEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FVIPPrice",
+      "name": "会员价",
+      "section": "条形码",
+      "entity_key": "FBarCodeEntity_CMK",
+      "entity_kind": "EntryEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FProPrice",
+      "name": "门店供货价",
+      "section": "条形码",
+      "entity_key": "FBarCodeEntity_CMK",
+      "entity_kind": "EntryEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FBarcodePlanPrice",
+      "name": "单位订金",
+      "section": "条形码",
+      "entity_key": "FBarCodeEntity_CMK",
+      "entity_kind": "EntryEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSpecAttrCategoryID",
+      "name": "规格属性类别",
+      "section": "规格属性列表",
+      "entity_key": "FSpecialAttributeEntity",
+      "entity_kind": "EntryEntity",
+      "type": "关联对象",
+      "lookup_form": "CMK_HuaWei_SpecAttrCategory",
+      "options": []
+    },
+    {
+      "key": "FSpecialAttributeID",
+      "name": "规格属性",
+      "section": "规格属性列表",
+      "entity_key": "FSpecialAttributeEntity",
+      "entity_kind": "EntryEntity",
+      "type": "关联对象",
+      "lookup_form": "CMK_HuaWei_SpecialAttribute",
+      "options": []
+    },
+    {
+      "key": "FErpClsID",
+      "name": "物料属性",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "10",
+          "name": "资产",
+          "invalid": false
+        },
+        {
+          "code": "9",
+          "name": "配置",
+          "invalid": false
+        },
+        {
+          "code": "2",
+          "name": "自制",
+          "invalid": false
+        },
+        {
+          "code": "11",
+          "name": "费用",
+          "invalid": false
+        },
+        {
+          "code": "12",
+          "name": "模型",
+          "invalid": false
+        },
+        {
+          "code": "5",
+          "name": "虚拟",
+          "invalid": false
+        },
+        {
+          "code": "7",
+          "name": "一次性",
+          "invalid": false
+        },
+        {
+          "code": "13",
+          "name": "产品系列",
+          "invalid": false
+        },
+        {
+          "code": "3",
+          "name": "委外",
+          "invalid": false
+        },
+        {
+          "code": "4",
+          "name": "特征",
+          "invalid": false
+        },
+        {
+          "code": "6",
+          "name": "服务",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "外购",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FIsInventory",
+      "name": "允许库存",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsSale",
+      "name": "允许销售",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsAsset",
+      "name": "允许转资产",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsSubContract",
+      "name": "允许委外",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsProduce",
+      "name": "允许生产",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsPurchase",
+      "name": "允许采购",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsRealTimeAccout",
+      "name": "即时核算",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FBaseUnitId",
+      "name": "基本单位",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FTaxType",
+      "name": "税分类",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BOS_ASSISTANTDATA_SELECT",
+      "options": []
+    },
+    {
+      "key": "FTypeID",
+      "name": "物料分类",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "其他",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCategoryID",
+      "name": "存货类别",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_MATERIALCATEGORY",
+      "options": []
+    },
+    {
+      "key": "FTaxRateId",
+      "name": "默认税率",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_TaxRate",
+      "options": []
+    },
+    {
+      "key": "FBARCODE",
+      "name": "条码",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FWEIGHTUNITID",
+      "name": "重量单位",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FVOLUMEUNITID",
+      "name": "尺寸单位",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FGROSSWEIGHT",
+      "name": "毛重",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FNETWEIGHT",
+      "name": "净重",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FLENGTH",
+      "name": "长",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FVOLUME",
+      "name": "体积",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FWIDTH",
+      "name": "宽",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FHEIGHT",
+      "name": "高",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCONFIGTYPE",
+      "name": "配置生产",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "A",
+          "name": "自制生产",
+          "invalid": false
+        },
+        {
+          "code": "B",
+          "name": "委外加工",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FSuite",
+      "name": "套件",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1",
+          "name": "是",
+          "invalid": false
+        },
+        {
+          "code": "0",
+          "name": "否",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FCostPriceRate",
+      "name": "结算成本价加减价比例(%)",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FNameEn",
+      "name": "英文名称",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSysModel",
+      "name": "制式",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FColor",
+      "name": "颜色",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSpreadName",
+      "name": "传播名",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMAKEINVOICEPARTY",
+      "name": "开票方",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "0",
+          "name": "店内开票",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "供应商开票",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FFeatureItem",
+      "name": "特征件子项",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1",
+          "name": "单选",
+          "invalid": false
+        },
+        {
+          "code": "2",
+          "name": "多选",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FUseOrgId1",
+      "name": "使用组织",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "ORG_Organizations",
+      "options": []
+    },
+    {
+      "key": "FIsChange",
+      "name": "是否变更中",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "F_bacd_IsBarPrint",
+      "name": "允许条码打印",
+      "section": "基本",
+      "entity_key": "SubHeadEntity",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FStoreUnitID",
+      "name": "库存单位",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FAuxUnitID",
+      "name": "辅助单位",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FStockId",
+      "name": "仓库",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_STOCK",
+      "options": []
+    },
+    {
+      "key": "FIsLockStock",
+      "name": "可锁库",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FBatchRuleID",
+      "name": "批号编码规则",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_LotCodeRule",
+      "options": []
+    },
+    {
+      "key": "FExpUnit",
+      "name": "保质期单位",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "D",
+          "name": "日",
+          "invalid": false
+        },
+        {
+          "code": "M",
+          "name": "月",
+          "invalid": false
+        },
+        {
+          "code": "Y",
+          "name": "年",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FStockPlaceId",
+      "name": "仓位",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FOnlineLife",
+      "name": "在架寿命期",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FExpPeriod",
+      "name": "保质期",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FStoreURNum",
+      "name": "库存单位换算率分子",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FStoreURNom",
+      "name": "库存单位换算率分母",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsBatchManage",
+      "name": "启用批号管理",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsKFPeriod",
+      "name": "启用保质期管理",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsExpParToFlot",
+      "name": "批号附属信息",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsCycleCounting",
+      "name": "启用盘点周期",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsMustCounting",
+      "name": "必盘",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCurrencyId",
+      "name": "币别",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_Currency",
+      "options": []
+    },
+    {
+      "key": "FRefCost",
+      "name": "参考成本",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCountCycle",
+      "name": "盘点周期单位",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "2",
+          "name": "月",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "周",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FCountDay",
+      "name": "盘点周期",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsSNManage",
+      "name": "库存管理",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSNCodeRule",
+      "name": "序列号编码规则",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_LotCodeRule",
+      "options": []
+    },
+    {
+      "key": "FSNUnit",
+      "name": "序列号单位",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FSafeStock",
+      "name": "安全库存（基本单位）",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FReOrderGood",
+      "name": "再订货点（基本单位）",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMinStock",
+      "name": "最小库存（基本单位）",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMaxStock",
+      "name": "最大库存（基本单位）",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FUnitConvertDir",
+      "name": "换算方向",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "2",
+          "name": "辅助单位-->库存单位",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "库存单位-->辅助单位",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FIsEnableMinStock",
+      "name": "启用最小库存",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsEnableSafeStock",
+      "name": "启用安全库存",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsEnableMaxStock",
+      "name": "启用最大库存",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsEnableReOrder",
+      "name": "启用再订货点",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FEconReOrderQty",
+      "name": "经济订货批量（基本单位）",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsSNPRDTracy",
+      "name": "生产追溯",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSNGenerateTime",
+      "name": "序列号生成时机",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "2",
+          "name": "预先生成",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "自动生成",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FSNManageType",
+      "name": "业务范围",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1",
+          "name": "管理每个事物的序列号",
+          "invalid": false
+        },
+        {
+          "code": "2",
+          "name": "仅管理发货序列号",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FBoxStandardQty",
+      "name": "单箱标准数量",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FUseOrgId2",
+      "name": "使用组织",
+      "section": "库存",
+      "entity_key": "SubHeadEntity1",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "ORG_Organizations",
+      "options": []
+    },
+    {
+      "key": "FIsATPCheck",
+      "name": "ATP检查",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSalePriceUnitId",
+      "name": "销售计价单位",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FSaleUnitId",
+      "name": "销售单位",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FIsInvoice",
+      "name": "可开票",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMaxQty",
+      "name": "最大批量",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsReturn",
+      "name": "允许退货",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMinQty",
+      "name": "最小批量",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsReturnPart",
+      "name": "部件可退",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FOrderQty",
+      "name": "起订量",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSalePriceURNom",
+      "name": "销售计价单位换算率分母",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSaleURNum",
+      "name": "销售单位换算率分子",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSalePriceURNum",
+      "name": "销售计价单位换算率分子",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSaleURNom",
+      "name": "销售单位换算率分母",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FOutStockLmtH",
+      "name": "超发上限(%)",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FOutStockLmtL",
+      "name": "超发下限(%)",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FAgentSalReduceRate",
+      "name": "代理销售减价比例(%)",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FAllowPublish",
+      "name": "允许发布到订货平台",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FISAFTERSALE",
+      "name": "启用售后服务",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FISPRODUCTFILES",
+      "name": "生成产品档案",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FISWARRANTED",
+      "name": "是否保修",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FWARRANTY",
+      "name": "保修期",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FWARRANTYUNITID",
+      "name": "保修期单位",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "D",
+          "name": "日",
+          "invalid": false
+        },
+        {
+          "code": "M",
+          "name": "月",
+          "invalid": false
+        },
+        {
+          "code": "Y",
+          "name": "年",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FOutLmtUnit",
+      "name": "超发控制单位",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "SAL",
+          "name": "销售单位",
+          "invalid": false
+        },
+        {
+          "code": "STK",
+          "name": "库存单位",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FTaxCategoryCodeId",
+      "name": "税收分类编码",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "IV_GTTAXCODE",
+      "options": []
+    },
+    {
+      "key": "FSalGroup",
+      "name": "销售分组",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BOS_FORMGROUP",
+      "options": []
+    },
+    {
+      "key": "FTaxDiscountsType",
+      "name": "税收优惠政策类型",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsTaxEnjoy",
+      "name": "享受税收优惠政策",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FUseOrgId3",
+      "name": "使用组织",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "ORG_Organizations",
+      "options": []
+    },
+    {
+      "key": "FUnValidateExpQty",
+      "name": "不参与可发量统计",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCustomBySal",
+      "name": "客户",
+      "section": "销售",
+      "entity_key": "SubHeadEntity2",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_Customer",
+      "options": []
+    },
+    {
+      "key": "FPurchaseUnitId",
+      "name": "采购单位",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FPurchaserId",
+      "name": "采购员",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_BUYER",
+      "options": []
+    },
+    {
+      "key": "FDefaultVendor",
+      "name": "默认供应商",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_Supplier",
+      "options": []
+    },
+    {
+      "key": "FIsSourceControl",
+      "name": "货源控制",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsPR",
+      "name": "需要请购",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FReceiveMinScale",
+      "name": "收货下限比例(%)",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPurchaseGroupId",
+      "name": "采购组",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_OperatorGroup",
+      "options": []
+    },
+    {
+      "key": "FReceiveMaxScale",
+      "name": "收货上限比例(%)",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPurchasePriceUnitId",
+      "name": "采购计价单位",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FIsVendorQualification",
+      "name": "供应商资质",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FReceiveAdvanceDays",
+      "name": "收货提前天数",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FReceiveDelayDays",
+      "name": "收货延迟天数",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPurURNum",
+      "name": "采购单位换算率分子",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPurPriceURNum",
+      "name": "采购计价单位换算率分子",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPurURNom",
+      "name": "采购单位换算率分母",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPurPriceURNom",
+      "name": "采购计价单位换算率分母",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsQuota",
+      "name": "配额管理",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FQuotaType",
+      "name": "配额方式",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "2",
+          "name": "固定供应商",
+          "invalid": false
+        },
+        {
+          "code": "3",
+          "name": "固定比例",
+          "invalid": false
+        },
+        {
+          "code": "4",
+          "name": "价格优先",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "顺序优先",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FAgentPurPlusRate",
+      "name": "代理采购加成比例",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FChargeID",
+      "name": "费用项目",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_Expense",
+      "options": []
+    },
+    {
+      "key": "FMinSplitQty",
+      "name": "最小拆分数量",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FBaseMinSplitQty",
+      "name": "基本单位最小拆分数量",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsVmiBusiness",
+      "name": "VMI业务",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsReturnMaterial",
+      "name": "允许退料",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FEnableSL",
+      "name": "启用商联在线(6.1弃用)",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPurchaseOrgId",
+      "name": "采购组织",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "ORG_Organizations",
+      "options": []
+    },
+    {
+      "key": "FDefBarCodeRuleId",
+      "name": "默认条码规则",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_BarCodeRule",
+      "options": []
+    },
+    {
+      "key": "FPrintCount",
+      "name": "重复打印数",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPOBillTypeId",
+      "name": "采购类型",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BOS_BillType",
+      "options": []
+    },
+    {
+      "key": "FMinPackCount",
+      "name": "最小包装数",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FUseOrgId4",
+      "name": "使用组织",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "ORG_Organizations",
+      "options": []
+    },
+    {
+      "key": "FDailyOutQtySub",
+      "name": "日产量",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FDefaultLineIdSub",
+      "name": "默认产线",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "SUB_LINE",
+      "options": []
+    },
+    {
+      "key": "FIsEnableScheduleSub",
+      "name": "启用日排产",
+      "section": "采购",
+      "entity_key": "SubHeadEntity3",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPlanerID",
+      "name": "计划员",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_PLANNER",
+      "options": []
+    },
+    {
+      "key": "FEOQ",
+      "name": "固定/经济批量",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPlanningStrategy",
+      "name": "计划策略",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1",
+          "name": "MRP",
+          "invalid": false
+        },
+        {
+          "code": "2",
+          "name": "无",
+          "invalid": false
+        },
+        {
+          "code": "0",
+          "name": "MPS",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FOrderPolicy",
+      "name": "订货策略",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "2",
+          "name": "FOQ(固定批量)",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "POQ(期间订货)",
+          "invalid": false
+        },
+        {
+          "code": "0",
+          "name": "LFL(批对批)",
+          "invalid": false
+        },
+        {
+          "code": "3",
+          "name": "ROP(再订货点)",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FPlanWorkshop",
+      "name": "计划区",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "PLN_PLANAREA",
+      "options": []
+    },
+    {
+      "key": "FFixLeadTimeType",
+      "name": "固定提前期单位",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1440",
+          "name": "分",
+          "invalid": false
+        },
+        {
+          "code": "24",
+          "name": "时",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "天",
+          "invalid": false
+        },
+        {
+          "code": "86400",
+          "name": "秒",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FFixLeadTime",
+      "name": "固定提前期",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FVarLeadTimeType",
+      "name": "变动提前期单位",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1440",
+          "name": "分",
+          "invalid": false
+        },
+        {
+          "code": "24",
+          "name": "时",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "天",
+          "invalid": false
+        },
+        {
+          "code": "86400",
+          "name": "秒",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FVarLeadTime",
+      "name": "变动提前期",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCheckLeadTimeType",
+      "name": "检验提前期单位",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1",
+          "name": "天",
+          "invalid": false
+        },
+        {
+          "code": "3",
+          "name": "月",
+          "invalid": false
+        },
+        {
+          "code": "2",
+          "name": "周",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FCheckLeadTime",
+      "name": "检验提前期",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FOrderIntervalTimeType",
+      "name": "订货间隔期单位",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1",
+          "name": "天",
+          "invalid": false
+        },
+        {
+          "code": "3",
+          "name": "月",
+          "invalid": false
+        },
+        {
+          "code": "2",
+          "name": "周",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FOrderIntervalTime",
+      "name": "订货间隔期",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPlanIntervalsDays",
+      "name": "批量拆分间隔天数",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPlanBatchSplitQty",
+      "name": "拆分批量",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPlanTimeZone",
+      "name": "计划时界",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FRequestTimeZone",
+      "name": "需求时界",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsMrpComReq",
+      "name": "MRP计算是否合并需求",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FReserveType",
+      "name": "预留类型",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1",
+          "name": "弱预留",
+          "invalid": false
+        },
+        {
+          "code": "3",
+          "name": "强预留",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FCanLeadDays",
+      "name": "允许提前天数",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FLeadExtendDay",
+      "name": "提前宽限期",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FDelayExtendDay",
+      "name": "延后宽限期",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCanDelayDays",
+      "name": "允许延后天数",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPlanOffsetTimeType",
+      "name": "时间单位",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1440",
+          "name": "分",
+          "invalid": false
+        },
+        {
+          "code": "24",
+          "name": "时",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "天",
+          "invalid": false
+        },
+        {
+          "code": "86400",
+          "name": "秒",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FPlanOffsetTime",
+      "name": "偏置时间",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMinPOQty",
+      "name": "最小订货量",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIncreaseQty",
+      "name": "最小包装量",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMaxPOQty",
+      "name": "最大订货量",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FVarLeadTimeLotSize",
+      "name": "变动提前期批量",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FBaseVarLeadTimeLotSize",
+      "name": "基本变动提前期批量",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPlanGroupId",
+      "name": "计划组",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_OperatorGroup",
+      "options": []
+    },
+    {
+      "key": "FMfgPolicyId",
+      "name": "制造策略",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "PLN_MANUFACTUREPOLICY",
+      "options": []
+    },
+    {
+      "key": "FSupplySourceId",
+      "name": "供应来源",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "PLN_SUPPLYMANAGER",
+      "options": []
+    },
+    {
+      "key": "FTimeFactorId",
+      "name": "时间紧迫系数",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "PLN_PRIORITYCALCULATION",
+      "options": []
+    },
+    {
+      "key": "FQtyFactorId",
+      "name": "数量负荷系数",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "PLN_PRIORITYCALCULATION",
+      "options": []
+    },
+    {
+      "key": "FPlanMode",
+      "name": "计划模式",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1",
+          "name": "MTO",
+          "invalid": false
+        },
+        {
+          "code": "0",
+          "name": "MTS",
+          "invalid": false
+        },
+        {
+          "code": "2",
+          "name": "IHT",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FAllowPartDelay",
+      "name": "预计入库允许部分延后",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FAllowPartAhead",
+      "name": "预计入库允许部分提前",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPlanSafeStockQty",
+      "name": "安全库存",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FATOSchemeId",
+      "name": "ATO预测冲销方案",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "REQ_WRITEOFFSCHEME",
+      "options": []
+    },
+    {
+      "key": "FAccuLeadTime",
+      "name": "累计提前期",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FProductLine",
+      "name": "产品系列",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_MATERIAL",
+      "options": []
+    },
+    {
+      "key": "FWriteOffQty",
+      "name": "冲销数量",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPlanIdent",
+      "name": "计划标识",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BOS_ASSISTANTDATA_SELECT",
+      "options": []
+    },
+    {
+      "key": "FProScheTrackId",
+      "name": "订单进度分组",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BOS_ASSISTANTDATA_SELECT",
+      "options": []
+    },
+    {
+      "key": "FDailyOutQty",
+      "name": "日产量",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsMrpComBill",
+      "name": "MRP计算是否按单合并",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FUseOrgId7",
+      "name": "使用组织",
+      "section": "计划",
+      "entity_key": "SubHeadEntity4",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "ORG_Organizations",
+      "options": []
+    },
+    {
+      "key": "FPickStockId",
+      "name": "发料仓库",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_STOCK",
+      "options": []
+    },
+    {
+      "key": "FBOMUnitId",
+      "name": "子项单位",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FWorkShopId",
+      "name": "生产车间",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_Department",
+      "options": []
+    },
+    {
+      "key": "FIssueType",
+      "name": "发料方式",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1",
+          "name": "直接领料",
+          "invalid": false
+        },
+        {
+          "code": "7",
+          "name": "不发料",
+          "invalid": false
+        },
+        {
+          "code": "3",
+          "name": "调拨领料",
+          "invalid": false
+        },
+        {
+          "code": "4",
+          "name": "调拨倒冲",
+          "invalid": false
+        },
+        {
+          "code": "2",
+          "name": "直接倒冲",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FProduceUnitId",
+      "name": "生产单位",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FIsKitting",
+      "name": "是否关键件",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FDefaultRouting",
+      "name": "默认工艺路线",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "ENG_Route",
+      "options": []
+    },
+    {
+      "key": "FIsCoby",
+      "name": "可为联副产品",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPerUnitStandHour",
+      "name": "标准工时",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FBKFLTime",
+      "name": "倒冲时机",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "3",
+          "name": "入库倒冲",
+          "invalid": false
+        },
+        {
+          "code": "2",
+          "name": "汇报倒冲",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FFinishReceiptOverRate",
+      "name": "入库超收比例(%)",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FFinishReceiptShortRate",
+      "name": "入库欠收比例(%)",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPickBinId",
+      "name": "发料仓位",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "文本",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPrdURNum",
+      "name": "生产单位换算率分子",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FPrdURNom",
+      "name": "生产单位换算率分母",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FBOMURNum",
+      "name": "BOM单位换算率分子",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FBOMURNom",
+      "name": "BOM单位换算率分母",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsMainPrd",
+      "name": "可为主产品",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsCompleteSet",
+      "name": "是否齐套件",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FOverControlMode",
+      "name": "超发控制方式",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "2",
+          "name": "允许超发",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "最小发料批量",
+          "invalid": false
+        },
+        {
+          "code": "4",
+          "name": "按损耗率超发",
+          "invalid": false
+        },
+        {
+          "code": "3",
+          "name": "不允许超发",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FMinIssueQty",
+      "name": "最小发料批量",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FStdLaborPrePareTime",
+      "name": "标准人员准备工时",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FStdLaborProcessTime",
+      "name": "标准人员实作工时",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FStdMachinePrepareTime",
+      "name": "标准机器准备工时",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FStdMachineProcessTime",
+      "name": "标准机器实作工时",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FConsumVolatility",
+      "name": "消耗波动(%)",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsProductLine",
+      "name": "生产线生产",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FProduceBillType",
+      "name": "生产类型",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BOS_BillType",
+      "options": []
+    },
+    {
+      "key": "FOrgTrustBillType",
+      "name": "组织间受托类型",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BOS_BillType",
+      "options": []
+    },
+    {
+      "key": "FISMinIssueQty",
+      "name": "领料考虑最小发料批量",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsECN",
+      "name": "启用ECN",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FMinIssueUnitId",
+      "name": "最小发料批量单位",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FMdlId",
+      "name": "产品模型",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "ENG_PRODUCTMODEL",
+      "options": []
+    },
+    {
+      "key": "FMdlMaterialId",
+      "name": "模型物料",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_MATERIAL",
+      "options": []
+    },
+    {
+      "key": "FLOSSPERCENT",
+      "name": "变动损耗率(%)",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsSNCarryToParent",
+      "name": "序列号携带到父项",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FStandHourUnitId",
+      "name": "工时单位",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1",
+          "name": "时",
+          "invalid": false
+        },
+        {
+          "code": "3600",
+          "name": "秒",
+          "invalid": false
+        },
+        {
+          "code": "60",
+          "name": "分",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FBackFlushType",
+      "name": "倒冲数量",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "1",
+          "name": "主业务单位数量",
+          "invalid": false
+        },
+        {
+          "code": "2",
+          "name": "辅库存单位数量",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FFIXLOSS",
+      "name": "固定损耗",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FUseOrgId6",
+      "name": "使用组织",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "ORG_Organizations",
+      "options": []
+    },
+    {
+      "key": "FIsEnableSchedule",
+      "name": "启用日排产",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FDefaultLineId",
+      "name": "默认产线",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "PRD_LINE",
+      "options": []
+    },
+    {
+      "key": "F_bacd_Integer",
+      "name": "最小生产批量",
+      "section": "生产",
+      "entity_key": "SubHeadEntity5",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsEnable1",
+      "name": "启用",
+      "section": "辅助属性",
+      "entity_key": "FEntityAuxPty",
+      "entity_kind": "EntryEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsMustInput",
+      "name": "必录",
+      "section": "辅助属性",
+      "entity_key": "FEntityAuxPty",
+      "entity_kind": "EntryEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsAffectPrice1",
+      "name": "影响价格",
+      "section": "辅助属性",
+      "entity_key": "FEntityAuxPty",
+      "entity_kind": "EntryEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsAffectPlan1",
+      "name": "影响计划",
+      "section": "辅助属性",
+      "entity_key": "FEntityAuxPty",
+      "entity_kind": "EntryEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsAffectCost1",
+      "name": "影响出库成本",
+      "section": "辅助属性",
+      "entity_key": "FEntityAuxPty",
+      "entity_kind": "EntryEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsComControl",
+      "name": "组合控制",
+      "section": "辅助属性",
+      "entity_key": "FEntityAuxPty",
+      "entity_kind": "EntryEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FAuxPropertyId",
+      "name": "辅助属性",
+      "section": "辅助属性",
+      "entity_key": "FEntityAuxPty",
+      "entity_kind": "EntryEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_AuxPty_Select",
+      "options": []
+    },
+    {
+      "key": "FValueType",
+      "name": "取值方式",
+      "section": "辅助属性",
+      "entity_key": "FEntityAuxPty",
+      "entity_kind": "EntryEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "3",
+          "name": "不需按值设置",
+          "invalid": false
+        },
+        {
+          "code": "2",
+          "name": "严格按值设置",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "优先按值设置",
+          "invalid": false
+        }
+      ]
+    },
+    {
+      "key": "FValueSet",
+      "name": "值设置状态",
+      "section": "辅助属性",
+      "entity_key": "FEntityAuxPty",
+      "entity_kind": "EntryEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FUseOrgId11",
+      "name": "使用组织",
+      "section": "辅助属性",
+      "entity_key": "FEntityAuxPty",
+      "entity_kind": "EntryEntity",
+      "type": "关联对象",
+      "lookup_form": "ORG_Organizations",
+      "options": []
+    },
+    {
+      "key": "FIsEnable",
+      "name": "启用",
+      "section": "库存属性",
+      "entity_key": "FEntityInvPty",
+      "entity_kind": "EntryEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsAffectPrice",
+      "name": "影响价格",
+      "section": "库存属性",
+      "entity_key": "FEntityInvPty",
+      "entity_kind": "EntryEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsAffectPlan",
+      "name": "影响计划",
+      "section": "库存属性",
+      "entity_key": "FEntityInvPty",
+      "entity_kind": "EntryEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsAffectCost",
+      "name": "影响出库成本",
+      "section": "库存属性",
+      "entity_key": "FEntityInvPty",
+      "entity_kind": "EntryEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FInvPtyId",
+      "name": "库存属性",
+      "section": "库存属性",
+      "entity_key": "FEntityInvPty",
+      "entity_kind": "EntryEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_InvPty",
+      "options": []
+    },
+    {
+      "key": "FUseOrgId10",
+      "name": "使用组织",
+      "section": "库存属性",
+      "entity_key": "FEntityInvPty",
+      "entity_kind": "EntryEntity",
+      "type": "关联对象",
+      "lookup_form": "ORG_Organizations",
+      "options": []
+    },
+    {
+      "key": "FSubconUnitId",
+      "name": "委外单位",
+      "section": "委外",
+      "entity_key": "SubHeadEntity7",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FSubconPriceUnitId",
+      "name": "委外计价单位",
+      "section": "委外",
+      "entity_key": "SubHeadEntity7",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_UNIT",
+      "options": []
+    },
+    {
+      "key": "FSUBCONURNUM",
+      "name": "委外单位换算率分子",
+      "section": "委外",
+      "entity_key": "SubHeadEntity7",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSUBCONURNOM",
+      "name": "委外单位换算率分母",
+      "section": "委外",
+      "entity_key": "SubHeadEntity7",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSUBCONPRICEURNUM",
+      "name": "委外计价单位换算率分子",
+      "section": "委外",
+      "entity_key": "SubHeadEntity7",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSUBCONPRICEURNOM",
+      "name": "委外计价单位换算率分母",
+      "section": "委外",
+      "entity_key": "SubHeadEntity7",
+      "entity_kind": "SubHeadEntity",
+      "type": "数值",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FSubBillType",
+      "name": "委外类型",
+      "section": "委外",
+      "entity_key": "SubHeadEntity7",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BOS_BillType",
+      "options": []
+    },
+    {
+      "key": "FUseOrgId8",
+      "name": "使用组织",
+      "section": "委外",
+      "entity_key": "SubHeadEntity7",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "ORG_Organizations",
+      "options": []
+    },
+    {
+      "key": "FCheckProduct",
+      "name": "产品检验",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCheckIncoming",
+      "name": "来料检验",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIncSampSchemeId",
+      "name": "抽样方案",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "QM_SampleScheme",
+      "options": []
+    },
+    {
+      "key": "FIncQcSchemeId",
+      "name": "质检方案",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "QM_QCScheme",
+      "options": []
+    },
+    {
+      "key": "FCheckStock",
+      "name": "库存检验",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FEnableCyclistQCSTK",
+      "name": "启用库存周期复检",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FEnableCyclistQCSTKEW",
+      "name": "启用库存周期复检提醒",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FEWLeadDay",
+      "name": "提醒提前期",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FStockCycle",
+      "name": "复检周期",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "整数",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCheckDelivery",
+      "name": "发货检验",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCheckReturn",
+      "name": "退货检验",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FInspectGroupId",
+      "name": "质检组",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_OperatorGroup",
+      "options": []
+    },
+    {
+      "key": "FInspectorId",
+      "name": "质检员",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "BD_Inspector",
+      "options": []
+    },
+    {
+      "key": "FCheckEntrusted",
+      "name": "受托材料检验",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCheckOther",
+      "name": "其他检验",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FIsFirstInspect",
+      "name": "产品首检",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FUseOrgId5",
+      "name": "使用组织",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "关联对象",
+      "lookup_form": "ORG_Organizations",
+      "options": []
+    },
+    {
+      "key": "FCheckReturnMtrl",
+      "name": "生产退料检验",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FCheckSubRtnMtrl",
+      "name": "委外退料检验",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "布尔",
+      "lookup_form": null,
+      "options": []
+    },
+    {
+      "key": "FFirstQCControlType",
+      "name": "首检控制方式",
+      "section": "质量",
+      "entity_key": "SubHeadEntity6",
+      "entity_kind": "SubHeadEntity",
+      "type": "选项",
+      "lookup_form": null,
+      "options": [
+        {
+          "code": "0",
+          "name": "无",
+          "invalid": false
+        },
+        {
+          "code": "2",
+          "name": "非严格控制",
+          "invalid": false
+        },
+        {
+          "code": "1",
+          "name": "严格控制",
+          "invalid": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>战略与指标：三层结构与两段流程</title>
+<meta name="description" content="yabo 平台战略与指标模块的视觉说明：三层结构、战略流程、指标流程与三个交接点。">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :root {
+    --paper: #f7f8fa;
+    --paper-2: #eef1f5;
+    --ink: #1f2933;
+    --muted: #52606d;
+    --soft: #67707c;
+    --accent: #0b5ed7;
+    --accent-tint: #eef4ff;
+    --rule: rgba(31, 41, 51, 0.12);
+    --rule-solid: #cbd2d9;
+    --font-sans: 'Geist', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+    --font-serif: 'Instrument Serif', 'Noto Serif SC', 'Songti SC', serif;
+    --font-mono: 'Geist Mono', ui-monospace, monospace;
+  }
+  html { background: var(--paper); scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  .frame { max-width: 1500px; margin: 0 auto; padding: 3rem 2rem 2.5rem; }
+  .eyebrow {
+    margin: 0;
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  h1 {
+    margin: 0.55rem 0 0;
+    font-family: var(--font-serif);
+    font-size: 1.9rem;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+    color: var(--ink);
+  }
+  .lede {
+    max-width: 70ch;
+    margin: 1rem 0 0;
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+  .meta {
+    margin: 0.75rem 0 0;
+    color: var(--soft);
+    font-size: 0.78rem;
+    line-height: 1.6;
+  }
+  .mono { font-family: var(--font-mono); }
+  .index {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.5rem;
+    margin-top: 2rem;
+    padding: 0.85rem 0;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+  .index a { color: var(--muted); text-decoration: none; font-size: 0.86rem; line-height: 1.5; }
+  .index a:hover { color: var(--accent); }
+  .index .num { font-family: var(--font-mono); font-size: 0.66rem; color: var(--soft); letter-spacing: 0.08em; margin-right: 0.35rem; }
+
+  .board { scroll-margin-top: 24px; padding-top: 3rem; margin-top: 3rem; border-top: 1px solid var(--rule); }
+  .board:first-of-type { border-top: 0; }
+  .board-head h2 {
+    margin: 0.5rem 0 0;
+    font-family: var(--font-serif);
+    font-size: 1.45rem;
+    font-weight: 400;
+    letter-spacing: -0.005em;
+    line-height: 1.35;
+    color: var(--ink);
+  }
+  .board-head .caption {
+    max-width: 74ch;
+    margin: 0.65rem 0 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+  .diagram-container {
+    width: 100%;
+    margin-top: 1.5rem;
+    overflow-x: auto;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    background: var(--paper-2);
+    padding: 8px;
+  }
+  .diagram-svg { width: 100%; display: block; border-radius: 4px; background: var(--paper); }
+  .diagram-svg.w1000 { min-width: 1000px; }
+  .diagram-svg.w1196 { min-width: 1196px; }
+  .diagram-svg.w1540 { min-width: 1540px; }
+
+  .handoffs { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
+  .handoff-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.9rem; }
+  .handoff-row span {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    background: #fff;
+    padding: 0.6rem 0.85rem;
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.45;
+  }
+  .handoff-row span strong { color: var(--ink); font-weight: 600; }
+
+  .note {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--rule);
+    color: var(--soft);
+    font-size: 0.75rem;
+    line-height: 1.6;
+  }
+
+  .t-exp-name { font-family: var(--font-sans); font-size: 16px; font-weight: 600; fill: #1f2933; }
+  .t-exp-sub { font-family: var(--font-sans); font-size: 12px; font-weight: 400; fill: #52606d; }
+  .t-exp-sub-focal { fill: #0b5ed7; }
+  .t-node { font-family: var(--font-sans); font-size: 12px; font-weight: 600; fill: #1f2933; }
+  .t-node-focal { fill: #0b5ed7; }
+  .t-node-source { fill: #52606d; }
+  .t-sub { font-family: var(--font-sans); font-size: 12px; font-weight: 400; fill: #52606d; }
+  .t-tool { font-family: var(--font-mono); font-size: 9px; font-weight: 400; fill: #67707c; }
+  .t-role { font-family: var(--font-mono); font-size: 7px; font-weight: 600; fill: #1f2933; }
+  .t-role-focal { fill: #0b5ed7; }
+  .t-role-source { fill: #52606d; }
+  .t-chip { font-family: var(--font-mono); font-size: 5px; font-weight: 700; fill: #ffffff; }
+  .t-stepnum { font-family: var(--font-mono); font-size: 10px; font-weight: 600; fill: #1f2933; }
+  .t-stepnum-focal { fill: #0b5ed7; }
+  .t-step { font-family: var(--font-sans); font-size: 12px; font-weight: 600; fill: #52606d; }
+  .t-step-focal { fill: #0b5ed7; }
+  .t-lane { font-family: var(--font-sans); font-size: 12px; font-weight: 600; fill: #1f2933; }
+  .t-lanemod { font-family: var(--font-mono); font-size: 8px; font-weight: 400; fill: #67707c; letter-spacing: 0.06em; }
+  .t-legend { font-family: var(--font-sans); font-size: 12px; font-weight: 400; fill: #52606d; }
+  .t-legend-strong { font-family: var(--font-sans); font-size: 12px; font-weight: 600; fill: #1f2933; }
+  .t-legend-accent { fill: #0b5ed7; }
+  .t-note { font-family: var(--font-sans); font-size: 10px; font-weight: 400; fill: #67707c; }
+
+  .type-block { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
+  .type-block h3 { margin: 0; font-family: var(--font-serif); font-size: 1.2rem; font-weight: 400; color: var(--ink); }
+  .type-lede { max-width: 74ch; margin: 0.5rem 0 0; color: var(--muted); font-size: 0.92rem; line-height: 1.7; }
+  .type-table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--rule); border-radius: 6px; background: #fff; margin-top: 1rem; }
+  .type-table { width: 100%; border-collapse: collapse; min-width: 760px; font-size: 0.85rem; line-height: 1.55; }
+  .type-table th { text-align: left; font-weight: 600; color: var(--ink); background: var(--paper-2); border-bottom: 1px solid var(--rule-solid); padding: 0.55rem 0.65rem; white-space: nowrap; }
+  .type-table td { color: var(--muted); border-bottom: 1px solid var(--rule); padding: 0.55rem 0.65rem; vertical-align: top; }
+  .type-table tr:last-child td { border-bottom: 0; }
+  .type-table td strong { color: var(--ink); }
+  .flow-pills { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 1rem; }
+  .flow-label { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.1em; color: var(--soft); margin-right: 0.2rem; }
+  .flow-pills span:not(.flow-label) { border: 1px solid var(--rule); border-radius: 6px; background: #fff; padding: 0.45rem 0.7rem; color: var(--muted); font-size: 0.82rem; line-height: 1.45; }
+  .flow-pills strong { color: var(--ink); font-weight: 600; }
+
+  @media (max-width: 700px) {
+    .frame { padding: 2rem 1rem 1.75rem; }
+    h1 { font-size: 1.55rem; }
+    .index { gap: 0.3rem 1rem; }
+    .index a { font-size: 0.8rem; }
+  }
+  @media print {
+    @page { size: A4 landscape; margin: 12mm; }
+    .index { display: none; }
+    .board { break-inside: avoid; }
+    .diagram-container { overflow-x: visible; border: 0; padding: 0; background: transparent; }
+    .diagram-svg { min-width: 0; }
+    .diagram-svg.w1000, .diagram-svg.w1196, .diagram-svg.w1540 { min-width: 0; }
+    .type-table-wrap { overflow: visible; }
+    .type-table { min-width: 0; }
+    .type-table tr { break-inside: avoid; }
+    body { background: #fff; }
+    a { color: inherit; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+  <main class="frame" id="top">
+    <header class="page-head">
+      <p class="eyebrow">YABO PLATFORM · STRATEGY &amp; INDICATORS</p>
+      <h1>战略与指标：三层结构与两段流程</h1>
+      <p class="lede">战略定方向，指标定口径，操作产数据。先看三层结构，再看两段流程，最后记住三个交接点。</p>
+      <p class="meta">适用版本：<span class="mono">yabo_strategy 18.0.47.x</span> / <span class="mono">custom_hr_indicator 18.0.2.x</span> ｜ 2026-10-19</p>
+      <nav class="index" aria-label="图目录">
+        <a href="#layers"><span class="num">01</span>三层结构</a>
+        <a href="#strategy"><span class="num">02</span>战略流程</a>
+        <a href="#indicator"><span class="num">03</span>指标流程</a>
+        <a href="#handoffs"><span class="num">04</span>三个交接点</a>
+      </nav>
+    </header>
+
+    <section id="layers" class="board">
+      <div class="board-head">
+        <p class="eyebrow">01 · EXPLODED AXONOMETRIC</p>
+        <h2>三层结构：战略、指标、操作</h2>
+        <p class="caption">三层是同一个系统的三个部分：战略在上，指标在中，操作在下。中间层是交接层。</p>
+      </div>
+      <div class="diagram-container">
+__EXPLODED_SVG__
+      </div>
+    </section>
+
+    <section id="strategy" class="board">
+      <div class="board-head">
+        <p class="eyebrow">02 · PROCESS · SWIMLANE</p>
+        <h2>战略模块：从 SWOT 到目标复盘</h2>
+        <p class="caption">SWOT/TOWS → 年度目标 → 生成根指标 → 根指标填报 → 目标复盘。目标达成率来自公司/部门根指标；员工分配与评分见指标流程。</p>
+      </div>
+      <div class="diagram-container">
+__STRATEGY_SVG__
+      </div>
+    </section>
+
+    <section id="indicator" class="board">
+      <div class="board-head">
+        <p class="eyebrow">03 · PROCESS · SWIMLANE</p>
+        <h2>指标模块：从模板到指标看板</h2>
+        <p class="caption">模板 → 周期指标 → 下发 → 填报 → 自评/评分 → 看板。虚线是来自战略模块的输入。</p>
+      </div>
+      <div class="diagram-container">
+__INDICATOR_SVG__
+      </div>
+      <div class="type-block">
+        <h3>指标特性：八个维度决定怎么走</h3>
+        <p class="type-lede">同一个“指标”，层级、周期、性质、极性、取值、汇总、评分和下发方式不同，生成、下发、填报和算分都会不一样。</p>
+        <div class="type-table-wrap">
+          <table class="type-table">
+            <thead><tr><th>维度</th><th>类型</th><th>怎么工作</th><th>对流程的影响</th></tr></thead>
+            <tbody>
+              <tr><td><strong>层级</strong></td><td>公司 / 部门 / 岗位</td><td>生成根指标，向下分发；部门可再分给子部门</td><td>决定下发对象和权限；员工指标是叶子，实际值不向上汇总</td></tr>
+              <tr><td><strong>周期</strong></td><td>月度 / 季度 / 年度</td><td>月 12 期、季 4 期、年 1 期；年度评分按模板汇总全年</td><td>决定生成行数、看板显示月份、评分周期</td></tr>
+              <tr><td><strong>性质</strong></td><td>定量 / 定性</td><td>定量有保底/目标/挑战；定性固定是/否</td><td>决定填报字段、阈值校验、达成率</td></tr>
+              <tr><td><strong>极性</strong></td><td>正向 / 逆向</td><td>正向越高越好；逆向越低越好</td><td>决定阈值顺序和达成率方向</td></tr>
+              <tr><td><strong>取值</strong></td><td>同步上级 / 独立维护</td><td>同步复制父指标的阈值和实际值，权重仍可单独改；独立保留自己的值</td><td>决定父指标改动是否影响子指标</td></tr>
+              <tr><td><strong>汇总</strong></td><td>总和 / 平均值 / 最高值 / 最低值 / 最新值</td><td>按模板的汇总方式算实际值</td><td>决定期间/年度实际值怎么算</td></tr>
+              <tr><td><strong>评分</strong></td><td>权重制 / 累加制</td><td>权重制按权重折算；累加制各项分数直接相加；首次自评冻结计算方式和权重</td><td>决定总分；自评要求权重合计 100%</td></tr>
+              <tr><td><strong>下发</strong></td><td>开启全年数据 / 自动续建</td><td>下发时可补齐全年；自动续建只跟已生成的上级期间</td><td>决定员工会收到哪些期间</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="flow-pills">
+          <span class="flow-label">下发路径</span>
+          <span><strong>公司指标</strong> → 员工指标</span>
+          <span><strong>部门指标</strong> → 子部门指标 → 员工指标</span>
+          <span><strong>岗位指标</strong> → 员工指标</span>
+          <span><strong>员工指标</strong> 是叶子 → 填报 → 自评 → 评分</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="handoffs" class="handoffs">
+      <p class="eyebrow">04 · 三个交接点</p>
+      <div class="handoff-row">
+        <span><strong>战略目标</strong> → 指标模板</span>
+        <span><strong>下发分配</strong> → 实际填报</span>
+        <span><strong>根指标实际值</strong> → 目标复盘</span>
+      </div>
+    </section>
+
+    <footer class="note">
+      <span>来源：<span class="mono">yabo_strategy</span> / <span class="mono">custom_hr_indicator</span> · 依据 <span class="mono">docs/ARCH.md</span> 与 <span class="mono">PRODUCT_GUIDE.md</span></span>
+      <span><span class="mono">2026-10-19</span> · diagram-design</span>
+    </footer>
+  </main>
+</body>
+</html>

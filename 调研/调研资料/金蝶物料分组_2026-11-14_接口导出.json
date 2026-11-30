@@ -1,0 +1,323 @@
+{
+  "form_id": "SAL_MATERIALGROUP",
+  "groups": [
+    {
+      "id": 102762,
+      "code": "001",
+      "name": "原材料",
+      "parent_id": 0
+    },
+    {
+      "id": 102763,
+      "code": "002",
+      "name": "半成品",
+      "parent_id": 0
+    },
+    {
+      "id": 102764,
+      "code": "003",
+      "name": "成品",
+      "parent_id": 0
+    },
+    {
+      "id": 102765,
+      "code": "004",
+      "name": "辅料",
+      "parent_id": 0
+    },
+    {
+      "id": 102767,
+      "code": "ABS",
+      "name": "ABS分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102768,
+      "code": "ASA",
+      "name": "ASA分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102769,
+      "code": "FZBL",
+      "name": "辅助拌料",
+      "parent_id": 0
+    },
+    {
+      "id": 102770,
+      "code": "PA",
+      "name": "PA分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102771,
+      "code": "PBT",
+      "name": "PBT分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102772,
+      "code": "PC",
+      "name": "PC分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102773,
+      "code": "PE",
+      "name": "PE分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102774,
+      "code": "PES",
+      "name": "PES分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102775,
+      "code": "PET",
+      "name": "PET分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102776,
+      "code": "PMC",
+      "name": "PMC分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102777,
+      "code": "PMMA",
+      "name": "PMMA分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102778,
+      "code": "POM",
+      "name": "POM分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102779,
+      "code": "PP",
+      "name": "PP分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102780,
+      "code": "PPA",
+      "name": "PPA分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102781,
+      "code": "PPE",
+      "name": "PPE分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102782,
+      "code": "PPO",
+      "name": "PPO分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102783,
+      "code": "PPS",
+      "name": "PPS分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102784,
+      "code": "PS",
+      "name": "PS分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102785,
+      "code": "PVC",
+      "name": "PVC分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102786,
+      "code": "SF",
+      "name": "色粉",
+      "parent_id": 0
+    },
+    {
+      "id": 102787,
+      "code": "SM",
+      "name": "色母",
+      "parent_id": 0
+    },
+    {
+      "id": 102788,
+      "code": "TPE",
+      "name": "TPE分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 102789,
+      "code": "TPV",
+      "name": "TPV分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 105821,
+      "code": "TPU",
+      "name": "TPU分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 123622,
+      "code": "SML",
+      "name": "试模料",
+      "parent_id": 102762
+    },
+    {
+      "id": 128337,
+      "code": "005",
+      "name": "五金",
+      "parent_id": 0
+    },
+    {
+      "id": 128338,
+      "code": "BZJ",
+      "name": "标准件",
+      "parent_id": 128337
+    },
+    {
+      "id": 128339,
+      "code": "DZ",
+      "name": "顶针",
+      "parent_id": 128337
+    },
+    {
+      "id": 128340,
+      "code": "JRQ",
+      "name": "加热圈",
+      "parent_id": 128337
+    },
+    {
+      "id": 128341,
+      "code": "JZ",
+      "name": "咀嘴",
+      "parent_id": 128337
+    },
+    {
+      "id": 128342,
+      "code": "LS",
+      "name": "螺丝",
+      "parent_id": 128337
+    },
+    {
+      "id": 128343,
+      "code": "SL",
+      "name": "水路",
+      "parent_id": 128337
+    },
+    {
+      "id": 128344,
+      "code": "XD",
+      "name": "铣刀",
+      "parent_id": 128337
+    },
+    {
+      "id": 128345,
+      "code": "XHP",
+      "name": "消耗品",
+      "parent_id": 128337
+    },
+    {
+      "id": 131294,
+      "code": "YB",
+      "name": "雅博模具",
+      "parent_id": 0
+    },
+    {
+      "id": 136120,
+      "code": "BZLH",
+      "name": "模具标准料号",
+      "parent_id": 128337
+    },
+    {
+      "id": 136200,
+      "code": "006",
+      "name": "固定资产",
+      "parent_id": 0
+    },
+    {
+      "id": 137246,
+      "code": "007",
+      "name": "周转性物品",
+      "parent_id": 0
+    },
+    {
+      "id": 138607,
+      "code": "TPC",
+      "name": "TPC分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 139070,
+      "code": "HIPS",
+      "name": "HIPS分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 156563,
+      "code": "PTS",
+      "name": "PTS(分组)",
+      "parent_id": 102762
+    },
+    {
+      "id": 174943,
+      "code": "008",
+      "name": "模具加工费",
+      "parent_id": 0
+    },
+    {
+      "id": 313259,
+      "code": "BMC",
+      "name": "BMC分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 363695,
+      "code": "SMC",
+      "name": "SMC分组",
+      "parent_id": 102762
+    },
+    {
+      "id": 374142,
+      "code": "009",
+      "name": "浙江代工",
+      "parent_id": 0
+    },
+    {
+      "id": 430460,
+      "code": "YBPA",
+      "name": "YBPA（分组）",
+      "parent_id": 102762
+    },
+    {
+      "id": 560730,
+      "code": "DMB",
+      "name": "电木",
+      "parent_id": 128337
+    },
+    {
+      "id": 699466,
+      "code": "YPZY",
+      "name": "送样包材",
+      "parent_id": 102765
+    },
+    {
+      "id": 867047,
+      "code": "PEI",
+      "name": "PEI分组",
+      "parent_id": 102762
+    }
+  ]
+}
