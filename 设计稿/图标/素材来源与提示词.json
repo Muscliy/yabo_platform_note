@@ -1,0 +1,71 @@
+{
+  "archived_on": "2026-12-02",
+  "purpose": "OS 系统业务对象图标设计素材",
+  "tool": "built-in image_gen",
+  "style_references": [
+    "模具.png",
+    "注塑机.png"
+  ],
+  "prompts": {
+    "carton": "Create ONE production UI object asset: a single realistic brown corrugated cardboard shipping carton, closed and neatly sealed with a strip of warm tan packing tape along the top center seam and down the short front edge. Three-quarter view slightly from above, showing top, front and right side. Tangible corrugated kraft paper grain, subtle fold creases, realistic thickness and natural brown material variation, crisp box silhouette. Match the attached industrial mold and injection machine STYLE REFERENCES in realistic volumetric 3D product visualization, soft studio lighting from upper left, believable shading, restrained subtle contact shadow. Square canvas, box centered occupying 85% with comfortable clear margins. GENUINELY TRANSPARENT BACKGROUND. No text, logos, shipping labels, barcode, symbols, arrows, people, extra boxes, palette, pedestal or background tile. Not flat vector, not outlined, not cartoon or clay emoji. Must remain readable as a small 72px business object image.",
+    "department": "Create ONE production UI asset on a genuinely transparent background, square composition with subject occupying about 85% of canvas and comfortable margins. Match the attached mold and injection machine references in rendering quality: realistic volumetric 3D product visualization, believable materials, physically based soft studio lighting from upper left, subtle contact shadow, sharp readable silhouette at 56 pixels. View three-quarter angle slightly from above. Restrained natural blue, silver and neutral material colors. Not a flat icon, not outlined, not a clay emoji, not cartoon, no colored background tile, no words, no labels, no logos, no border. Reference images are STYLE REFERENCES ONLY and must not appear as additional objects. Subject: ONE compact realistic miniature industrial office building representing a company department: a modern modest two-story rectangular office block with pale gray precast walls, blue tinted glass windows and a dark blue trim, one clear ground-floor entrance. Visibly architectural, solid dimensional construction, crisp readable silhouette. No people, no figures, no furniture outside, no cars, no landscape, no surrounding platform, no text or signage. Treat as a miniature architectural product photographed in a studio.",
+    "product": "Create ONE production UI asset on a genuinely transparent background, square composition with subject occupying about 85% of canvas and comfortable margins. Match the attached mold and injection machine references in rendering quality: realistic volumetric 3D product visualization, believable materials, physically based soft studio lighting from upper left, subtle contact shadow, sharp readable silhouette at 56 pixels. View three-quarter angle slightly from above. Restrained natural blue, silver and neutral material colors. Not a flat icon, not outlined, not a clay emoji, not cartoon, no colored background tile, no words, no labels, no logos, no border. Reference images are STYLE REFERENCES ONLY and must not appear as additional objects. Subject: one unbranded manufactured plastic electrical enclosure, a light gray rounded rectangular injection-molded housing with small visible screw holes and a slightly separated dark blue cover resting neatly against it, as a compact single product assembly. Realistic molded plastic grain, parting lines, gentle highlights and shadows, tangible industrial manufactured object. No electric hazard symbol, no cable, no extra objects.",
+    "warehouse": "Create ONE production UI asset on a genuinely transparent background, square composition with subject occupying about 85% of canvas and comfortable margins. Match the attached mold and injection machine references in rendering quality: realistic volumetric 3D product visualization, believable materials, physically based soft studio lighting from upper left, subtle contact shadow, sharp readable silhouette at 56 pixels. View three-quarter angle slightly from above. Restrained natural blue, silver and neutral material colors. Not a flat icon, not outlined, not a clay emoji, not cartoon, no colored background tile, no words, no labels, no logos, no border. Reference images are STYLE REFERENCES ONLY and must not appear as additional objects. Subject: a single compact miniature warehouse building, realistic white and pale gray corrugated metal walls, dark blue pitched roof, one wide open loading door showing a small stack of brown cardboard cartons and a wooden pallet inside. Believable architectural and industrial materials, coherent perspective, all elements connected into one readable warehouse object. No trucks, no signage, no platform slab, no surrounding landscape."
+  },
+  "files": [
+    {
+      "name": "部门",
+      "file": "部门.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "79300dac3aef0bcfbc8457a567dcb0bc1b9ddaf1b6347a021065a14da1503f64",
+      "source_file": "exec-be45f8bd-91f3-4f90-b59b-8d317abc49a2.png",
+      "origin": "built_in_image_gen"
+    },
+    {
+      "name": "产品",
+      "file": "产品.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "eb018b624d1c21406f18e88f1b5fd05165039345946f0461063183ecb9642b58",
+      "source_file": "exec-250bc34a-2c48-47b7-961c-0c0e94deffe3.png",
+      "origin": "built_in_image_gen"
+    },
+    {
+      "name": "仓库",
+      "file": "仓库.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "b41b2897180ff80e462e479ed26da1c3f95b9259a20759683f895f4f7309bdab",
+      "source_file": "exec-7ad835c9-d3ef-4341-8172-3872ddd7c2c9.png",
+      "origin": "built_in_image_gen"
+    },
+    {
+      "name": "纸箱",
+      "file": "纸箱.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "29014db7dc7fbcc6ca4eb68b017cd74a1f0119d611c6d228e33f746a8870bf78",
+      "source_file": "exec-742cbc41-8d2d-4db2-a27b-fe2ea29d0a58.png",
+      "origin": "built_in_image_gen"
+    },
+    {
+      "name": "模具",
+      "file": "模具.png",
+      "width": 239,
+      "height": 239,
+      "sha256": "78345312436b8e8b80b4b0f879df98f85f87b24916dcca27e471b146f2d20742",
+      "source_file": "mold.png",
+      "origin": "existing_project_artwork"
+    },
+    {
+      "name": "注塑机",
+      "file": "注塑机.png",
+      "width": 810,
+      "height": 810,
+      "sha256": "04125cc90556cfabc98efe2187b42bbcd35a5f78792ac3b00b5ad56377b6f47e",
+      "source_file": "injection.png",
+      "origin": "existing_project_artwork"
+    }
+  ]
+}
