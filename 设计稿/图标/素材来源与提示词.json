@@ -7,6 +7,7 @@
     "注塑机.png"
   ],
   "prompts": {
+    "production_costing": "Generate ONE cohesive realistic 3D UI business-object icon representing manufacturing production costing parameters: labor-to-machine ratio, labor seconds per piece, piecework unit price, machine cycle time and mold output quantity. Visual composition: one compact dark navy-blue and silver desk calculator as the main foreground object, a solid machined silver steel gear partly behind its upper left side, and a small realistic metal stopwatch tucked immediately against its right side, forming ONE tight balanced group with a clear silhouette. Calculator keypad has clean small square neutral keys without legible letters or numerals, dark reflective display without digits. Stopwatch has clear simple tick marks and two hands, no numerals or text. Physically based materials: brushed metal, subtly textured injection-molded plastic, reflective glass; soft studio lighting from upper left and a subtle natural contact shadow. Match attached mold and injection machine STYLE REFERENCES in realistic volume, material quality, industrial blue-gray palette and miniature studio product-render style. Three-quarter perspective viewed slightly above. Centered, square composition, group fills 85% of canvas with clear safe margins, all components fully visible. Genuinely transparent background. No people, currency signs, coins, labels, logos, written words, chart, decorative background tile, pedestal, arrows or outline drawing. Not flat SVG, not cartoon, not clay emoji. Keep details restrained so the three-object group remains recognizable at 72px.",
     "carton": "Create ONE production UI object asset: a single realistic brown corrugated cardboard shipping carton, closed and neatly sealed with a strip of warm tan packing tape along the top center seam and down the short front edge. Three-quarter view slightly from above, showing top, front and right side. Tangible corrugated kraft paper grain, subtle fold creases, realistic thickness and natural brown material variation, crisp box silhouette. Match the attached industrial mold and injection machine STYLE REFERENCES in realistic volumetric 3D product visualization, soft studio lighting from upper left, believable shading, restrained subtle contact shadow. Square canvas, box centered occupying 85% with comfortable clear margins. GENUINELY TRANSPARENT BACKGROUND. No text, logos, shipping labels, barcode, symbols, arrows, people, extra boxes, palette, pedestal or background tile. Not flat vector, not outlined, not cartoon or clay emoji. Must remain readable as a small 72px business object image.",
     "department": "Create ONE production UI asset on a genuinely transparent background, square composition with subject occupying about 85% of canvas and comfortable margins. Match the attached mold and injection machine references in rendering quality: realistic volumetric 3D product visualization, believable materials, physically based soft studio lighting from upper left, subtle contact shadow, sharp readable silhouette at 56 pixels. View three-quarter angle slightly from above. Restrained natural blue, silver and neutral material colors. Not a flat icon, not outlined, not a clay emoji, not cartoon, no colored background tile, no words, no labels, no logos, no border. Reference images are STYLE REFERENCES ONLY and must not appear as additional objects. Subject: ONE compact realistic miniature industrial office building representing a company department: a modern modest two-story rectangular office block with pale gray precast walls, blue tinted glass windows and a dark blue trim, one clear ground-floor entrance. Visibly architectural, solid dimensional construction, crisp readable silhouette. No people, no figures, no furniture outside, no cars, no landscape, no surrounding platform, no text or signage. Treat as a miniature architectural product photographed in a studio.",
     "product": "Create ONE production UI asset on a genuinely transparent background, square composition with subject occupying about 85% of canvas and comfortable margins. Match the attached mold and injection machine references in rendering quality: realistic volumetric 3D product visualization, believable materials, physically based soft studio lighting from upper left, subtle contact shadow, sharp readable silhouette at 56 pixels. View three-quarter angle slightly from above. Restrained natural blue, silver and neutral material colors. Not a flat icon, not outlined, not a clay emoji, not cartoon, no colored background tile, no words, no labels, no logos, no border. Reference images are STYLE REFERENCES ONLY and must not appear as additional objects. Subject: one unbranded manufactured plastic electrical enclosure, a light gray rounded rectangular injection-molded housing with small visible screw holes and a slightly separated dark blue cover resting neatly against it, as a compact single product assembly. Realistic molded plastic grain, parting lines, gentle highlights and shadows, tangible industrial manufactured object. No electric hazard symbol, no cable, no extra objects.",
@@ -66,6 +67,22 @@
       "sha256": "04125cc90556cfabc98efe2187b42bbcd35a5f78792ac3b00b5ad56377b6f47e",
       "source_file": "injection.png",
       "origin": "existing_project_artwork"
+    },
+    {
+      "name": "生产核算",
+      "file": "生产核算.png",
+      "width": 1254,
+      "height": 1254,
+      "sha256": "989d0aec32fb366913ab09ed87e97a10d5f5371eb4257eb7e5179cda41798359",
+      "source_file": "exec-836e391d-d4f9-455c-b61e-20d47b1a3547.png",
+      "origin": "built_in_image_gen",
+      "represents": [
+        "人机配比",
+        "单人作业工时/只（s）",
+        "计件单价",
+        "生产周期（s）",
+        "出模数"
+      ]
     }
   ]
 }
