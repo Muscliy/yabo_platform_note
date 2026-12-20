@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>产品档案 · 资料总览设计稿</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7fa;color:#202e41;font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:10px auto;border:1px solid #dfe5ee;background:white;border-radius:7px;overflow:hidden}
+header,.line,label,summary,nav,h2{display:flex;align-items:center;gap:10px}
+h1,h2,dl,dd{margin:0}button,select,input{font:inherit;color:inherit}button{border:0;padding:0;cursor:pointer;background:none}button:hover,summary:hover{color:#0958d9}
+:focus-visible{outline:2px solid #1677ff;outline-offset:2px}
+header{padding:22px 24px;justify-content:space-between;flex-wrap:wrap;gap:14px}
+h1{font-size:clamp(22px,3.1vw,29px);font-weight:650;letter-spacing:-.4px;overflow-wrap:anywhere}
+.star{font-size:26px;line-height:1;color:#65788e}.star[aria-pressed=true]{color:#b57600}
+.line{flex-wrap:wrap}.identity{gap:18px;margin-top:10px}
+small,dt,.caption{color:#5b6b81;font-size:13px;font-weight:400}
+.code{display:flex;align-items:center;gap:8px;font-weight:600}
+.copy{color:#67809e;width:16px;height:20px;position:relative}
+.copy:before,.copy:after{content:"";border:1.4px solid;border-radius:2px;width:8px;height:10px;position:absolute;left:2px;top:3px}.copy:after{left:5px;top:6px;background:white}
+.copy.done:before{content:"✓";border:0;top:0;color:#0958d9}.copy.done:after{display:none}
+label{cursor:pointer;gap:6px}input{accent-color:#1677ff;margin:0;width:15px;height:15px}
+.flags{gap:18px;align-self:flex-start;padding-top:9px}
+.profile{margin:0 24px 18px;border:1px solid #dce4ee;border-radius:8px;overflow:hidden}
+.overview{display:grid;grid-template-columns:1fr 1fr 1fr;padding:18px 0}
+.unit{display:flex;align-items:center;padding:0 16px;gap:12px;min-width:0}
+.unit+.unit{border-left:1px solid #dce4ee}
+.unit img{width:clamp(50px,7vw,72px);height:66px;object-fit:contain}
+.unit dd{font-size:17px;font-weight:650;margin:2px 0;overflow-wrap:anywhere}
+.unit:last-child dd{font-size:24px;color:#0958d9;line-height:1.2}
+summary{list-style:none;cursor:pointer;padding:13px 17px;background:#f6f9fc;border-top:1px solid #e1e7ef;gap:22px;flex-wrap:wrap}
+summary::-webkit-details-marker{display:none}
+summary b{font-weight:550;margin-left:7px}
+summary .more{margin-left:auto;color:#0958d9;font-size:13px}.more:after{content:"⌄";margin-left:7px}
+details[open] .more:after{content:"⌃"}
+.extra{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:16px 18px}
+.extra dd{margin-top:4px}.empty{color:#728197}
+nav{overflow:auto;white-space:nowrap;gap:24px;padding:0 24px;color:#51647e;border-bottom:1px solid #dce4ee;scrollbar-width:thin}
+nav span{padding:10px 0 12px}nav .active{color:#0958d9;box-shadow:inset 0 -3px #1677ff;font-weight:600}
+section{display:grid;grid-template-columns: .94fr 1.14fr;gap:28px;padding:22px 24px 26px}
+h2{font-size:16px;font-weight:650;margin-bottom:14px}
+.settings,.pricing{display:grid;grid-template-columns:max-content 1fr;align-items:center;row-gap:16px;column-gap:20px}
+.settings dd,.pricing dd{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.pricing dd{justify-content:flex-end}.setting{padding-top:3px}
+section>div+div{padding-left:24px;border-left:1px solid #e0e7ef}
+.price{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 14px;background:#f4f8fd;border-radius:6px;margin-bottom:14px}
+.price strong{display:block;font-size:22px;font-weight:620;margin-top:2px}
+.price>div:last-child{color:#0958d9;text-align:right}
+.tax{color:#526984;font-size:12px;text-align:center;white-space:nowrap}.arrow{height:1px;background:#92a9c4;display:block;width:100%;position:relative;margin:5px 0 10px}
+.arrow:after{content:"";width:6px;height:6px;transform:rotate(45deg);border-top:1px solid #92a9c4;border-right:1px solid #92a9c4;position:absolute;right:0;bottom:-3px}
+@media(max-width:850px){main{margin:4px}header,section{padding:18px}nav{padding:0 18px;gap:20px}.profile{margin:0 18px 14px}.unit{padding:0 12px;gap:9px}.unit dd{font-size:16px}.unit:last-child dd{font-size:23px}section{gap:16px}section>div+div{padding-left:16px}.settings{column-gap:16px}}
+@media(max-width:690px){.overview,section{grid-template-columns:1fr}.overview{padding:0 14px}.unit{padding:10px 0}.unit+.unit{border:0;border-top:1px solid #e2e9f1}.unit img{height:54px}.unit dl{flex:1;display:grid;grid-template-columns:1fr auto;align-items:center}.unit dt{grid-column:1/-1}.identity{gap:6px 14px}.flags{padding:0}.extra{grid-template-columns:1fr 1fr}summary{gap:10px;padding:12px}section>div+div{border:0;border-top:1px solid #dce4ee;padding:14px 0 0}.settings dd{gap:8px}.price strong{font-size:19px}}
+</style>
+<main>
+<header>
+<div>
+<div class="line"><h1>cover LRQ353-363</h1><button class="star" aria-label="收藏" aria-pressed="false">☆</button></div>
+<div class="line identity">
+<div class="code"><small>内部编码</small><span>SEG11010</span><button aria-label="复制内部编码" class="copy"></button></div>
+<div class="code"><small>客户编码</small><span>W403776840911C</span><button aria-label="复制客户编码" class="copy"></button></div>
+</div>
+</div>
+<div class="line flags"><label><input type="checkbox" checked>销售</label><label><input type="checkbox">采购</label></div>
+</header>
+<div class="profile">
+<div class="overview">
+<div class="unit"><img src="图标/产品.png" alt="通用产品图标"><dl><dt>物料类别</dt><dd>成品</dd><small>规格型号　/</small></dl></div>
+<div class="unit"><img src="图标/注塑机.png" alt=""><dl><dt>注塑分类</dt><dd>历史分类未知</dd><small>车间未填写</small></dl></div>
+<div class="unit"><img src="图标/仓库.png" alt=""><dl><dt>在手数量</dt><dd>0</dd><small id="tracking">已追踪库存</small></dl></div>
+</div>
+<details><summary><span><small>客户</small><b>未关联</b></span><span><small>颜色</small><b>—</b></span><span><small>物料状态</small><b>—</b></span><span class="more">更多资料</span></summary>
+<dl class="extra"><div><dt>物料属性</dt><dd class="empty">未填写</dd></div><div><dt>产品图片</dt><dd><label style="color:#0958d9">上传产品图<input type="file" accept="image/*" hidden></label><img id="preview" width="72" alt="产品图片预览" hidden></dd></div></dl></details>
+</div>
+<nav><span class="active">通用资料</span><span>人工工艺</span><span>机台与模具</span><span>包装</span><span>责任人</span><span>销售</span><span>价格</span><span>库存</span><span>采购价格</span><span>二道工序</span></nav>
+<section>
+<div><h2>产品设置</h2>
+<dl class="settings">
+<dt>产品类型</dt><dd><label><input type="radio" name="type" checked>实物</label><label><input type="radio" name="type">服务</label><label><input type="radio" name="type">组合</label></dd>
+<dt>开票原则</dt><dd>订单数量</dd>
+<dt>追踪库存</dt><dd><input id="stock" aria-label="追踪库存" type="checkbox" checked></dd>
+</dl></div>
+<div><h2>销售价格与成本</h2>
+<div class="price"><div><small>销售价格</small><strong>¥ 1.00</strong></div><div class="tax">销售税 13%<i class="arrow"></i></div><div><small>含税价</small><strong>¥ 1.13</strong></div></div>
+<dl class="pricing"><dt>协议价</dt><dd class="empty">—</dd><dt>成本</dt><dd>¥ 0.00</dd></dl>
+</div>
+</section>
+</main>
+<script>
+document.querySelector('input[type=file]').onchange=function(){
+  if(!this.files.length)return;
+  const image=document.querySelector('#preview');
+  if(image.src)URL.revokeObjectURL(image.src);
+  image.src=URL.createObjectURL(this.files[0]);
+  image.hidden=false;
+};
+document.querySelector('.star').onclick=function(){
+  const selected=this.getAttribute('aria-pressed')==='true';
+  this.setAttribute('aria-pressed',String(!selected));
+  this.textContent=selected?'☆':'★';
+};
+document.querySelector('#stock').onchange=function(){
+  document.querySelector('#tracking').textContent=this.checked?'已追踪库存':'未追踪库存';
+};
+document.querySelectorAll('.copy').forEach(button=>button.onclick=async()=>{
+  const value=button.previousElementSibling.textContent;
+  try{await navigator.clipboard.writeText(value)}catch{window.prompt('复制编码',value);return}
+  button.classList.add('done');
+  setTimeout(()=>button.classList.remove('done'),1200);
+});
+</script>
+</html>
