@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>产品档案 · 局部布局设计评审</title>
+<style>
+*{box-sizing:border-box}
+:root{--blue:#1677ff;--ink:#20242a;--muted:#667085;--line:#e0e5eb;--soft:#f5f7f9;--surface:#fff}
+body{margin:0;background:#f3f5f7;color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+button{font:inherit;cursor:pointer}button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.preview{max-width:1200px;margin:24px auto 90px;border:1px solid var(--line);border-radius:5px;background:var(--surface);overflow:hidden}
+.variant{padding:24px 28px 20px}.variant[hidden]{display:none}
+.head{display:flex;align-items:center;gap:18px}.head-main{min-width:0;flex:1}.label,dt{color:var(--muted);font-size:13px;font-weight:400}
+h1,h2,dl,dd{margin:0}h1{font-size:30px;line-height:1.25;font-weight:650;overflow-wrap:anywhere}h2{font-size:16px;line-height:1.5;font-weight:650}
+.favorite{border:0;background:none;color:#77808a;font-size:27px;padding:0 8px 0 0;vertical-align:middle}.name{display:flex;align-items:center;gap:5px;margin-top:5px}
+.photo{width:84px;height:84px;border:1px solid var(--line);background:#f8f9fa;display:grid;place-items:center;flex:none;color:#9ca3af;border-radius:7px}.photo svg{width:43px;height:43px}
+.photo:focus-visible,.favorite:focus-visible{outline:2px solid var(--blue)}
+.flags{display:flex;gap:20px;align-items:center;margin-top:12px;font-weight:500;font-size:14px}.flags span{display:flex;align-items:center;gap:6px}.check{display:grid;place-items:center;width:15px;height:15px;border:1px solid #abb6c4;border-radius:4px;font-size:11px;font-weight:700;color:white}.checked{background:var(--blue);border-color:var(--blue)}
+.identity{display:grid;gap:0;grid-template-columns:1fr 1.6fr 1fr 1fr;margin-top:20px;border:1px solid var(--line);border-radius:6px;background:var(--soft)}.identity .item{padding:12px 16px;border-right:1px solid var(--line)}.identity .item:last-child{border:0}
+.item dt{margin-bottom:3px}.item dd{font-size:15px;min-height:22px;overflow-wrap:anywhere}.item .code{font-weight:650;letter-spacing:.15px}.empty{color:#98a2b3}.section{margin-top:20px}
+.section-title{display:flex;align-items:center;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:12px}.production{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1fr;gap:12px}.production .item{padding:6px 0}.state{display:inline-block;border-radius:4px;padding:2px 7px;background:#f0f2f5;color:#475467;font-size:13px}
+.tabs{display:flex;align-items:center;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:0 28px;overflow:auto;white-space:nowrap}.tabs span{display:block;padding:13px 18px;color:var(--muted);font-size:14px}.tabs .active{color:var(--blue);border-bottom:2px solid var(--blue);font-weight:600}
+.general{padding:20px 28px 26px;display:grid;grid-template-columns:1fr 1fr;gap:34px}.general .section-title{margin-bottom:8px}.rows{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px 16px;align-items:baseline}.rows dt{font-size:14px}.rows dd{font-size:14px;min-height:21px;color:var(--ink);overflow-wrap:anywhere}.rows dd.empty{color:#98a2b3}.radio{color:var(--blue);font-size:16px}.tax{background:#f0eaea;padding:2px 9px;border-radius:20px}.price{font-weight:600}.radios{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.b .head{align-items:flex-start}.b .photo{width:172px;height:156px;border-radius:8px}.b .photo svg{width:72px;height:72px}.b .head-main{padding-top:2px}.b .ledger{display:grid;grid-template-columns:1fr 1fr;gap:9px 22px;margin-top:14px}.b .ledger .item{display:grid;grid-template-columns:88px 1fr;align-items:baseline;gap:8px;padding:3px 0}.b .section{border-top:1px solid var(--line);padding-top:13px}.b .production{grid-template-columns:1.25fr 1fr 1fr 1fr 1fr}
+.c .head{padding:0 0 18px;border-bottom:1px solid var(--line)}.c .head .flags{margin-left:auto}.c .head .photo{order:-1;width:68px;height:68px}.c .grid{display:grid;grid-template-columns:1.25fr 1fr;gap:30px;margin-top:16px}.c .codes{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:14px 16px;background:#f0f6ff;border-radius:6px}.c .codes dd{font-size:19px;font-weight:650}.c .detail{margin-top:14px}.c .grid .rows{grid-template-columns:100px 1fr;gap:12px 12px}.c .grid>section+section{border-left:1px solid var(--line);padding-left:25px}.c .grid h2{margin-bottom:12px}
+.switcher{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:5px;align-items:center;background:#1f2937;color:white;padding:6px;border-radius:12px;box-shadow:0 6px 26px #1b284237;max-width:calc(100% - 24px);white-space:nowrap}.switcher button{border:0;color:#d5dce6;background:transparent;border-radius:7px;padding:9px 14px}.switcher button[aria-pressed=true]{background:white;color:#1f2937;font-weight:650}.switcher .tag{font-size:12px;color:#c4cdd8;padding:0 6px}
+@media(max-width:750px){.preview{margin:8px 8px 95px}.variant,.general{padding:16px}.general,.c .grid{grid-template-columns:1fr;gap:18px}.identity{grid-template-columns:repeat(2,1fr)}.identity .item{border-bottom:1px solid var(--line)}.identity .item:nth-child(2){border-right:0}.identity .item:nth-child(n+3){border-bottom:0}.production,.b .production{grid-template-columns:repeat(2,1fr)}.b .head{flex-wrap:wrap}.b .photo{width:80px;height:80px}.b .photo svg{width:44px;height:44px}.b .head-main{flex-basis:100%}.b .ledger{grid-template-columns:1fr}.c .head{flex-wrap:wrap}.c .grid>section+section{border-left:0;padding-left:0}.tabs{padding:0 12px}.tabs span{padding:12px}.switcher .tag{display:none}.switcher button{padding:9px 10px;font-size:12px}h1{font-size:24px}}
+</style>
+</head>
+<body>
+<!-- Three independent local layout candidates. Values transcribed from the user-provided screenshot. Blank fields shown as dashes. -->
+<main class="preview">
+<div id="variants"></div>
+<nav class="tabs" aria-label="原有资料页签"><span class="active">通用资料</span><span>人工工艺</span><span>机台与模具</span><span>包装</span><span>责任人</span><span>销售</span><span>价格</span><span>库存</span><span>采购价格</span><span>二道工序</span></nav>
+<div class="general">
+<section><div class="section-title"><h2>产品设置</h2></div><dl class="rows"><dt>产品类型</dt><dd class="radios"><span><span class="radio">◉</span> 实物</span><span>○ 服务</span><span>○ 组合</span></dd><dt>开票原则</dt><dd>订单数量</dd><dt>追踪库存</dt><dd><span class="check checked">✓</span></dd><dt>在手数量</dt><dd>0</dd></dl></section>
+<section><div class="section-title"><h2>价格与分类</h2></div><dl class="rows"><dt>销售价格</dt><dd class="price">¥ 1.00</dd><dt>销售税</dt><dd><span class="tax">13%</span> &nbsp; （¥ 1.13 含税）</dd><dt>协议价</dt><dd class="empty">—</dd><dt>成本</dt><dd class="price">¥ 0.00</dd><dt>物料类别</dt><dd>成品</dd></dl></section>
+</div>
+</main>
+<nav class="switcher" aria-label="切换设计方案"><span class="tag">设计预览</span><button data-mode="a" aria-pressed="true">A · 核心字段横排</button><button data-mode="b" aria-pressed="false">B · 图片档案</button><button data-mode="c" aria-pressed="false">C · 编码优先</button></nav>
+<script>
+const identity=[['内部编码','SEG11010','code'],['客户编码','W403776840911C','code'],['客户','—','empty'],['规格型号','/','']];
+const production=[['注塑分类','历史分类未知','state'],['生产车间','—','empty'],['颜色','—','empty'],['物料属性','—','empty'],['物料状态','—','empty']];
+const item=([name,value,style])=>'<div class="item"><dt>'+name+'</dt><dd class="'+(style==='state'?'':style)+'">'+(style==='state'?'<span class="state">'+value+'</span>':value)+'</dd></div>';
+const rows=items=>items.map(([name,value,style])=>'<dt>'+name+'</dt><dd class="'+style+'">'+value+'</dd>').join('');
+const photo='<div class="photo" role="img" aria-label="暂无产品图片"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="5" y="13" width="38" height="28" rx="4" stroke="currentColor" stroke-width="2.5"/><path d="M15 13l4-6h10l4 6" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="27" r="8" stroke="currentColor" stroke-width="2.5"/><path d="M37 34v8m-4-4h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></div>';
+const title='<div class="label">产品名称</div><div class="name"><span class="favorite" aria-label="未收藏">☆</span><h1>cover LRQ353-363</h1></div>';
+const flags='<div class="flags"><span><i class="check checked">✓</i>销售</span><span><i class="check"></i>采购</span></div>';
+const overview='<section class="section"><div class="section-title"><h2>生产概况</h2></div><dl class="production">'+production.map(item).join('')+'</dl></section>';
+document.getElementById('variants').innerHTML=
+'<div class="variant a" data-variant="a"><div class="head"><div class="head-main">'+title+flags+'</div>'+photo+'</div><dl class="identity">'+identity.map(item).join('')+'</dl>'+overview+'</div>'+
+'<div class="variant b" data-variant="b" hidden><div class="head">'+photo+'<div class="head-main">'+title+flags+'<dl class="ledger">'+identity.map(item).join('')+'</dl></div></div>'+overview+'</div>'+
+'<div class="variant c" data-variant="c" hidden><div class="head">'+photo+'<div class="head-main">'+title+'</div>'+flags+'</div><div class="grid"><section><h2>物料信息（营销）</h2><dl class="codes">'+identity.slice(0,2).map(item).join('')+'</dl><dl class="rows detail">'+rows(identity.slice(2))+'</dl></section><section><h2>生产概况</h2><dl class="rows">'+rows(production)+'</dl></section></div></div>';
+const modes=['a','b','c'];let active='a';
+function select(mode){if(!modes.includes(mode))return;active=mode;document.querySelectorAll('[data-variant]').forEach(node=>node.hidden=node.dataset.variant!==mode);document.querySelectorAll('[data-mode]').forEach(node=>node.setAttribute('aria-pressed',String(node.dataset.mode===mode)));const url=new URL(location.href);url.searchParams.set('variant',mode);history.replaceState(null,'',url);}
+document.querySelectorAll('[data-mode]').forEach(button=>button.addEventListener('click',()=>select(button.dataset.mode)));
+addEventListener('keydown',event=>{if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();select(modes[(modes.indexOf(active)+(event.key==='ArrowLeft'?2:1))%3]);}});
+select(new URL(location.href).searchParams.get('variant')||'a');
+</script>
+</body>
+</html>
