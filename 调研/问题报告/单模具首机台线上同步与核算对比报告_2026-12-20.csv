@@ -1,0 +1,590 @@
+﻿内部编号,Bridge状态,Bridge原因,线上产品ID,核算前状态,同步后核算状态,同步后阻塞原因
+DLX01029,succeeded,已新建,8504,incomplete,automatic,False
+DLX01069,succeeded,已新建,9760,incomplete,automatic,False
+DWK00175,succeeded,已新建,720,incomplete,incomplete,缺少：包装方案
+DWK01001,review,实体模具未唯一匹配,699,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01002,review,实体模具未唯一匹配,700,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01009,failed,共模本期仅展示，需核对同次产出,707,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01010,review,实体模具未唯一匹配,708,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01011,review,实体模具未唯一匹配,709,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01012,review,实体模具未唯一匹配,710,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01013,review,实体模具未唯一匹配,711,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01014,review,实体模具未唯一匹配,712,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+DWK01015,review,实体模具未唯一匹配,713,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01016,review,实体模具未唯一匹配,714,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+DWK01022,succeeded,已新建,719,incomplete,automatic,False
+DWK01024,failed,共模标记缺少明确的共模出件信息，需核对,721,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01025,succeeded,已新建,722,incomplete,incomplete,缺少：包装方案
+DWK01048,succeeded,已新建,741,incomplete,incomplete,缺少：包装方案
+DWK01081,failed,共模本期仅展示，需核对同次产出,767,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01084-1,failed,共模本期仅展示，需核对同次产出,1953,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01093,failed,共模本期仅展示，需核对同次产出,778,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01096,failed,共模本期仅展示，需核对同次产出,781,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01100,failed,共模本期仅展示，需核对同次产出,785,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01109,failed,共模本期仅展示，需核对同次产出,794,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01137,review,实体模具未唯一匹配,819,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+DWK01138,review,实体模具未唯一匹配,820,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+DWK01155,succeeded,已新建,837,incomplete,incomplete,缺少：包装方案
+DWK01173,failed,回料可用比例须为单个 0 至 100 的百分数，请核对来源,1593,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+DWK01187,review,实体模具未唯一匹配,6017,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01198,review,实体模具未唯一匹配,6283,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01199,review,实体模具未唯一匹配,6292,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01203,review,实体模具未唯一匹配,6318,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01217,review,实体模具未唯一匹配,6478,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01236,succeeded,已新建,8388,incomplete,automatic,False
+DWK01237,succeeded,已新建,8389,incomplete,automatic,False
+DWK01298,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5147,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01321,review,实体模具未唯一匹配,6926,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01357,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,9455,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK01382,review,实体模具未唯一匹配,11524,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK11018,failed,共模本期仅展示，需核对同次产出,2274,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK11019,failed,共模本期仅展示，需核对同次产出,2275,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK11024,failed,共模本期仅展示，需核对同次产出,2515,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK11025,failed,共模本期仅展示，需核对同次产出,2516,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK11026,review,实体模具未唯一匹配,2517,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+DWK11036,succeeded,已新建,3132,incomplete,incomplete,缺少：包装方案
+FKS01002,review,实体模具未唯一匹配,5784,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+GN000015,succeeded,已新建,852,incomplete,incomplete,缺少：包装方案
+GN000016,succeeded,已新建,853,incomplete,incomplete,缺少：包装方案
+GN001001,succeeded,已新建,838,incomplete,incomplete,缺少：包装方案
+GN001003,succeeded,已新建,840,incomplete,incomplete,缺少：包装方案
+GN001004,succeeded,已新建,841,incomplete,incomplete,缺少：包装方案
+GN001018,review,实体模具未唯一匹配,4046,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+GN001019,review,实体模具未唯一匹配,4047,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+GN001024,review,实体模具未唯一匹配,4052,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+GN001025,review,实体模具未唯一匹配,4053,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+GN001029,review,实体模具未唯一匹配,4387,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+GN001030,review,实体模具未唯一匹配,4388,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+GN001042,review,实体模具未唯一匹配,5918,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+GN001043,review,实体模具未唯一匹配,5919,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+GN001044,review,实体模具未唯一匹配,5920,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+GN001045,review,实体模具未唯一匹配,5921,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000005,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4187,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000007,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4189,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000008,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4190,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000010,succeeded,已新建,4885,incomplete,incomplete,缺少：包装方案、BOM 清单方案
+HC000018,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4886,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000019,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4887,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000023,failed,模具涉及多个产品或关联不明确，请核对共模（HC000023、HC000026）,876,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000027,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4888,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000033,succeeded,已新建,886,incomplete,incomplete,缺少：包装方案
+HC000036,succeeded,已新建,889,incomplete,incomplete,缺少：包装方案
+HC000038,succeeded,已新建,891,incomplete,incomplete,缺少：包装方案、BOM 清单方案
+HC000043,succeeded,已新建,896,incomplete,incomplete,缺少：包装方案、BOM 清单方案
+HC000053,succeeded,已新建,906,incomplete,incomplete,缺少：包装方案
+HC000054,succeeded,已新建,907,incomplete,incomplete,缺少：包装方案
+HC000058,succeeded,已新建,910,incomplete,incomplete,缺少：包装方案
+HC000059,succeeded,已新建,911,incomplete,incomplete,缺少：包装方案、BOM 清单方案
+HC000062,succeeded,已新建,914,incomplete,incomplete,缺少：包装方案
+HC000073,succeeded,已新建,925,incomplete,incomplete,缺少：包装方案
+HC000074,succeeded,已新建,926,incomplete,incomplete,缺少：包装方案
+HC000075,succeeded,已新建,927,incomplete,incomplete,缺少：包装方案
+HC000080,succeeded,已新建,932,incomplete,incomplete,缺少：包装方案
+HC000094,failed,共模本期仅展示，需核对同次产出,2002,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000095,succeeded,已新建,2268,incomplete,incomplete,缺少：包装方案、BOM 清单方案
+HC000097,review,实体模具未唯一匹配,2527,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000098,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,2556,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000099,succeeded,已新建,2557,incomplete,incomplete,缺少：包装方案
+HC000101,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3304,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000102,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3705,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000103,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3711,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000104,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3712,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000105,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3713,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000112,succeeded,已新建,8489,incomplete,incomplete,缺少：包装方案、BOM 清单方案
+HC000113,succeeded,已新建,8611,incomplete,incomplete,缺少：包装方案
+HC000115,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,8937,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC000122,succeeded,已新建,9472,incomplete,incomplete,缺少：包装方案
+HC000144,succeeded,已新建,12601,incomplete,incomplete,缺少：包装方案
+HC001002,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3867,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC001003,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3868,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC001004,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3869,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HC001005,succeeded,已新建,858,incomplete,incomplete,缺少：包装方案
+HC001012,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4893,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HC001040,succeeded,已新建,8476,incomplete,automatic,False
+HC001041,succeeded,已新建,8477,incomplete,automatic,False
+HC001042,succeeded,已新建,8478,incomplete,automatic,False
+HC001060,succeeded,已新建,912,incomplete,incomplete,缺少：包装方案
+HC001064,succeeded,已新建,916,incomplete,incomplete,缺少：包装方案
+HC001068,succeeded,已新建,920,incomplete,incomplete,缺少：包装方案
+HC001079,succeeded,已新建,3068,incomplete,incomplete,缺少：包装方案
+HC001081,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3262,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HC001088,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3561,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HC001092,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3707,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HC001093,failed,共模本期仅展示，需核对同次产出,3708,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HC001094,failed,共模本期仅展示，需核对同次产出,3709,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HC011072,succeeded,已新建,2345,incomplete,incomplete,缺少：包装方案
+HK101001,succeeded,已新建,2278,incomplete,incomplete,缺少：包装方案
+HK101008,succeeded,已新建,2409,incomplete,incomplete,缺少：包装方案
+HK101009,succeeded,已新建,2410,incomplete,incomplete,缺少：包装方案
+HK101017,review,实体模具未唯一匹配,2496,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HK101018,review,实体模具未唯一匹配,2497,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HK101022,review,实体模具未唯一匹配,2684,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HK101027,review,实体模具未唯一匹配,2689,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+HK101040,failed,共模本期仅展示，需核对同次产出,3085,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HK101041,failed,共模本期仅展示，需核对同次产出,3086,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HK101042,failed,共模本期仅展示，需核对同次产出,3087,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HK101067,review,实体模具未唯一匹配,3285,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HK101072,failed,共模本期仅展示，需核对同次产出,3824,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HK101073,failed,共模本期仅展示，需核对同次产出,3825,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HK101078,failed,共模本期仅展示，需核对同次产出,4170,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HK101079,failed,共模本期仅展示，需核对同次产出,4171,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HK101080,failed,共模本期仅展示，需核对同次产出,4897,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HK101081,failed,共模本期仅展示，需核对同次产出,4898,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+HY001005,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3756,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+JG100001,failed,来源须有明确的正整数出模数,7323,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+JG101005,review,实体模具未唯一匹配,4074,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+JG101006,failed,共模本期仅展示，需核对同次产出,4075,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+JG101007,failed,共模本期仅展示，需核对同次产出,4076,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+JG101064,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5627,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+JG101066,review,实体模具未唯一匹配,5697,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+JG101125,failed,来源须有明确的正整数出模数,7347,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+JG111001,review,实体模具未唯一匹配,2575,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+JG111002,review,实体模具未唯一匹配,2576,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+JG111003,review,实体模具未唯一匹配,2577,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+JG111006,review,实体模具未唯一匹配,2580,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+JG111009,failed,共模本期仅展示，需核对同次产出,2583,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+JG111010,failed,共模本期仅展示，需核对同次产出,2584,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+JR001002,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,6094,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+JY001004,review,实体模具未唯一匹配,3179,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+JY001005,review,实体模具未唯一匹配,8326,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LD100001,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4514,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LD100002,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4515,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LD100003,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4516,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LD100004,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4517,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LD100007,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4518,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD100008,failed,共模本期仅展示，需核对同次产出,4907,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD100031,succeeded,已新建,987,incomplete,automatic,False
+LD100040,succeeded,已新建,996,incomplete,automatic,False
+LD100096,succeeded,已新建,1052,incomplete,automatic,False
+LD100139,succeeded,已新建,1757,incomplete,automatic,False
+LD101002,succeeded,已新建,958,incomplete,automatic,False
+LD101009,succeeded,已新建,965,incomplete,automatic,False
+LD101010,succeeded,已新建,966,incomplete,automatic,False
+LD101016,succeeded,已新建,972,incomplete,automatic,False
+LD101017,succeeded,已新建,973,incomplete,incomplete,缺少：包装方案
+LD101018,succeeded,已新建,974,incomplete,automatic,False
+LD101021,succeeded,已新建,977,incomplete,automatic,False
+LD101022,succeeded,已新建,978,incomplete,automatic,False
+LD101023,succeeded,已新建,979,incomplete,automatic,False
+LD101025,succeeded,已新建,981,incomplete,automatic,False
+LD101026,failed,共模本期仅展示，需核对同次产出,982,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101027,failed,共模本期仅展示，需核对同次产出,983,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101028,failed,共模本期仅展示，需核对同次产出,4908,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101030,review,目标产品类别与来源不同,986,incomplete,incomplete,缺少：BOM 清单方案
+LD101031,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4988,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101035,succeeded,已新建,991,incomplete,automatic,False
+LD101037,succeeded,已新建,993,incomplete,automatic,False
+LD101039,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,995,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101043,succeeded,已新建,999,incomplete,automatic,False
+LD101046,failed,回料可用比例须为单个 0 至 100 的百分数，请核对来源,1002,incomplete,incomplete,缺少：生产配置方案
+LD101047,succeeded,已新建,1003,incomplete,automatic,False
+LD101048,succeeded,已新建,1004,incomplete,automatic,False
+LD101049,succeeded,已新建,1005,incomplete,automatic,False
+LD101054,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4430,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101061,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4522,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101072,succeeded,已新建,1028,incomplete,incomplete,缺少：包装方案
+LD101074,succeeded,已新建,1030,incomplete,automatic,False
+LD101075,succeeded,已新建,1031,incomplete,automatic,False
+LD101077,succeeded,已新建,1033,incomplete,automatic,False
+LD101078,succeeded,已新建,1034,incomplete,automatic,False
+LD101079,succeeded,已新建,1035,incomplete,automatic,False
+LD101080,succeeded,已新建,1036,incomplete,automatic,False
+LD101083,succeeded,已新建,1039,incomplete,automatic,False
+LD101094,succeeded,已新建,1050,incomplete,automatic,False
+LD101095,succeeded,已新建,1051,incomplete,incomplete,缺少：BOM 清单方案
+LD101099,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5779,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101102,succeeded,已新建,1058,incomplete,automatic,False
+LD101103,failed,共模本期仅展示，需核对同次产出,1059,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101104,failed,共模本期仅展示，需核对同次产出,1060,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101105,succeeded,已新建,1061,incomplete,automatic,False
+LD101107,succeeded,已新建,1063,incomplete,automatic,False
+LD101112,succeeded,已新建,1068,incomplete,automatic,False
+LD101117,succeeded,已新建,1073,incomplete,automatic,False
+LD101118,succeeded,已新建,1074,incomplete,automatic,False
+LD101132,succeeded,已新建,1088,incomplete,automatic,False
+LD101140,succeeded,已新建,1756,incomplete,automatic,False
+LD101143,succeeded,已新建,1933,incomplete,automatic,False
+LD101145,succeeded,已新建,1944,incomplete,automatic,False
+LD101148,succeeded,已新建,1971,incomplete,automatic,False
+LD101153,succeeded,已新建,1982,incomplete,automatic,False
+LD101155,succeeded,已新建,2148,incomplete,automatic,False
+LD101157,succeeded,已新建,2150,incomplete,automatic,False
+LD101160,succeeded,已新建,2952,incomplete,incomplete,ABS 的产品成本未维护或无效，请先补齐档案。
+LD101164,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3278,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101166,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3420,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101169,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4179,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101171,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4295,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101172,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4296,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101174,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4418,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101175,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4419,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101176,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4420,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LD101177,succeeded,已新建,4606,incomplete,automatic,False
+LD101213,succeeded,已新建,9627,incomplete,automatic,False
+LD111039,succeeded,已新建,967,incomplete,automatic,False
+LD111049,succeeded,已新建,2201,incomplete,automatic,False
+LD111051,succeeded,已新建,2234,incomplete,incomplete,缺少：包装方案
+LD111060,succeeded,已新建,2419,incomplete,incomplete,缺少：包装方案
+LD111066,succeeded,已新建,2529,incomplete,incomplete,缺少：BOM 清单方案
+LDK01226,succeeded,已新建,9792,incomplete,automatic,False
+LDK01239,succeeded,已新建,10254,incomplete,automatic,False
+LGL01003,succeeded,已新建,1190,incomplete,automatic,False
+LGL01004,failed,共模本期仅展示，需核对同次产出,1191,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01005,failed,共模本期仅展示，需核对同次产出,1192,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01006,failed,共模本期仅展示，需核对同次产出,1193,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01007,succeeded,已新建,1194,incomplete,automatic,False
+LGL01009,review,实体模具未唯一匹配,1196,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01010,review,实体模具未唯一匹配,1197,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01011,review,实体模具未唯一匹配,1198,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01012,review,实体模具未唯一匹配,1199,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01013,succeeded,已新建,1200,incomplete,automatic,False
+LGL01014,succeeded,已新建,1201,incomplete,incomplete,缺少：包装方案
+LGL01015,succeeded,已新建,1202,incomplete,automatic,False
+LGL01016,succeeded,已新建,1203,incomplete,incomplete,缺少：包装方案
+LGL01017,failed,共模本期仅展示，需核对同次产出,1204,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01018,failed,共模本期仅展示，需核对同次产出,1205,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01020,succeeded,已新建,1207,incomplete,automatic,False
+LGL01024,review,实体模具未唯一匹配,1211,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01030,failed,共模本期仅展示，需核对同次产出,1217,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01031,failed,共模本期仅展示，需核对同次产出,1218,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01032,succeeded,已新建,1219,incomplete,incomplete,缺少：包装方案
+LGL01033,succeeded,已新建,1220,incomplete,incomplete,缺少：包装方案
+LGL01034,failed,共模本期仅展示，需核对同次产出,1221,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01035,failed,共模本期仅展示，需核对同次产出,1222,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01036,review,实体模具未唯一匹配,1223,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01037,review,实体模具未唯一匹配,1224,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01038,review,实体模具未唯一匹配,1225,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01039,review,实体模具未唯一匹配,1226,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01042,review,实体模具未唯一匹配,1229,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01043,review,实体模具未唯一匹配,1230,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01047,failed,共模本期仅展示，需核对同次产出,1234,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01048,succeeded,已新建,1235,incomplete,automatic,False
+LGL01049,succeeded,已新建,1236,incomplete,automatic,False
+LGL01051,succeeded,已新建,1238,incomplete,incomplete,缺少：包装方案
+LGL01052,failed,共模本期仅展示，需核对同次产出,1239,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01053,failed,共模本期仅展示，需核对同次产出,1240,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01054,succeeded,已新建,1241,incomplete,incomplete,缺少：包装方案
+LGL01055,failed,共模本期仅展示，需核对同次产出,1242,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01056,failed,共模本期仅展示，需核对同次产出,1243,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01058,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,1245,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01060,succeeded,已新建,1247,incomplete,incomplete,缺少：包装方案
+LGL01072,succeeded,已新建,1259,incomplete,incomplete,缺少：包装方案
+LGL01074,succeeded,已新建,1261,incomplete,incomplete,缺少：包装方案
+LGL01076,succeeded,已新建,1263,incomplete,incomplete,缺少：包装方案
+LGL01077,succeeded,已新建,1947,incomplete,incomplete,缺少：包装方案
+LGL01079,review,实体模具未唯一匹配,2021,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01080,failed,共模本期仅展示，需核对同次产出,2022,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01081,failed,共模本期仅展示，需核对同次产出,2023,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01083,failed,共模本期仅展示，需核对同次产出,2025,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01092,review,实体模具未唯一匹配,2182,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01093,review,实体模具未唯一匹配,2189,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01094,review,实体模具未唯一匹配,2190,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01095,failed,共模本期仅展示，需核对同次产出,2191,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01098,failed,共模本期仅展示，需核对同次产出,2194,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01100,failed,共模本期仅展示，需核对同次产出,2196,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01104,succeeded,已新建,2235,incomplete,automatic,False
+LGL01118,succeeded,已新建,2670,incomplete,incomplete,缺少：包装方案
+LGL01121,failed,共模本期仅展示，需核对同次产出,2757,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01123,failed,共模本期仅展示，需核对同次产出,2759,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01128,succeeded,已新建,2858,incomplete,incomplete,缺少：包装方案
+LGL01129,succeeded,已新建,2963,incomplete,incomplete,缺少：包装方案
+LGL01130,succeeded,已新建,2964,incomplete,incomplete,缺少：包装方案
+LGL01131,failed,共模本期仅展示，需核对同次产出,2965,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01138,succeeded,已新建,3210,incomplete,automatic,False
+LGL01142,review,实体模具未唯一匹配,3297,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01143,review,实体模具未唯一匹配,3298,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01144,review,实体模具未唯一匹配,3299,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01146,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3301,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01158,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3878,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01160,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4113,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01162,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4191,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01163,succeeded,已新建,4234,incomplete,automatic,False
+LGL01165,succeeded,已新建,4377,incomplete,incomplete,缺少：包装方案
+LGL01166,failed,共模本期仅展示，需核对同次产出,4537,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01167,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4861,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LGL01169,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5046,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01171,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5048,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01172,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5086,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01174,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5143,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01227,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,6769,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01231,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,7310,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LGL01232,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,7311,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LS000001,review,实体模具未唯一匹配,4374,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LS000037,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,2374,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LS001013,failed,共模标记缺少明确的共模出件信息，需核对,643,incomplete,incomplete,缺少：包装方案、BOM 清单方案
+LX000001,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4181,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX000006,succeeded,已新建,1673,incomplete,automatic,False
+LX000007,succeeded,已新建,1182,incomplete,incomplete,缺少：包装方案
+LX000008,failed,共模本期仅展示，需核对同次产出,2854,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001007,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3992,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001011,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4173,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LX001015,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4218,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001020,review,实体模具未唯一匹配,4412,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001026,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4864,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001031,review,实体模具未唯一匹配,4938,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001035,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5042,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001037,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5044,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001038,review,未通过目标业务校验（状态：machine_requires_review），请核对来源与目标资料,5045,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001049,review,实体模具未唯一匹配,5119,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001050,review,实体模具未唯一匹配,5126,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001052,review,实体模具未唯一匹配,5334,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001070,review,实体模具未唯一匹配,6640,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001087,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,6160,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001088,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,6161,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001092,review,实体模具未唯一匹配,6398,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001099,review,实体模具未唯一匹配,6514,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001101,review,实体模具未唯一匹配,6516,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001180,succeeded,已新建,1091,incomplete,incomplete,缺少：包装方案
+LX001182,succeeded,已新建,1093,incomplete,automatic,False
+LX001183,succeeded,已新建,1094,incomplete,incomplete,缺少：包装方案
+LX001185,succeeded,已新建,1095,incomplete,incomplete,缺少：包装方案
+LX001201,succeeded,已新建,1110,incomplete,incomplete,缺少：包装方案
+LX001203,succeeded,已新建,1112,incomplete,incomplete,缺少：包装方案
+LX001204,succeeded,已新建,1113,incomplete,incomplete,缺少：包装方案
+LX001205,succeeded,已新建,1114,incomplete,automatic,False
+LX001206,succeeded,已新建,1115,incomplete,incomplete,缺少：包装方案
+LX001207,succeeded,已新建,1116,incomplete,incomplete,缺少：包装方案
+LX001209,succeeded,已新建,1118,incomplete,automatic,False
+LX001213,failed,共模本期仅展示，需核对同次产出,1122,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001214,failed,共模本期仅展示，需核对同次产出,1123,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001231,succeeded,已新建,1141,incomplete,incomplete,缺少：包装方案
+LX001235,succeeded,已新建,1145,incomplete,incomplete,缺少：包装方案
+LX001236,succeeded,已新建,1146,incomplete,automatic,False
+LX001244,succeeded,已新建,1154,incomplete,incomplete,缺少：包装方案
+LX001261,succeeded,已新建,1171,incomplete,automatic,False
+LX001263,succeeded,已新建,1173,incomplete,incomplete,缺少：包装方案
+LX001264,succeeded,已新建,1174,incomplete,automatic,False
+LX001265,succeeded,已新建,1175,incomplete,automatic,False
+LX001272,succeeded,已新建,1183,incomplete,automatic,False
+LX001273,succeeded,已新建,1184,incomplete,automatic,False
+LX001282,succeeded,已新建,1983,incomplete,incomplete,缺少：包装方案
+LX001284,succeeded,已新建,1989,incomplete,incomplete,缺少：包装方案
+LX001288,review,实体模具未唯一匹配,2020,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001290,review,实体模具未唯一匹配,2039,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LX001291,review,实体模具未唯一匹配,2040,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LX001293,review,实体模具未唯一匹配,2042,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001294,review,实体模具未唯一匹配,2043,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001295,review,实体模具未唯一匹配,2044,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001296,review,实体模具未唯一匹配,2045,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001297,review,实体模具未唯一匹配,2046,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001298,review,实体模具未唯一匹配,2047,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LX001300,review,实体模具未唯一匹配,2049,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LX001301,review,实体模具未唯一匹配,2050,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001307,review,实体模具未唯一匹配,2145,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001310,review,目标产品类别与来源不同,,未匹配核算范围,未匹配核算范围,未匹配核算范围
+LX001311,review,实体模具未唯一匹配,2171,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001312,review,实体模具未唯一匹配,2172,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001317,succeeded,已新建,2352,incomplete,incomplete,缺少：包装方案
+LX001318,succeeded,已新建,2353,incomplete,incomplete,缺少：包装方案
+LX001321,succeeded,已新建,2356,incomplete,automatic,False
+LX001322,succeeded,已新建,2357,incomplete,automatic,False
+LX001324,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,2359,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001326,succeeded,已新建,2361,incomplete,incomplete,缺少：包装方案
+LX001327,review,实体模具未唯一匹配,2362,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001338,succeeded,已新建,2393,incomplete,automatic,False
+LX001339,succeeded,已新建,2394,incomplete,incomplete,缺少：包装方案
+LX001344,review,实体模具未唯一匹配,2468,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LX001345,review,实体模具未唯一匹配,2469,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001347,succeeded,已新建,2479,incomplete,incomplete,缺少：包装方案
+LX001349,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,2481,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001354,succeeded,已新建,2506,incomplete,incomplete,缺少：包装方案
+LX001359,succeeded,已新建,2503,incomplete,automatic,False
+LX001360,succeeded,已新建,2504,incomplete,automatic,False
+LX001364,succeeded,已新建,2533,incomplete,incomplete,缺少：包装方案
+LX001375,succeeded,已新建,2544,incomplete,automatic,False
+LX001376,succeeded,已新建,2547,incomplete,automatic,False
+LX001378,succeeded,已新建,2550,incomplete,incomplete,缺少：包装方案
+LX001379,succeeded,已新建,2551,incomplete,incomplete,缺少：包装方案
+LX001380,succeeded,已新建,2552,incomplete,automatic,False
+LX001381,succeeded,已新建,2553,incomplete,automatic,False
+LX001383,review,实体模具未唯一匹配,2644,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LX001384,review,实体模具未唯一匹配,2645,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001386,review,实体模具未唯一匹配,2647,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LX001389,review,实体模具未唯一匹配,2650,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LX001400,review,实体模具未唯一匹配,2667,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001406,review,实体模具未唯一匹配,2796,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LX001416,succeeded,已新建,2821,incomplete,incomplete,缺少：包装方案
+LX001417,succeeded,已新建,2822,incomplete,incomplete,缺少：包装方案
+LX001424,review,实体模具未唯一匹配,2906,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001425,review,实体模具未唯一匹配,2907,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001427,review,实体模具未唯一匹配,2953,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001434,succeeded,已新建,3031,incomplete,automatic,False
+LX001438,review,实体模具未唯一匹配,3053,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001443,succeeded,已新建,3109,incomplete,automatic,False
+LX001445,failed,共模本期仅展示，需核对同次产出,3120,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001446,failed,共模本期仅展示，需核对同次产出,3121,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001449,failed,共模本期仅展示，需核对同次产出,3124,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001450,failed,共模本期仅展示，需核对同次产出,3125,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001451,failed,共模本期仅展示，需核对同次产出,3126,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001452,failed,共模本期仅展示，需核对同次产出,3127,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001453,succeeded,已新建,3128,incomplete,incomplete,缺少：包装方案
+LX001454,succeeded,已新建,3129,incomplete,incomplete,缺少：包装方案
+LX001458,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3394,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001460,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3396,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001461,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3409,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001469,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4183,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001470,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4184,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001472,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4344,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001481,review,实体模具未唯一匹配,6814,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+LX001484,review,实体模具未唯一匹配,6992,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001485,review,实体模具未唯一匹配,6994,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001488,review,实体模具未唯一匹配,6997,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001489,review,实体模具未唯一匹配,6998,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001490,review,实体模具未唯一匹配,6999,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001491,review,实体模具未唯一匹配,7000,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001509,review,实体模具未唯一匹配,8066,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001552,review,实体模具未唯一匹配,8332,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001553,review,实体模具未唯一匹配,8330,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LX001557,succeeded,已新建,8337,incomplete,automatic,False
+LXH01643,review,未通过目标业务校验（状态：machine_requires_review），请核对来源与目标资料,9376,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LXH01746,review,实体模具未唯一匹配,10624,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LXH01748,review,实体模具未唯一匹配,10719,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+LXS01624,review,实体模具未唯一匹配,6463,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+MD001001,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3358,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+MD001009,failed,共模本期仅展示，需核对同次产出,3366,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+MS000005,succeeded,已新建,9191,incomplete,automatic,False
+MS000007,review,未通过目标业务校验（状态：machine_requires_review），请核对来源与目标资料,9304,incomplete,incomplete,缺少：生产配置方案
+QN000002,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3214,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+QN000011,review,实体模具未唯一匹配,4162,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+QN000012,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4165,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+QN000015,review,实体模具未唯一匹配,5130,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+QN000016,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5183,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+QN000017,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5184,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+QN000023,succeeded,已新建,5991,incomplete,automatic,False
+QN001002,review,实体模具未唯一匹配,2728,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+QN001003,review,实体模具未唯一匹配,3150,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+QN001004,review,实体模具未唯一匹配,3151,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+QN001006,review,实体模具未唯一匹配,3175,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+QN001007,review,实体模具未唯一匹配,3176,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+QN001008,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3213,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+QN001012,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4164,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+QNH01002,review,实体模具未唯一匹配,7092,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+QNZ01002,failed,来源须有明确的正整数出模数,4013,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEA01005,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,10382,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEB00005,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,6450,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEB00007,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4689,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEG00006,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5149,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEG00007,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5150,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEG00008,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5151,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEG00024,review,目标产品类别与来源不同,4209,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEG00025,review,实体模具未唯一匹配,4235,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEG00027,failed,模具涉及多个产品或关联不明确，请核对共模（SEG00027、SEG01059）,4312,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEG00029,review,实体模具未唯一匹配,4404,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEG00033,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4770,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEG00034,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4771,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEG00035,review,实体模具未唯一匹配,4772,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEG00036,review,实体模具未唯一匹配,4671,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEG00037,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4672,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEG00040,review,目标产品类别与来源不同,4208,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEG01001,review,实体模具未唯一匹配,7801,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEG01042,succeeded,已新建,2862,incomplete,incomplete,缺少：包装方案
+SEG01045,review,实体模具未唯一匹配,4028,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEG01061,review,实体模具未唯一匹配,4480,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEG01063,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4618,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEG01064,review,目标产品类别与来源不同,4619,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEG01065,review,实体模具未唯一匹配,4624,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEG01097,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4715,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEG01098,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4716,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEM00005,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,9731,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEM00006,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5133,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEM00011,review,实体模具未唯一匹配,5041,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEM01013,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,9486,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEM01014,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,9487,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEM01049,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4610,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEM01054,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5031,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SEM01057,review,实体模具未唯一匹配,4989,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SEM01060,review,实体模具未唯一匹配,5051,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SY001012,succeeded,已新建,1277,incomplete,automatic,False
+SY001015,succeeded,已新建,1280,incomplete,automatic,False
+SY100001,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,6957,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SY101001,review,实体模具未唯一匹配,4455,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+SY101020,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5848,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SY101025,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5853,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+SYJ01062,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,11416,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+TM001001,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4299,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG000004,succeeded,已新建,1306,incomplete,automatic,False
+WG000005,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,1307,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+WG000006,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,1308,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+WG000007,failed,共模标记缺少明确的共模出件信息，需核对,1309,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG000009,failed,共模标记缺少明确的共模出件信息，需核对,1311,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+WG000011,failed,共模标记缺少明确的共模出件信息，需核对,1313,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+WG000016,succeeded,已新建,1318,incomplete,automatic,False
+WG000018,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4542,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG000019,review,目标产品类别与来源不同,4543,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG000020,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4843,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG000021,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4847,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG000022,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4849,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG000023,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4850,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG000024,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4909,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG000025,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4910,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG000028,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,1330,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG000037,failed,共模本期仅展示，需核对同次产出,1339,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+WG000038,failed,共模本期仅展示，需核对同次产出,1340,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+WG000061,failed,共模本期仅展示，需核对同次产出,3504,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+WG000062,failed,共模本期仅展示，需核对同次产出,3505,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+WG000064,succeeded,已新建,3634,incomplete,automatic,False
+WG000066,review,实体模具未唯一匹配,3643,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG000067,review,实体模具未唯一匹配,3644,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG000070,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3792,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG001003,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3904,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG001007,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4815,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG001008,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4816,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG001012,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,1314,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG001016,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4881,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG001018,succeeded,已新建,1320,incomplete,incomplete,缺少：包装方案
+WG001026,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4999,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG001029,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5062,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG001035,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5914,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+WG001045,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,1735,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+WG001047,succeeded,已新建,1349,incomplete,incomplete,缺少：包装方案
+WG001053,succeeded,已新建,1355,incomplete,incomplete,缺少：包装方案
+WG001054,succeeded,已新建,1356,incomplete,incomplete,缺少：包装方案
+WG001055,succeeded,已新建,1357,incomplete,incomplete,缺少：包装方案
+WG001066,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3661,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+WG001092,succeeded,已新建,8072,incomplete,automatic,False
+WLQ01002,failed,共模本期仅展示，需核对同次产出,1359,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+XMZ00050,succeeded,已新建,1960,incomplete,incomplete,缺少：包装方案
+XMZ00053,succeeded,已新建,1961,incomplete,incomplete,缺少：包装方案
+XMZ01003,succeeded,已新建,1366,incomplete,incomplete,缺少：包装方案
+XMZ01010,succeeded,已新建,1373,incomplete,automatic,False
+XMZ01012,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,1375,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+XMZ01013,succeeded,已新建,1376,incomplete,incomplete,缺少：包装方案
+XMZ01026,succeeded,已新建,6513,incomplete,automatic,False
+YD000004,review,实体模具未唯一匹配,3770,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD000007,review,实体模具未唯一匹配,3928,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD000008,review,实体模具未唯一匹配,3929,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD000010,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4859,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+YD000012,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4944,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD000016,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4948,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD000018,failed,共模本期仅展示，需核对同次产出,5077,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD000023,succeeded,已新建,1433,incomplete,automatic,False
+YD000024,succeeded,已新建,1434,incomplete,automatic,False
+YD000028,failed,共模本期仅展示，需核对同次产出,1438,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+YD001001,succeeded,已新建,1411,incomplete,incomplete,缺少：包装方案
+YD001011,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,1421,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD001016,succeeded,已新建,1426,incomplete,automatic,False
+YD001017,succeeded,已新建,1427,incomplete,automatic,False
+YD001019,succeeded,已新建,1429,incomplete,automatic,False
+YD001030,succeeded,已新建,1440,incomplete,automatic,False
+YD001031,succeeded,已新建,2035,incomplete,automatic,False
+YD001034,review,目标产品类别与来源不同,3038,incomplete,incomplete,缺少：生产配置方案、包装方案、BOM 清单方案
+YD001047,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3225,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD001048,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3892,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD001049,failed,共模本期仅展示，需核对同次产出,4040,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD001050,failed,共模本期仅展示，需核对同次产出,4041,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD001051,failed,共模本期仅展示，需核对同次产出,4042,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD001052,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4870,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD001053,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4871,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD001065,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,4974,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD001081,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,5429,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YD011011,succeeded,已新建,2561,incomplete,automatic,False
+YHT00027,succeeded,已新建,3070,incomplete,automatic,False
+YHT00032,succeeded,已新建,8528,incomplete,automatic,False
+YHT01024,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3405,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YHT01025,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3404,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YHT01026,review,未找到已存在的有效出件方案，请先导入指定模具的出件方案,3406,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YHT01075,failed,共模本期仅展示，需核对同次产出,8525,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YHT01076,failed,共模本期仅展示，需核对同次产出,8526,incomplete,incomplete,缺少：生产配置方案、BOM 清单方案
+YJ001003,succeeded,已新建,1468,incomplete,incomplete,缺少：包装方案
+YJ001004,succeeded,已新建,1469,incomplete,automatic,False
+YJ001005,succeeded,已新建,1470,incomplete,automatic,False
+YJ001013,succeeded,已新建,1478,incomplete,automatic,False
