@@ -98,3 +98,7 @@
 指标特性表的 UI 名称按代码里的 Selection 标签校正：**平均值 / 最高值 / 最低值 / 最新值**、**累加制**、**开启全年数据**。
 
 三张图均通过 `diagram-design/scripts/self_check.py`；SVG 无重复 ID，节点无重叠、文字无越界。
+
+## Bugtags
+
+[Bugtags 上报与任务闭环](Bugtags/README.md)归档客户截图上报、负责人分派与验收闭环，以及后续 AI 评估流程；包含源码定位、分支和验证边界记录，接口与 OSS 联调尚待完成。
